@@ -28,3 +28,46 @@ Les quatre URL fournies par l’éditeur sont intégrées en liens externes, ain
 Ancien chèque emploi-service : renommé allocation autonomie à domicile (AAD) le 29 janvier 2026. Source : https://www.quebec.ca/famille-et-soutien-aux-personnes/inaptitude-perte-autonomie/services-soutien-domicile.
 
 Les répertoires locaux (211, RAMQ, transport adapté, popotes) ont été liés dans les 17 régions, mais ils ne constituent pas 68 organismes distincts. Chaque répertoire doit être consulté selon son territoire.
+
+## Extension du 12 décembre 2026
+
+34 fiches locales et 3 réseaux provinciaux. Les coordonnées des CAB sont relevées dans le répertoire de la FCABQ; les services spécifiques sont résumés uniquement lorsque la page du fournisseur ou du réseau les confirme. Les téléphones de la fédération sont les numéros principaux publiés (postes non repris). Les coordonnées non confirmées sont omises. Les centres sans description de service vérifiée sont des points d’orientation uniquement. Les 17 régions comportent au moins une nouvelle ressource locale; les entrées du Nord-du-Québec portent sur la Jamésie et ne garantissent pas une couverture du Nunavik ou d’Eeyou Istchee. Les liens 211 restent externes; l’accès aux données en API ou fichiers peut être demandé via https://211.ca/fr/data/ sous réserve de permission. Termes: https://www.211qc.ca/en/terms-of-use.
+
+- Centre d’action bénévole de Gatineau (Gatineau) — https://www.cabgatineau.com/services
+- Centre d’action bénévole de Hull (Gatineau (Hull)) — https://cabhull.org/services/accompagnement-transport/
+- Centre d’action bénévole Accès (Gatineau) — https://www.cabacces.ca/services
+- Centre de bénévolat et Moisson Laval (Laval) — https://benevolatlaval.qc.ca/services-aux-citoyens/
+- Centre d’action bénévole de Québec (Québec) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de Charlevoix (La Malbaie) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de Montréal (Montréal) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de Montréal-Nord (Montréal-Nord) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de Sherbrooke (Sherbrooke) — https://cabsherbrooke.org/repertoire/
+- Centre d’action bénévole de Granby (Granby) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole du Rivage (Trois-Rivières) — https://cabdurivage.org/services/
+- Carrefour d’action bénévole du Haut St-Maurice (La Tuque) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de Rouyn-Noranda (Rouyn-Noranda) — https://www.benevolern.com/reseaux-d-entraide
+- Centre d’action bénévole de Port-Cartier (Port-Cartier) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole Le Nordest (Forestville) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole des Îles-de-la-Madeleine (Les Îles-de-la-Madeleine) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole Ascension Escuminac (Matapédia) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole des MRC de Montmagny et de L’Islet (Montmagny) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole des Moulins (Terrebonne) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole MRC L’Assomption (Repentigny) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole Les Artisans de l’aide (Saint-Eustache) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole Laurentides (Sainte-Agathe-des-Monts) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de la Vallée-du-Richelieu (Mont-Saint-Hilaire) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de Boucherville (Boucherville) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole du Grand Châteauguay (Châteauguay) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole Région Témis (Dégelis) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole des Seigneuries (Rivière-du-Loup) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole du Lac (Alma) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole Domaine-du-Roy (Saint-Félicien) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole du Lac Saint-Pierre (Pierreville) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Centre d’action bénévole de l’Érable (Plessisville) — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Carrefour communautaire de Chibougamau (Chibougamau) — https://rabq.ca/organisme/carrefour-communautaire-de-chibougamau/
+- Table régionale de concertation des aînés du Nord-du-Québec (Jamésie) — https://ainesndq.ca/a-propos/
+- CAAP Jamésie (Chibougamau) — https://caapjamesie.com/entre-nous/
+
+- Fédération des centres d’action bénévole du Québec — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
+- Proche aidance Québec — réseau d’organismes — https://procheaidance.quebec/organismes-soutien/
+- Fondation québécoise du cancer — répertoire de ressources — https://cancerquebec.ca/repertoire-ressources/
