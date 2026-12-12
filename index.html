@@ -7,7 +7,7 @@
 <meta name="description" content="Trouvez les aides financières, subventions, crédits d’impôt, programmes d’adaptation du domicile et services pour personnes handicapées, aînés et proches aidants au Québec.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
 <style>
   :root{--bleu:#0a3d62;--bleu-clair:#1e6091;--bleu-pale:#eaf2f8;--accent:#d98324;--accent-clair:#f3d9b9;--ivoire:#faf8f3;--texte:#1c2b36;--gris:#5c6b75;--bordure:#dbe4ea;--blanc:#fff;--vert:#2e7d52;--vert-pale:#e3f1e9;--mauve:#6b4e8f;--mauve-pale:#ece5f3;}
   *{margin:0;padding:0;box-sizing:border-box;}
@@ -208,6 +208,113 @@
 @media(max-width:850px){.aq-map-shell{grid-template-columns:1fr}.aq-map-svg{max-height:490px}.aq-map-panel{padding:1.2rem}}
 @media(max-width:480px){.aq-map-panel{padding:.9rem}.aq-map-list{grid-template-columns:1fr}.aq-map-svg{max-height:420px}.aq-map-actions a{width:100%;justify-content:center}.aq-map-canvas{padding:.65rem}}
 @media(prefers-reduced-motion:reduce){.aq-map-svg path{transition:none}}
+
+/* Aide Québec — human-centred visual identity, 2026-12-12 */
+:root{--bleu:#4b2875;--bleu-clair:#006d9c;--bleu-pale:#e8f5fa;--accent:#eeb62d;--accent-clair:#fff0bf;--ivoire:#fff;--texte:#242335;--gris:#4b495b;--bordure:#e3dfe9;--blanc:#fff;--vert:#24664b;--vert-pale:#e3f3eb;--mauve:#6b328a;--mauve-pale:#f0e7f5;--aq-dark:#302044;--aq-blue:#007aa8;--aq-purple:#4b2875;--aq-gold:#f5bf37}
+body{font-family:'Open Sans',Arial,sans-serif;font-size:16px;line-height:1.7;background:#fff;color:var(--texte)}
+h1,h2,h3,h4,.logo{font-family:'Poppins','Open Sans',Arial,sans-serif;font-weight:700;line-height:1.18;letter-spacing:-.035em}
+button,input,select,.chip,#btn-recherche,.selecteur-rangee select,.selecteur-rangee input{font-family:'Open Sans',Arial,sans-serif}
+a{color:#00688f;text-underline-offset:3px}
+.avis-haut{background:var(--aq-purple);color:#fff;font-size:.82rem;padding:.65rem 1rem}
+header{background:#fff;color:var(--aq-purple);box-shadow:0 2px 10px #30204412;border-bottom:1px solid var(--bordure);padding:1.1rem 0}
+.nav{max-width:1280px;gap:1rem}
+.logo{color:var(--aq-purple);font-size:1.65rem;white-space:nowrap;letter-spacing:-.065em}
+.logo .fleur{color:var(--aq-blue);font-size:1.7rem}
+.nav-liens{gap:.55rem 1.1rem;align-items:center;font-size:.87rem;font-weight:600}
+.nav-liens a{color:var(--aq-dark);padding:.45rem 0}
+.nav-liens a:hover{text-decoration:underline;color:var(--aq-blue)}
+.nav-liens .aq-nav-cta{background:var(--aq-purple);color:white;padding:.65rem 1rem;border-radius:4px}
+.nav-liens .aq-nav-cta:hover{background:#643b92;color:#fff}
+.hero{background:var(--aq-purple);color:white;padding:4.5rem 1.5rem}
+.hero h1{font-size:clamp(2.2rem,4.8vw,3.8rem);line-height:1.12;letter-spacing:-.045em}
+.hero .sous{font-size:1.08rem;color:#fff;font-weight:400;max-width:680px}
+.hero-inner{max-width:1180px}
+.section{max-width:1240px;padding:4rem 1.5rem}
+.section-titre h2{font-size:clamp(1.85rem,3.6vw,2.7rem)}
+.section-titre .surtitre{color:#006d9c;font-size:.8rem;letter-spacing:.12em}
+.section-titre p{max-width:740px;font-size:1rem}
+.profil,.carte,.ress,.item,.guide-content{border:1px solid var(--bordure);border-radius:8px;box-shadow:none}
+.profil,.ress{padding:1.6rem}
+.profil:hover,.carte:hover{transform:none;box-shadow:0 8px 24px #30204414}
+.profil h3,.carte h3,.ress h3{font-size:1.25rem;line-height:1.3}
+.profil p,.carte .desc,.ress p,.item-corps-inner{font-size:.96rem;color:var(--gris)}
+.profil a,.carte .lien,.cta .btn{border-radius:4px;padding:.7rem 1rem;min-height:44px;font-weight:700}
+.profil a:hover,.carte .lien:hover{background:#643b92;color:white}
+.carte .montant,.ress .tel{color:#6d4800}
+.carte .lien.a-completer{color:var(--gris)}
+.chip{min-height:44px;font-size:.87rem;background:#fff}
+.chip:hover{color:#4b2875;border-color:#4b2875}
+.chip.actif{background:var(--aq-purple);color:#fff}
+.barre-cat{position:static}
+.bloc-clair{background:#f5f1f8}
+.item-tete .plus{color:#006d9c}
+.cta{background:var(--aq-purple);border-radius:8px}
+.cta p{color:#fff;font-weight:400}
+.cta .btn,#btn-recherche{background:var(--aq-gold);color:#302044;font-weight:700}
+.cta .btn:hover,#btn-recherche:hover{background:#ffda69;color:#302044}
+footer{background:var(--aq-dark);color:#f3eff9;padding:3.5rem 1.5rem}
+footer .logo,footer .liens-pied a,footer .avis{color:#f3eff9}
+footer .logo .fleur{color:var(--aq-gold)}
+footer .avis{font-size:.85rem}
+:focus-visible{outline:3px solid #006d9c;outline-offset:4px}
+.hero :focus-visible,footer :focus-visible{outline-color:#ffd15c}
+@media(max-width:900px){header{position:static}.nav{align-items:flex-start}.nav-liens{font-size:.87rem}.section{padding:3rem 1.2rem}html{scroll-padding-top:20px}}
+@media(max-width:560px){.hero{padding:2.5rem 1.15rem}.hero h1{font-size:clamp(1.95rem,8vw,2.7rem)}.nav{padding:0 1.15rem}.nav-liens{gap:.4rem .85rem}.nav-liens a{min-height:44px;display:inline-flex;align-items:center}.profils,.ressources{grid-template-columns:1fr}}
+
+/* Homepage: clear help-first navigation and region map */
+.hero{position:relative;overflow:hidden;background:linear-gradient(112deg,#4b2875 0%,#4b2875 53%,#623c88 100%);padding:4rem 1.5rem}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:2.5rem}
+.hero-txt{min-width:0}.hero-img{max-width:none;width:100%;display:block}
+.hero-img svg{display:block;width:100%;height:auto}
+.aq-eyebrow{color:#ffe192;letter-spacing:.1em;font-size:.8rem;font-weight:700}
+.hero .aq-hero-kicker{font-size:clamp(1.05rem,2vw,1.3rem);font-weight:600;line-height:1.4;color:#ffe192;margin:0 0 .9rem}
+.selecteur-rangee{background:#fff;padding:.7rem;border-radius:6px;gap:.55rem;box-shadow:0 8px 24px #24133c28}
+.selecteur-rangee select,.selecteur-rangee input{border:1px solid #ccc4d7;border-radius:4px;box-shadow:none;padding:.7rem;min-width:0;min-height:48px}
+.selecteur-rangee input{flex:1.4 1 180px}.selecteur-rangee select{flex:1 1 150px}
+#btn-recherche{border-radius:4px;box-shadow:none;min-height:48px;flex:1 1 100%;padding:.6rem 1rem}
+.aq-hero-links{gap:.75rem;margin-top:1.1rem}
+.aq-hero-links a{border-radius:4px;color:#fff;border:1px solid #ddd2e9;padding:.65rem .9rem;font-weight:600;min-height:44px}
+.aq-hero-links a:first-child{background:#007aa8;color:#fff;border-color:#007aa8}
+.aq-hero-links a:hover{background:#fff;color:#4b2875}
+.aq-impact{background:#007aa8;color:#fff}
+.aq-impact-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);padding:1.1rem 1.5rem}
+.aq-impact-item{padding:.65rem 1rem;text-align:center;border-right:1px solid #ffffff70}
+.aq-impact-item:last-child{border:0}
+.aq-impact strong{display:block;font-family:Poppins,Arial,sans-serif;font-weight:700;font-size:clamp(1.25rem,3vw,2rem);line-height:1.2;color:white}
+.aq-impact span{display:block;font-size:.88rem;margin-top:.3rem}
+.aq-map-section,.aq-local{background:#f5f1f8;border-color:#e3dfe9}
+.aq-map-section .section,.aq-local .section{padding-block:4rem}
+.aq-map-shell{border-color:#ddd5e7;border-radius:9px;box-shadow:0 9px 26px #3020440d}
+.aq-map-canvas{background:radial-gradient(ellipse at 50% 40%,#fff,#e3f2f7)}
+.aq-map-toolbar button,.aq-map-list button{color:#4b2875;border-color:#d9d2e4;border-radius:5px}
+.aq-map-toolbar button[aria-pressed="true"]{background:#4b2875;color:#fff}
+.aq-map-list button{background:#fff;font-size:.87rem}
+.aq-map-list button:hover,.aq-map-list button[aria-pressed="true"]{background:#f1e9f7;border-color:#6b328a}
+.aq-map-list button[aria-pressed="true"]{box-shadow:inset 4px 0 #6b328a}
+.aq-map-num{color:#4b2875;background:#eee5f6}
+.aq-map-panel h3,.aq-map-result h4,.aq-local h3.aq-subheading,.aq-network h4,.aq-product h3{color:#4b2875}
+.aq-map-result{background:#f4edf8;border-color:#ddd2e6;border-radius:6px}
+.aq-map-result a{color:#4b2875}
+.aq-map-actions a{background:#4b2875;color:#fff;border-radius:4px}
+.aq-map-actions a+a{background:#fff;color:#4b2875;border-color:#4b2875}
+.aq-map-svg path[data-map-code]:hover,.aq-map-svg path[data-map-code]:focus-visible{fill:#f5d66c;stroke:#4b2875}
+.aq-map-svg path[data-map-code][aria-pressed="true"]{fill:#eeb62d;stroke:#4b2875}
+.aq-map-label{font-family:'Open Sans',Arial,sans-serif;fill:#302044}
+.aq-filter,.aq-region,.aq-network article,.aq-product,.aq-quick a{border-color:#e3dfe9;border-radius:7px;box-shadow:none}
+.aq-quick a,.aq-filter label,.aq-filter button,.aq-region summary,.aq-code{color:#4b2875}
+.aq-region[open] summary,.aq-code{background:#eee6f5}
+.aq-region summary:after{color:#006d9c}
+.aq-quick svg,.aq-icon{color:#007aa8}
+.aq-label{color:#006d9c}
+.aq-icon{background:#e3f1f7;border-radius:8px}
+.aq-commercial{background:#fff7de;border-color:#efdc9e}
+#commencer .profil{padding:1.8rem 1.3rem;border-top:5px solid #007aa8}
+#commencer .profil:nth-child(2){border-top-color:#6b328a}
+#commencer .profil:nth-child(3){border-top-color:#eeb62d}
+#commencer .profil .vis{height:110px}
+#commencer .profil .vis svg{height:106px}
+@media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:1.5rem}.hero-img{max-width:460px;margin:auto}.hero{padding-block:3rem}.aq-map-section .section,.aq-local .section{padding-block:3rem}}
+@media(max-width:560px){.hero-img{max-width:280px}.aq-impact-inner{padding:.8rem .25rem}.aq-impact-item{padding:.45rem .3rem}.aq-impact span{font-size:.72rem}.aq-hero-links a{width:100%}.aq-map-section .section,.aq-local .section{padding-block:2.5rem}.selecteur-rangee input,.selecteur-rangee select{flex:1 1 100%;width:100%}}
 </style>
 <link rel="canonical" href="https://allocation-adulte-handicape.ca/">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -236,8 +343,8 @@
       <a href="#repertoire">Aides financières</a>
       <a href="#guides">Guides</a><a href="#dossiers">Dossiers</a>
       <a href="#faq">FAQ</a>
-      <a href="#ressources">Ressources</a>
       <a href="#equipements">Équipements</a>
+      <a class="aq-nav-cta" href="#ressources">Besoin d’aide?</a>
     </nav>
   </div>
 </header>
@@ -246,7 +353,7 @@
   <div class="hero-inner">
     <div class="hero-txt">
       <span class="aq-eyebrow">Information gratuite • partout au Québec</span>
-      <h1>Aides et subventions pour personnes handicapées et aînés au Québec</h1>
+      <p class="aq-hero-kicker">Plus d’autonomie. Moins de démarches.</p><h1>Aides et subventions pour personnes handicapées et aînés au Québec</h1>
       <p class="sous">Subventions, aide à domicile, monte-escaliers, fauteuils roulants et services — pour aînés, personnes handicapées et proches aidants, partout au Québec.</p>
       <div class="selecteur-rangee">
         <select aria-label="Région du Québec" id="region" onchange="rendre()"></select>
@@ -255,49 +362,67 @@
       </div><div class="aq-hero-links"><a href="#carte-quebec">Explorer la carte du Québec →</a><a href="#ressources">Parler à quelqu’un →</a></div>
     </div>
     <div class="hero-img">
-      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration accessibilité">
-        <rect x="0" y="0" width="320" height="240" rx="18" fill="#0d4b78"/>
-        <circle cx="250" cy="60" r="38" fill="#d98324" opacity="0.25"/>
-        <!-- maison -->
-        <path d="M60 150 L120 105 L180 150 Z" fill="#eaf2f8"/>
-        <rect x="78" y="150" width="84" height="60" fill="#f3d9b9"/>
-        <rect x="108" y="172" width="24" height="38" fill="#0d4b78"/>
-        <!-- rampe -->
-        <path d="M162 210 L250 210 L250 196 L196 196 Z" fill="#1e6091"/>
-        <line x1="196" y1="196" x2="170" y2="196" stroke="#1e6091" stroke-width="6" stroke-linecap="round"/>
-        <!-- personne en fauteuil -->
-        <circle cx="214" cy="168" r="10" fill="#fff"/>
-        <path d="M205 182 q9 -8 18 0 l2 14 -22 0 Z" fill="#fff"/>
-        <circle cx="210" cy="200" r="11" fill="none" stroke="#fff" stroke-width="3"/>
-        <circle cx="210" cy="200" r="3" fill="#fff"/>
-      </svg>
+      <svg viewBox="0 0 510 425" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration d’une personne en fauteuil roulant et de sa proche aidante devant une maison">
+<rect width="510" height="425" rx="12" fill="#e6f4f9"/>
+<circle cx="415" cy="76" r="42" fill="#f5bf37"/>
+<path d="M0 332Q80 266 167 307T341 306T510 277V425H0Z" fill="#b5dce7"/>
+<path d="M0 371Q99 337 207 370T510 352V425H0Z" fill="#80bccf"/>
+<path d="M35 164 143 83 252 164Z" fill="#4b2875"/><rect x="58" y="164" width="170" height="153" fill="#fff"/>
+<rect x="86" y="190" width="44" height="44" rx="3" fill="#b5dce7"/><path d="M108 190v44M86 212h44" stroke="#fff" stroke-width="4"/>
+<rect x="151" y="190" width="44" height="44" rx="3" fill="#b5dce7"/><path d="M173 190v44M151 212h44" stroke="#fff" stroke-width="4"/>
+<rect x="115" y="259" width="48" height="58" rx="2" fill="#007aa8"/><circle cx="152" cy="290" r="3" fill="#f5bf37"/>
+<path d="M32 326h212" stroke="#4b2875" stroke-width="7" stroke-linecap="round"/>
+<path d="M450 300v-89m-22 25 22-48 22 48m-29-17 7-48 10 48" fill="none" stroke="#398b8a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="324" cy="376" rx="133" ry="16" fill="#438caa" opacity=".22"/>
+<!-- A standing person, facing the seated person -->
+<path d="M365 277 357 358M397 277 411 358" fill="none" stroke="#302044" stroke-width="23" stroke-linecap="round"/>
+<path d="M344 362h24m34 0h25" stroke="#302044" stroke-width="12" stroke-linecap="round"/>
+<path d="M347 189Q376 171 402 194L410 279Q378 291 343 278Z" fill="#007aa8"/>
+<path d="M350 200 326 243 292 251" fill="none" stroke="#ad755c" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M399 202 414 246" fill="none" stroke="#ad755c" stroke-width="12" stroke-linecap="round"/>
+<circle cx="376" cy="153" r="27" fill="#ad755c"/><path d="M348 152q-4-39 27-41 35 1 29 40l-12-14q-24 5-44 15" fill="#302044"/>
+<circle cx="367" cy="155" r="2" fill="#302044"/><path d="M367 168q8 5 15-1" stroke="#6d392e" stroke-width="2" fill="none" stroke-linecap="round"/>
+<!-- An older person in a wheelchair -->
+<path d="M235 242q22-14 50 1l13 55-64 4-12-39Z" fill="#f5bf37"/>
+<circle cx="253" cy="212" r="25" fill="#dbad91"/><path d="M229 209q-5-28 23-29 29-1 28 27l-11-13q-19 7-40 15" fill="#f8f6f1"/>
+<circle cx="260" cy="215" r="2" fill="#302044"/><path d="M258 226q6 4 12-1" stroke="#985b4d" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M276 249 291 271 318 255" stroke="#dbad91" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M248 294 307 294 324 344" stroke="#4b2875" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M321 349h29" stroke="#302044" stroke-width="11" stroke-linecap="round"/>
+<path d="M222 251 228 309h87l19 49h20" stroke="#302044" stroke-width="8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228 278h59" stroke="#302044" stroke-width="7" stroke-linecap="round"/>
+<circle cx="244" cy="334" r="41" fill="#f4f8fa" stroke="#302044" stroke-width="7"/><circle cx="244" cy="334" r="8" fill="#007aa8"/>
+<path d="M244 299v70m-35-35h70m-60-25 50 50m-50 0 50-50" stroke="#a5c4d3" stroke-width="2.5"/><circle cx="337" cy="364" r="10" fill="#f4f8fa" stroke="#302044" stroke-width="5"/>
+<path d="M299 134c-10-16-32 0 0 22 32-22 10-38 0-22Z" fill="#793d95"/>
+</svg>
     </div>
   </div>
 </section>
 
+<div class="aq-impact" aria-label="Notre répertoire en bref"><div class="aq-impact-inner"><div class="aq-impact-item"><strong>17 régions</strong><span>Explorez tout le Québec</span></div><div class="aq-impact-item"><strong>3 profils</strong><span>Aînés, handicap et proches aidants</span></div><div class="aq-impact-item"><strong>Gratuit</strong><span>Information non gouvernementale</span></div></div></div>
 <section class="aq-map-section" id="carte-quebec" aria-labelledby="aq-map-heading">
 <div class="section">
   <div class="section-titre"><span class="surtitre">Les 17 régions administratives</span><h2 id="aq-map-heading">Trouvez de l’aide dans votre région</h2><p>Cliquez sur la carte du Québec ou choisissez une région pour découvrir les organismes, les services de soutien et les aides financières accessibles près de chez vous.</p></div>
   <div class="aq-map-shell">
     <div class="aq-map-canvas">
       <div class="aq-map-toolbar" aria-label="Agrandissement de la carte"><button id="aq-map-full" type="button" aria-pressed="true">Tout le Québec</button><button id="aq-map-south" type="button" aria-pressed="false">Agrandir le sud</button></div>
-      <svg class="aq-map-svg" id="aq-map-svg" viewBox="0 0 500 600" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Carte interactive des régions administratives du Québec"><g><path d="M117.1 485.7L112.3 487.2L112.3 487.2L111.8 491.2L111.8 491.1L111.8 491L111.7 490.9L111.3 488.8L111.3 488.7L104.1 489.3L102.9 490.8L103 490.9L100 492.6L99.9 492.7L97.7 493.3L97.7 503.1L89.8 503.1L89.8 507.7L81.8 507.7L81.9 503.1L74 504.7L74.4 514.3L74.5 514.5L74.3 515.4L74.3 515.8L74.2 515.8L74.1 515.6L73.4 516.8L73.4 517.1L73.4 517.1L73.5 517.3L74.5 519.3L74.6 519.6L76.1 530.7L74.3 537L79.4 538.5L84.7 543.2L86.3 547.6L90 550.1L93.9 547.4L96.2 557.3L101.9 560.5L104.5 558.5L109 560.2L110.8 562.9L114.1 560.4L130.3 554.8L132 547L127.9 540.2L119.2 540.4L119.2 544.3L112.9 544.3L112.2 534.9L113 529.8L112.9 517.1L110.2 517.9L105.9 514.6L106.6 506.3L112 502.2L116.4 505.7L121 495.1L117.1 488.3L117.1 485.7Z" data-map-code="7" tabindex="0" role="button" aria-label="Outaouais" aria-pressed="false" fill="#b8d5e8" fill-rule="evenodd"><title>Outaouais</title></path>
-<path d="M180.7 482.5L193.5 482.5L192.9 481.1L214.1 481.1L215.8 476.9L219.8 479.2L221.4 475.1L218.6 472.9L218.8 449.7L218.8 424.8L218.5 394.9L218.5 355.9L218.4 329.8L215 333.6L214.6 338.1L214.6 338.4L214.8 338.5L214.9 338.5L213.9 342.4L213.9 342.5L213.8 344.8L201.2 348.5L201.1 348.6L196 353.7L193.6 360.7L190.4 361.3L189.2 367.7L189.1 367.9L189.8 369L189.8 369.1L190 370.3L190 370.5L189.9 371L189.8 371.2L185.1 376L179.9 383.8L179.1 387.8L175.2 390.6L175.1 390.7L172.8 395L172.7 395L172.2 395.1L172.2 395L172.2 394.8L172.1 394.7L171 392.2L171 392.2L171 392.4L171 392.9L168.2 392.8L168.1 392.8L166.5 393.1L166.3 393L166.2 393.1L166.1 393.3L163.3 397.4L163.3 397.5L160.9 395L158.1 399.2L158 399.3L153.6 406.9L153.4 407L149.9 411.1L149.8 411.2L149.3 415.9L147.1 419.9L147.1 420.1L140.6 432L137.7 436.3L138.3 439.8L138.3 439.9L139.4 441.3L139.4 441.5L141 442.8L139.9 449.5L140 449.7L137.9 452L137.8 452L137.5 452L137.4 452L136.5 451.4L163.3 481L179.8 481L180.7 482.5Z" data-map-code="2" tabindex="0" role="button" aria-label="Saguenay–Lac-Saint-Jean" aria-pressed="false" fill="#d3e7ec" fill-rule="evenodd"><title>Saguenay–Lac-Saint-Jean</title></path>
-<path d="M271.5 443.8L277.4 450.1L279.8 450.1L279.8 450.1L279.9 450.7L279.9 450.8L282.8 451L293.7 463.2L274.8 471.5L276.5 476.6L269.2 479.9L267.4 474.8L262 477.2L263.4 479.4L263.5 479.6L263.3 480.9L267.1 485.1L270.5 484.8L275.9 481.4L279.9 480.8L284.4 478.2L287.2 479.9L295.4 480.2L300 483L301.3 486.3L309.1 483.4L321.9 474L333.5 474L348.4 507.8L361 517.2L377.6 517.2L378.5 511.9L385.1 501.9L389.4 499L396 488.4L394.8 460.1L371.2 460.1L348.1 460.1L337 450.6L326.6 439.7L318.7 433.7L312.9 430.6L303.9 427.8L292.8 427.7L287.3 429.5L282.4 432.8L271.5 443.8Z" data-map-code="11" tabindex="0" role="button" aria-label="Gaspésie–Îles-de-la-Madeleine" aria-pressed="false" fill="#e0d8ed" fill-rule="evenodd"><title>Gaspésie–Îles-de-la-Madeleine</title></path>
-<path d="M117.1 485.7L117.1 449.7L89.8 449.7L52 449.7L43.4 449.4L43.4 495.5L42.3 498.7L45 504.7L44.7 508.7L49.8 517.7L53.2 526.4L58.6 533.5L69 534.9L74.3 537L76.1 530.7L74.6 519.6L74.5 519.3L73.5 517.3L73.4 517.1L73.4 517.1L73.4 516.8L74.1 515.6L74.2 515.8L74.3 515.8L74.3 515.4L74.5 514.5L74.4 514.3L74 504.7L81.9 503.1L81.8 507.7L89.8 507.7L89.8 503.1L97.7 503.1L97.7 493.3L99.9 492.7L100 492.6L103 490.9L102.9 490.8L104.1 489.3L111.3 488.7L111.3 488.8L111.7 490.9L111.8 491L111.8 491.1L111.8 491.2L112.3 487.2L112.3 487.2L117.1 485.7Z" data-map-code="8" tabindex="0" role="button" aria-label="Abitibi-Témiscamingue" aria-pressed="false" fill="#d3e7ec" fill-rule="evenodd"><title>Abitibi-Témiscamingue</title></path>
-<path d="M136.5 451.4L134.9 449.7L117.1 449.7L117.1 485.7L117.1 488.3L128.8 488.4L135.7 488.3L145.7 500.6L145.6 500.8L144.7 506.6L147.9 507.5L151.6 514.1L151.4 515.5L153 516.3L153.1 516.2L153.6 516.4L153.7 516.4L157.5 527.9L160.5 531.5L159.6 534.7L164.8 538.7L177.1 529.9L178.2 527.2L178.4 526.8L180.6 525.6L174.8 518.7L179 516.1L174 510.4L172.1 506.2L172.8 502.4L177.7 503.1L179.4 499.7L177.7 495.4L184.1 488.1L180.7 482.5L179.8 481L163.3 481L136.5 451.4Z" data-map-code="4" tabindex="0" role="button" aria-label="Mauricie" aria-pressed="false" fill="#b9d9e9" fill-rule="evenodd"><title>Mauricie</title></path>
-<path d="M180.7 482.5L184.1 488.1L177.7 495.4L179.4 499.7L177.7 503.1L172.8 502.4L172.1 506.2L174 510.4L179 516.1L174.8 518.7L180.6 525.6L180.8 525.6L181.1 525.6L184.5 522.3L187.8 523.1L195.3 520.1L198.2 517.3L198.4 517.2L200.5 517L205.8 512.4L210.6 504.3L215.3 499.3L220.9 490.3L225.3 481.1L227.3 479.4L221.4 475.1L219.8 479.2L215.8 476.9L214.1 481.1L192.9 481.1L193.5 482.5L180.7 482.5Z" data-map-code="3" tabindex="0" role="button" aria-label="Capitale-Nationale" aria-pressed="false" fill="#b5d8cc" fill-rule="evenodd"><title>Capitale-Nationale</title></path>
-<path d="M117.1 488.3L121 495.1L116.4 505.7L112 502.2L106.6 506.3L105.9 514.6L110.2 517.9L112.9 517.1L113 529.8L112.2 534.9L112.9 544.3L119.2 544.3L119.2 540.4L127.9 540.2L132 547L130.3 554.8L133.6 554.8L138.2 557L138.9 558.7L145.2 560.4L145.4 560.4L145.6 560.2L147.1 558.3L149.9 553.8L149.6 552.4L149.6 552L146.3 545.8L146.4 545.2L144.6 538.8L141.8 535.6L137.6 534.1L136.4 529.3L138.2 527L138.1 525.4L137.4 524.5L137 524.1L136.2 524.8L136.1 524.9L136 523.5L135.9 523.5L135.8 523.4L135.8 523.2L137.3 515.4L134.6 512.3L137.5 509L133.8 504.3L135.8 496.5L135.8 496.5L128.8 488.4L117.1 488.3Z" data-map-code="15" tabindex="0" role="button" aria-label="Laurentides" aria-pressed="false" fill="#b5d8cc" fill-rule="evenodd"><title>Laurentides</title></path>
-<path d="M215.3 499.3L210.6 504.3L205.8 512.4L200.5 517L198.4 517.2L198.2 517.3L195.3 520.1L187.8 523.1L184.5 522.3L181.1 525.6L186.5 532.1L189.1 529.3L191.7 531.1L191.1 539.2L187.9 544.5L192 549.2L202.4 547L202.5 550.3L211.3 549.8L214.5 545.4L213.1 542.8L215.1 533.2L217.9 530.4L219 521.7L225.9 510.1L219.2 503.3L218.9 503.5L215.3 499.3Z" data-map-code="12" tabindex="0" role="button" aria-label="Chaudière-Appalaches" aria-pressed="false" fill="#e8cda8" fill-rule="evenodd"><title>Chaudière-Appalaches</title></path>
-<path d="M128.8 488.4L135.8 496.5L135.8 496.5L133.8 504.3L137.5 509L134.6 512.3L137.3 515.4L135.8 523.2L135.8 523.4L135.9 523.5L136 523.5L136.1 524.9L136.2 524.8L137 524.1L137.4 524.5L138.1 525.4L138.2 527L136.4 529.3L137.6 534.1L141.8 535.6L144.6 538.8L146.4 545.2L146.3 545.8L149.6 552L149.6 552.4L149.9 553.8L154 552.9L154.9 552.8L158.3 548.7L160.7 542.1L163.8 540L164.8 538.7L159.6 534.7L160.5 531.5L157.5 527.9L153.7 516.4L153.6 516.4L153.1 516.2L153 516.3L151.4 515.5L151.6 514.1L147.9 507.5L144.7 506.6L145.6 500.8L145.7 500.6L135.7 488.3L128.8 488.4Z" data-map-code="14" tabindex="0" role="button" aria-label="Lanaudière" aria-pressed="false" fill="#d3e7ec" fill-rule="evenodd"><title>Lanaudière</title></path>
-<path d="M163.8 540L160.7 542.1L158.3 548.7L154.9 552.8L153.3 561.6L148.5 562.7L145.2 560.4L138.9 558.7L138.2 557L136.5 565.3L139.3 568.9L136 572.7L142.4 575L162.4 574.2L173.1 574.5L174.6 569.9L173.7 560.6L175.4 556.3L175.6 556.3L176.3 556L171.4 551.2L166.3 547.7L168.2 545.3L163.8 540Z" data-map-code="16" tabindex="0" role="button" aria-label="Montérégie" aria-pressed="false" fill="#b9d9e9" fill-rule="evenodd"><title>Montérégie</title></path>
-<path d="M192 549.2L186.1 547.4L185.8 547.9L181.5 548L176.3 556L175.6 556.3L175.4 556.3L173.7 560.6L174.6 569.9L173.1 574.5L191.3 574.3L193.4 567.4L196.3 566.9L203.7 562.2L207.1 555.8L211.3 549.8L202.5 550.3L202.4 547L192 549.2Z" data-map-code="5" tabindex="0" role="button" aria-label="Estrie" aria-pressed="false" fill="#e0d8ed" fill-rule="evenodd"><title>Estrie</title></path>
-<path d="M218.4 329.8L218.4 293.3L218.4 262.1L251.3 262.1L280.9 262.1L278.7 257.8L281.5 253.6L288 262.1L315.8 262.1L337.9 262.1L337.9 256.1L336.2 253.1L335 238.5L332.5 234.3L338 230.6L334.6 228.7L329.5 228.4L330.9 222.5L330.7 213.9L327 208.8L331.3 201.9L331.5 197.1L334 195.1L331.8 191.2L335.2 188.1L331.8 177.1L331.5 171L326.1 170.4L322.1 166.3L321.8 162.2L324.9 161.3L326.5 156.9L329.9 154.4L327 149.5L330.6 146.7L338.9 144.9L335.5 140.7L325.5 143.8L324.8 136.5L321 131.4L320.2 123.8L314.2 119.7L315.8 114.3L314.6 111.3L317.8 108.7L313.9 97.3L308.6 103.8L306.9 108.1L302.7 111.5L300.8 115.4L303.2 118.6L301.5 122.3L295.5 128.1L296.3 130.5L293 139.6L291 141.3L283.8 141.4L282.2 147.5L278.4 152.6L275.5 152.1L267.6 158.4L255.8 149.8L250.9 149L251.1 142.5L245.7 138.8L239.4 139.4L233.6 130L233.1 126.2L225.9 122.3L228.3 117.9L227.4 102.8L224.2 93L225 84.7L230.6 80.7L230.6 77.1L226.5 71.9L223.4 77.1L219.6 76.2L213.5 71.3L206.7 72.7L194.7 69.7L189.3 66.3L190.1 57.4L188.9 54L181.5 51.6L178.8 47.8L171.1 44L170.8 39.7L162.8 36.9L159.5 33.1L148.3 28.8L145.1 31.8L137.4 35.6L127.3 34.9L120.5 33.3L116 34.2L98.6 29.3L91.1 26.4L80.5 25L69.8 31.9L67.7 35.2L71.4 52.8L73.5 55L76.1 66.3L74 72.8L69.4 77.1L70 81L78.6 96.6L78.3 104L81.2 108.3L79.8 113.3L74.2 114.3L74.4 118.6L71.6 128.8L60.7 139.6L60.6 148L67 152.8L67.6 155.6L77.8 160L88.2 170.2L95.4 185.9L97.7 195.5L98.5 205.8L98.2 221.3L95.6 229.3L86.2 241.1L85.2 244L75.4 253.7L65.5 260.8L52.9 267.1L40.9 271.8L43.1 277.1L44.1 286L51 296.4L51.8 305.4L50.4 309.2L53.2 312.1L53 321.7L57.3 339L60.5 339.7L61.9 345.5L61.1 350.8L57 356.8L54.9 357.5L52.1 363.2L55.7 367.9L56.6 372.4L53.3 372.7L49 367.1L43.4 368.9L43.4 395L43.4 426.2L43.4 449.4L52 449.7L89.8 449.7L117.1 449.7L134.9 449.7L136.5 451.4L137.4 452L137.5 452L137.8 452L137.9 452L140 449.7L139.9 449.5L141 442.8L139.4 441.5L139.4 441.3L138.3 439.9L138.3 439.8L137.7 436.3L140.6 432L147.1 420.1L147.1 419.9L149.3 415.9L149.8 411.2L149.9 411.1L153.4 407L153.6 406.9L158 399.3L158.1 399.2L160.9 395L163.3 397.5L163.3 397.4L166.1 393.3L166.2 393.1L166.3 393L166.5 393.1L168.1 392.8L168.2 392.8L171 392.9L171 392.4L171 392.2L171 392.2L172.1 394.7L172.2 394.8L172.2 395L172.2 395.1L172.7 395L172.8 395L175.1 390.7L175.2 390.6L179.1 387.8L179.9 383.8L185.1 376L189.8 371.2L189.9 371L190 370.5L190 370.3L189.8 369.1L189.8 369L189.1 367.9L189.2 367.7L190.4 361.3L193.6 360.7L196 353.7L201.1 348.6L201.2 348.5L213.8 344.8L213.9 342.5L213.9 342.4L214.9 338.5L214.8 338.5L214.6 338.4L214.6 338.1L215 333.6L218.4 329.8Z" data-map-code="10" tabindex="0" role="button" aria-label="Nord-du-Québec" aria-pressed="false" fill="#b9d9e9" fill-rule="evenodd"><title>Nord-du-Québec</title></path>
-<path d="M154 552.9L150.2 558L150.1 558.1L147.1 558.3L145.6 560.2L145.4 560.4L145.2 560.4L148.5 562.7L153.3 561.6L154.9 552.8L154 552.9Z" data-map-code="6" tabindex="0" role="button" aria-label="Montréal" aria-pressed="false" fill="#e8cda8" fill-rule="evenodd"><title>Montréal</title></path>
-<path d="M394.8 460.1L394.6 456.5L403.4 446.1L423 423.1L445.2 387.2L456.8 380.8L456.8 361.9L459.1 354.9L453.3 352.9L445.1 344.3L440.7 342.4L438.9 338.8L434.3 334.3L429.8 335.5L426.9 340.8L419.3 339.7L416.1 336.3L412.4 336.7L406.5 335.2L404 340.3L393.9 341.7L393 345.9L386 344.4L380 339.8L371.9 337.9L363.7 331.5L360.3 332.8L355.3 330.9L348.8 332.1L339.9 326.3L337.6 326.3L334.8 331.7L326.9 333.1L326.4 337.6L327.7 343.1L325 347.3L326 350.3L323.4 355.6L323 360.1L324.4 364.4L319.4 369L315.4 362L316.5 359.8L314.2 354.8L307.5 347.7L298.8 352.1L291.1 352.5L291 349.6L283.8 345L286.4 343.4L284.7 336.4L287 333L285.1 329.4L276.2 334.4L268 327.9L267.2 321.8L274.9 318.2L275.9 311.4L273.8 307.9L270.4 307.7L263.9 299.8L263.5 295.9L259.4 292.8L262.6 288.3L260.9 282.9L261.9 279.4L268.7 277.2L273.3 271.6L266.7 262.3L237.4 262.1L218.4 262.1L218.4 327.2L218.5 355.9L218.5 394.9L218.8 424.8L218.8 469.8L217.5 473L227.3 479.4L233.1 471.8L242.5 461.5L252.7 453.4L263.4 447.2L271.5 443.8L283.8 431.7L292.8 427.7L299.3 427.2L309.5 429.3L318.7 433.7L326.6 439.7L337 450.6L348.1 460.1L366.6 460.1L394.8 460.1ZM279.3 262.9L270.3 262.1L275.3 267.8L280.4 271.1L281.7 267.9L279.3 262.9ZM337.7 262.4L304.3 262.1L294.2 264L298.7 271.3L303.3 270L311.9 264.2L318.6 270.5L323.7 269.2L328.7 274.7L334 271.5L331.3 268.8L333.6 263.7L337.7 262.4ZM277.1 252.5L273.4 254.9L278.3 260.8L278.6 254.3L277.1 252.5Z" data-map-code="9" tabindex="0" role="button" aria-label="Côte-Nord" aria-pressed="false" fill="#b5d8cc" fill-rule="evenodd"><title>Côte-Nord</title></path>
-<path d="M271.5 443.8L263.4 447.2L254.1 452.5L242.5 461.5L233.1 471.8L227.3 479.4L225.3 481.1L220.9 490.3L215.3 499.3L218.9 503.5L219.2 503.3L225.9 510.1L233.2 498L236.8 499.4L236.5 502.8L245.4 498.8L248.8 494.9L248.8 483.5L253.6 483.5L253.6 480.9L263.3 480.9L263.5 479.6L263.4 479.4L262 477.2L267.4 474.8L269.2 479.9L276.5 476.6L274.8 471.5L293.7 463.2L282.8 451L279.9 450.8L279.9 450.7L279.8 450.1L279.8 450.1L277.4 450.1L271.5 443.8Z" data-map-code="1" tabindex="0" role="button" aria-label="Bas-Saint-Laurent" aria-pressed="false" fill="#b8d5e8" fill-rule="evenodd"><title>Bas-Saint-Laurent</title></path>
-<path d="M149.9 553.8L147.1 558.3L150.1 558.1L150.2 558L154 552.9L149.9 553.8Z" data-map-code="13" tabindex="0" role="button" aria-label="Laval" aria-pressed="false" fill="#b8d5e8" fill-rule="evenodd"><title>Laval</title></path>
-<path d="M180.6 525.6L178.4 526.8L178.2 527.2L177.1 529.9L164.8 538.7L163.8 540L168.2 545.3L166.3 547.7L171.4 551.2L176.3 556L181.5 548L185.8 547.9L186.1 547.4L192 549.2L187.9 544.5L191.1 539.2L191.7 531.1L189.1 529.3L186.5 532.1L181.1 525.6L180.8 525.6L180.6 525.6Z" data-map-code="17" tabindex="0" role="button" aria-label="Centre-du-Québec" aria-pressed="false" fill="#e0d8ed" fill-rule="evenodd"><title>Centre-du-Québec</title></path></g><g aria-hidden="true"><text class="aq-map-label" x="246.6" y="484.1">01</text><text class="aq-map-label" x="202.4" y="434">02</text><text class="aq-map-label" x="187.6" y="496.6">03</text><text class="aq-map-label" x="143.3" y="490.3">04</text><text class="aq-map-label" x="187.6" y="562.2">05</text><text class="aq-map-label" x="93.5" y="518.5">07</text><text class="aq-map-label" x="75.1" y="471.6">08</text><text class="aq-map-label" x="335.2" y="374.6">09</text><text class="aq-map-label" x="152.6" y="252.7">10</text><text class="aq-map-label" x="300.1" y="462.2">11</text><text class="aq-map-label" x="206.1" y="531">12</text><text class="aq-map-label" x="147" y="526.3">14</text><text class="aq-map-label" x="126.7" y="527.8">15</text><text class="aq-map-label" x="159.9" y="568.5">16</text><text class="aq-map-label" x="177.5" y="540.3">17</text></g></svg>
+      <svg class="aq-map-svg" id="aq-map-svg" viewBox="0 0 500 600" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Carte interactive des régions administratives du Québec"><g><path d="M117.1 485.7L112.3 487.2L112.3 487.2L111.8 491.2L111.8 491.1L111.8 491L111.7 490.9L111.3 488.8L111.3 488.7L104.1 489.3L102.9 490.8L103 490.9L100 492.6L99.9 492.7L97.7 493.3L97.7 503.1L89.8 503.1L89.8 507.7L81.8 507.7L81.9 503.1L74 504.7L74.4 514.3L74.5 514.5L74.3 515.4L74.3 515.8L74.2 515.8L74.1 515.6L73.4 516.8L73.4 517.1L73.4 517.1L73.5 517.3L74.5 519.3L74.6 519.6L76.1 530.7L74.3 537L79.4 538.5L84.7 543.2L86.3 547.6L90 550.1L93.9 547.4L96.2 557.3L101.9 560.5L104.5 558.5L109 560.2L110.8 562.9L114.1 560.4L130.3 554.8L132 547L127.9 540.2L119.2 540.4L119.2 544.3L112.9 544.3L112.2 534.9L113 529.8L112.9 517.1L110.2 517.9L105.9 514.6L106.6 506.3L112 502.2L116.4 505.7L121 495.1L117.1 488.3L117.1 485.7Z" data-map-code="7" tabindex="0" role="button" aria-label="Outaouais" aria-pressed="false" fill="#b5dce7" fill-rule="evenodd"><title>Outaouais</title></path>
+<path d="M180.7 482.5L193.5 482.5L192.9 481.1L214.1 481.1L215.8 476.9L219.8 479.2L221.4 475.1L218.6 472.9L218.8 449.7L218.8 424.8L218.5 394.9L218.5 355.9L218.4 329.8L215 333.6L214.6 338.1L214.6 338.4L214.8 338.5L214.9 338.5L213.9 342.4L213.9 342.5L213.8 344.8L201.2 348.5L201.1 348.6L196 353.7L193.6 360.7L190.4 361.3L189.2 367.7L189.1 367.9L189.8 369L189.8 369.1L190 370.3L190 370.5L189.9 371L189.8 371.2L185.1 376L179.9 383.8L179.1 387.8L175.2 390.6L175.1 390.7L172.8 395L172.7 395L172.2 395.1L172.2 395L172.2 394.8L172.1 394.7L171 392.2L171 392.2L171 392.4L171 392.9L168.2 392.8L168.1 392.8L166.5 393.1L166.3 393L166.2 393.1L166.1 393.3L163.3 397.4L163.3 397.5L160.9 395L158.1 399.2L158 399.3L153.6 406.9L153.4 407L149.9 411.1L149.8 411.2L149.3 415.9L147.1 419.9L147.1 420.1L140.6 432L137.7 436.3L138.3 439.8L138.3 439.9L139.4 441.3L139.4 441.5L141 442.8L139.9 449.5L140 449.7L137.9 452L137.8 452L137.5 452L137.4 452L136.5 451.4L163.3 481L179.8 481L180.7 482.5Z" data-map-code="2" tabindex="0" role="button" aria-label="Saguenay–Lac-Saint-Jean" aria-pressed="false" fill="#d9c9e9" fill-rule="evenodd"><title>Saguenay–Lac-Saint-Jean</title></path>
+<path d="M271.5 443.8L277.4 450.1L279.8 450.1L279.8 450.1L279.9 450.7L279.9 450.8L282.8 451L293.7 463.2L274.8 471.5L276.5 476.6L269.2 479.9L267.4 474.8L262 477.2L263.4 479.4L263.5 479.6L263.3 480.9L267.1 485.1L270.5 484.8L275.9 481.4L279.9 480.8L284.4 478.2L287.2 479.9L295.4 480.2L300 483L301.3 486.3L309.1 483.4L321.9 474L333.5 474L348.4 507.8L361 517.2L377.6 517.2L378.5 511.9L385.1 501.9L389.4 499L396 488.4L394.8 460.1L371.2 460.1L348.1 460.1L337 450.6L326.6 439.7L318.7 433.7L312.9 430.6L303.9 427.8L292.8 427.7L287.3 429.5L282.4 432.8L271.5 443.8Z" data-map-code="11" tabindex="0" role="button" aria-label="Gaspésie–Îles-de-la-Madeleine" aria-pressed="false" fill="#c5d6ed" fill-rule="evenodd"><title>Gaspésie–Îles-de-la-Madeleine</title></path>
+<path d="M117.1 485.7L117.1 449.7L89.8 449.7L52 449.7L43.4 449.4L43.4 495.5L42.3 498.7L45 504.7L44.7 508.7L49.8 517.7L53.2 526.4L58.6 533.5L69 534.9L74.3 537L76.1 530.7L74.6 519.6L74.5 519.3L73.5 517.3L73.4 517.1L73.4 517.1L73.4 516.8L74.1 515.6L74.2 515.8L74.3 515.8L74.3 515.4L74.5 514.5L74.4 514.3L74 504.7L81.9 503.1L81.8 507.7L89.8 507.7L89.8 503.1L97.7 503.1L97.7 493.3L99.9 492.7L100 492.6L103 490.9L102.9 490.8L104.1 489.3L111.3 488.7L111.3 488.8L111.7 490.9L111.8 491L111.8 491.1L111.8 491.2L112.3 487.2L112.3 487.2L117.1 485.7Z" data-map-code="8" tabindex="0" role="button" aria-label="Abitibi-Témiscamingue" aria-pressed="false" fill="#d9c9e9" fill-rule="evenodd"><title>Abitibi-Témiscamingue</title></path>
+<path d="M136.5 451.4L134.9 449.7L117.1 449.7L117.1 485.7L117.1 488.3L128.8 488.4L135.7 488.3L145.7 500.6L145.6 500.8L144.7 506.6L147.9 507.5L151.6 514.1L151.4 515.5L153 516.3L153.1 516.2L153.6 516.4L153.7 516.4L157.5 527.9L160.5 531.5L159.6 534.7L164.8 538.7L177.1 529.9L178.2 527.2L178.4 526.8L180.6 525.6L174.8 518.7L179 516.1L174 510.4L172.1 506.2L172.8 502.4L177.7 503.1L179.4 499.7L177.7 495.4L184.1 488.1L180.7 482.5L179.8 481L163.3 481L136.5 451.4Z" data-map-code="4" tabindex="0" role="button" aria-label="Mauricie" aria-pressed="false" fill="#eadcae" fill-rule="evenodd"><title>Mauricie</title></path>
+<path d="M180.7 482.5L184.1 488.1L177.7 495.4L179.4 499.7L177.7 503.1L172.8 502.4L172.1 506.2L174 510.4L179 516.1L174.8 518.7L180.6 525.6L180.8 525.6L181.1 525.6L184.5 522.3L187.8 523.1L195.3 520.1L198.2 517.3L198.4 517.2L200.5 517L205.8 512.4L210.6 504.3L215.3 499.3L220.9 490.3L225.3 481.1L227.3 479.4L221.4 475.1L219.8 479.2L215.8 476.9L214.1 481.1L192.9 481.1L193.5 482.5L180.7 482.5Z" data-map-code="3" tabindex="0" role="button" aria-label="Capitale-Nationale" aria-pressed="false" fill="#a5cedf" fill-rule="evenodd"><title>Capitale-Nationale</title></path>
+<path d="M117.1 488.3L121 495.1L116.4 505.7L112 502.2L106.6 506.3L105.9 514.6L110.2 517.9L112.9 517.1L113 529.8L112.2 534.9L112.9 544.3L119.2 544.3L119.2 540.4L127.9 540.2L132 547L130.3 554.8L133.6 554.8L138.2 557L138.9 558.7L145.2 560.4L145.4 560.4L145.6 560.2L147.1 558.3L149.9 553.8L149.6 552.4L149.6 552L146.3 545.8L146.4 545.2L144.6 538.8L141.8 535.6L137.6 534.1L136.4 529.3L138.2 527L138.1 525.4L137.4 524.5L137 524.1L136.2 524.8L136.1 524.9L136 523.5L135.9 523.5L135.8 523.4L135.8 523.2L137.3 515.4L134.6 512.3L137.5 509L133.8 504.3L135.8 496.5L135.8 496.5L128.8 488.4L117.1 488.3Z" data-map-code="15" tabindex="0" role="button" aria-label="Laurentides" aria-pressed="false" fill="#a5cedf" fill-rule="evenodd"><title>Laurentides</title></path>
+<path d="M215.3 499.3L210.6 504.3L205.8 512.4L200.5 517L198.4 517.2L198.2 517.3L195.3 520.1L187.8 523.1L184.5 522.3L181.1 525.6L186.5 532.1L189.1 529.3L191.7 531.1L191.1 539.2L187.9 544.5L192 549.2L202.4 547L202.5 550.3L211.3 549.8L214.5 545.4L213.1 542.8L215.1 533.2L217.9 530.4L219 521.7L225.9 510.1L219.2 503.3L218.9 503.5L215.3 499.3Z" data-map-code="12" tabindex="0" role="button" aria-label="Chaudière-Appalaches" aria-pressed="false" fill="#d9bfe3" fill-rule="evenodd"><title>Chaudière-Appalaches</title></path>
+<path d="M128.8 488.4L135.8 496.5L135.8 496.5L133.8 504.3L137.5 509L134.6 512.3L137.3 515.4L135.8 523.2L135.8 523.4L135.9 523.5L136 523.5L136.1 524.9L136.2 524.8L137 524.1L137.4 524.5L138.1 525.4L138.2 527L136.4 529.3L137.6 534.1L141.8 535.6L144.6 538.8L146.4 545.2L146.3 545.8L149.6 552L149.6 552.4L149.9 553.8L154 552.9L154.9 552.8L158.3 548.7L160.7 542.1L163.8 540L164.8 538.7L159.6 534.7L160.5 531.5L157.5 527.9L153.7 516.4L153.6 516.4L153.1 516.2L153 516.3L151.4 515.5L151.6 514.1L147.9 507.5L144.7 506.6L145.6 500.8L145.7 500.6L135.7 488.3L128.8 488.4Z" data-map-code="14" tabindex="0" role="button" aria-label="Lanaudière" aria-pressed="false" fill="#d9c9e9" fill-rule="evenodd"><title>Lanaudière</title></path>
+<path d="M163.8 540L160.7 542.1L158.3 548.7L154.9 552.8L153.3 561.6L148.5 562.7L145.2 560.4L138.9 558.7L138.2 557L136.5 565.3L139.3 568.9L136 572.7L142.4 575L162.4 574.2L173.1 574.5L174.6 569.9L173.7 560.6L175.4 556.3L175.6 556.3L176.3 556L171.4 551.2L166.3 547.7L168.2 545.3L163.8 540Z" data-map-code="16" tabindex="0" role="button" aria-label="Montérégie" aria-pressed="false" fill="#eadcae" fill-rule="evenodd"><title>Montérégie</title></path>
+<path d="M192 549.2L186.1 547.4L185.8 547.9L181.5 548L176.3 556L175.6 556.3L175.4 556.3L173.7 560.6L174.6 569.9L173.1 574.5L191.3 574.3L193.4 567.4L196.3 566.9L203.7 562.2L207.1 555.8L211.3 549.8L202.5 550.3L202.4 547L192 549.2Z" data-map-code="5" tabindex="0" role="button" aria-label="Estrie" aria-pressed="false" fill="#c5d6ed" fill-rule="evenodd"><title>Estrie</title></path>
+<path d="M218.4 329.8L218.4 293.3L218.4 262.1L251.3 262.1L280.9 262.1L278.7 257.8L281.5 253.6L288 262.1L315.8 262.1L337.9 262.1L337.9 256.1L336.2 253.1L335 238.5L332.5 234.3L338 230.6L334.6 228.7L329.5 228.4L330.9 222.5L330.7 213.9L327 208.8L331.3 201.9L331.5 197.1L334 195.1L331.8 191.2L335.2 188.1L331.8 177.1L331.5 171L326.1 170.4L322.1 166.3L321.8 162.2L324.9 161.3L326.5 156.9L329.9 154.4L327 149.5L330.6 146.7L338.9 144.9L335.5 140.7L325.5 143.8L324.8 136.5L321 131.4L320.2 123.8L314.2 119.7L315.8 114.3L314.6 111.3L317.8 108.7L313.9 97.3L308.6 103.8L306.9 108.1L302.7 111.5L300.8 115.4L303.2 118.6L301.5 122.3L295.5 128.1L296.3 130.5L293 139.6L291 141.3L283.8 141.4L282.2 147.5L278.4 152.6L275.5 152.1L267.6 158.4L255.8 149.8L250.9 149L251.1 142.5L245.7 138.8L239.4 139.4L233.6 130L233.1 126.2L225.9 122.3L228.3 117.9L227.4 102.8L224.2 93L225 84.7L230.6 80.7L230.6 77.1L226.5 71.9L223.4 77.1L219.6 76.2L213.5 71.3L206.7 72.7L194.7 69.7L189.3 66.3L190.1 57.4L188.9 54L181.5 51.6L178.8 47.8L171.1 44L170.8 39.7L162.8 36.9L159.5 33.1L148.3 28.8L145.1 31.8L137.4 35.6L127.3 34.9L120.5 33.3L116 34.2L98.6 29.3L91.1 26.4L80.5 25L69.8 31.9L67.7 35.2L71.4 52.8L73.5 55L76.1 66.3L74 72.8L69.4 77.1L70 81L78.6 96.6L78.3 104L81.2 108.3L79.8 113.3L74.2 114.3L74.4 118.6L71.6 128.8L60.7 139.6L60.6 148L67 152.8L67.6 155.6L77.8 160L88.2 170.2L95.4 185.9L97.7 195.5L98.5 205.8L98.2 221.3L95.6 229.3L86.2 241.1L85.2 244L75.4 253.7L65.5 260.8L52.9 267.1L40.9 271.8L43.1 277.1L44.1 286L51 296.4L51.8 305.4L50.4 309.2L53.2 312.1L53 321.7L57.3 339L60.5 339.7L61.9 345.5L61.1 350.8L57 356.8L54.9 357.5L52.1 363.2L55.7 367.9L56.6 372.4L53.3 372.7L49 367.1L43.4 368.9L43.4 395L43.4 426.2L43.4 449.4L52 449.7L89.8 449.7L117.1 449.7L134.9 449.7L136.5 451.4L137.4 452L137.5 452L137.8 452L137.9 452L140 449.7L139.9 449.5L141 442.8L139.4 441.5L139.4 441.3L138.3 439.9L138.3 439.8L137.7 436.3L140.6 432L147.1 420.1L147.1 419.9L149.3 415.9L149.8 411.2L149.9 411.1L153.4 407L153.6 406.9L158 399.3L158.1 399.2L160.9 395L163.3 397.5L163.3 397.4L166.1 393.3L166.2 393.1L166.3 393L166.5 393.1L168.1 392.8L168.2 392.8L171 392.9L171 392.4L171 392.2L171 392.2L172.1 394.7L172.2 394.8L172.2 395L172.2 395.1L172.7 395L172.8 395L175.1 390.7L175.2 390.6L179.1 387.8L179.9 383.8L185.1 376L189.8 371.2L189.9 371L190 370.5L190 370.3L189.8 369.1L189.8 369L189.1 367.9L189.2 367.7L190.4 361.3L193.6 360.7L196 353.7L201.1 348.6L201.2 348.5L213.8 344.8L213.9 342.5L213.9 342.4L214.9 338.5L214.8 338.5L214.6 338.4L214.6 338.1L215 333.6L218.4 329.8Z" data-map-code="10" tabindex="0" role="button" aria-label="Nord-du-Québec" aria-pressed="false" fill="#eadcae" fill-rule="evenodd"><title>Nord-du-Québec</title></path>
+<path d="M154 552.9L150.2 558L150.1 558.1L147.1 558.3L145.6 560.2L145.4 560.4L145.2 560.4L148.5 562.7L153.3 561.6L154.9 552.8L154 552.9Z" data-map-code="6" tabindex="0" role="button" aria-label="Montréal" aria-pressed="false" fill="#d9bfe3" fill-rule="evenodd"><title>Montréal</title></path>
+<path d="M394.8 460.1L394.6 456.5L403.4 446.1L423 423.1L445.2 387.2L456.8 380.8L456.8 361.9L459.1 354.9L453.3 352.9L445.1 344.3L440.7 342.4L438.9 338.8L434.3 334.3L429.8 335.5L426.9 340.8L419.3 339.7L416.1 336.3L412.4 336.7L406.5 335.2L404 340.3L393.9 341.7L393 345.9L386 344.4L380 339.8L371.9 337.9L363.7 331.5L360.3 332.8L355.3 330.9L348.8 332.1L339.9 326.3L337.6 326.3L334.8 331.7L326.9 333.1L326.4 337.6L327.7 343.1L325 347.3L326 350.3L323.4 355.6L323 360.1L324.4 364.4L319.4 369L315.4 362L316.5 359.8L314.2 354.8L307.5 347.7L298.8 352.1L291.1 352.5L291 349.6L283.8 345L286.4 343.4L284.7 336.4L287 333L285.1 329.4L276.2 334.4L268 327.9L267.2 321.8L274.9 318.2L275.9 311.4L273.8 307.9L270.4 307.7L263.9 299.8L263.5 295.9L259.4 292.8L262.6 288.3L260.9 282.9L261.9 279.4L268.7 277.2L273.3 271.6L266.7 262.3L237.4 262.1L218.4 262.1L218.4 327.2L218.5 355.9L218.5 394.9L218.8 424.8L218.8 469.8L217.5 473L227.3 479.4L233.1 471.8L242.5 461.5L252.7 453.4L263.4 447.2L271.5 443.8L283.8 431.7L292.8 427.7L299.3 427.2L309.5 429.3L318.7 433.7L326.6 439.7L337 450.6L348.1 460.1L366.6 460.1L394.8 460.1ZM279.3 262.9L270.3 262.1L275.3 267.8L280.4 271.1L281.7 267.9L279.3 262.9ZM337.7 262.4L304.3 262.1L294.2 264L298.7 271.3L303.3 270L311.9 264.2L318.6 270.5L323.7 269.2L328.7 274.7L334 271.5L331.3 268.8L333.6 263.7L337.7 262.4ZM277.1 252.5L273.4 254.9L278.3 260.8L278.6 254.3L277.1 252.5Z" data-map-code="9" tabindex="0" role="button" aria-label="Côte-Nord" aria-pressed="false" fill="#a5cedf" fill-rule="evenodd"><title>Côte-Nord</title></path>
+<path d="M271.5 443.8L263.4 447.2L254.1 452.5L242.5 461.5L233.1 471.8L227.3 479.4L225.3 481.1L220.9 490.3L215.3 499.3L218.9 503.5L219.2 503.3L225.9 510.1L233.2 498L236.8 499.4L236.5 502.8L245.4 498.8L248.8 494.9L248.8 483.5L253.6 483.5L253.6 480.9L263.3 480.9L263.5 479.6L263.4 479.4L262 477.2L267.4 474.8L269.2 479.9L276.5 476.6L274.8 471.5L293.7 463.2L282.8 451L279.9 450.8L279.9 450.7L279.8 450.1L279.8 450.1L277.4 450.1L271.5 443.8Z" data-map-code="1" tabindex="0" role="button" aria-label="Bas-Saint-Laurent" aria-pressed="false" fill="#b5dce7" fill-rule="evenodd"><title>Bas-Saint-Laurent</title></path>
+<path d="M149.9 553.8L147.1 558.3L150.1 558.1L150.2 558L154 552.9L149.9 553.8Z" data-map-code="13" tabindex="0" role="button" aria-label="Laval" aria-pressed="false" fill="#b5dce7" fill-rule="evenodd"><title>Laval</title></path>
+<path d="M180.6 525.6L178.4 526.8L178.2 527.2L177.1 529.9L164.8 538.7L163.8 540L168.2 545.3L166.3 547.7L171.4 551.2L176.3 556L181.5 548L185.8 547.9L186.1 547.4L192 549.2L187.9 544.5L191.1 539.2L191.7 531.1L189.1 529.3L186.5 532.1L181.1 525.6L180.8 525.6L180.6 525.6Z" data-map-code="17" tabindex="0" role="button" aria-label="Centre-du-Québec" aria-pressed="false" fill="#c5d6ed" fill-rule="evenodd"><title>Centre-du-Québec</title></path></g><g aria-hidden="true"><text class="aq-map-label" x="246.6" y="484.1">01</text><text class="aq-map-label" x="202.4" y="434">02</text><text class="aq-map-label" x="187.6" y="496.6">03</text><text class="aq-map-label" x="143.3" y="490.3">04</text><text class="aq-map-label" x="187.6" y="562.2">05</text><text class="aq-map-label" x="93.5" y="518.5">07</text><text class="aq-map-label" x="75.1" y="471.6">08</text><text class="aq-map-label" x="335.2" y="374.6">09</text><text class="aq-map-label" x="152.6" y="252.7">10</text><text class="aq-map-label" x="300.1" y="462.2">11</text><text class="aq-map-label" x="206.1" y="531">12</text><text class="aq-map-label" x="147" y="526.3">14</text><text class="aq-map-label" x="126.7" y="527.8">15</text><text class="aq-map-label" x="159.9" y="568.5">16</text><text class="aq-map-label" x="177.5" y="540.3">17</text></g></svg>
       <p class="aq-map-caption">Carte d’orientation, limites généralisées (BDGA 1M, version 2012). Source : <a href="https://open.canada.ca/data/fr/dataset/1f2065a4-314f-4740-b091-43ac9e9e7019">Gouvernement du Québec</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a> · adaptation Aide Québec. Non destinée à établir des limites officielles actuelles. Montréal et Laval sont également accessibles dans la liste.</p>
     </div>
     <div class="aq-map-panel">
