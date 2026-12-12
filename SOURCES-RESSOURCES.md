@@ -71,3 +71,16 @@ Les répertoires locaux (211, RAMQ, transport adapté, popotes) ont été liés 
 - Fédération des centres d’action bénévole du Québec — https://www.fcabq.org/centres-d-action-benevole/liste-des-centres
 - Proche aidance Québec — réseau d’organismes — https://procheaidance.quebec/organismes-soutien/
 - Fondation québécoise du cancer — répertoire de ressources — https://cancerquebec.ca/repertoire-ressources/
+
+## Organismes vérifiés directement — 12 décembre 2026
+
+- Parkinson Outaouais — https://parkinsonoutaouais.com/services/ — 873 660-1221
+- Les Petits Frères — Gatineau — https://petitsfreres.ca/trouver-une-region/gatineau/ — 819 307-1557
+- Centre d’entraide du Marigot — https://cemarigot.com/a-propos — 450 668-5375
+- Bonjour Aujourd’hui et Après — https://bonjouraujourdhui.ca/services/ — 450 661-6716
+- Centre de bénévolat SARPAD — https://sarpad.com/ — 514 737-2454
+- Accès Bénévolat — accompagnement médical — https://www.accesbenevolat.org/autres-services
+- Les Accordailles — CoopéRégions — https://accordailles.org/cooperegions/
+- L’Amicale des personnes handicapées physiques de l’Outaouais — https://amicale.ca/
+
+Coordonnées absentes non confirmées. Services et admissibilité à confirmer auprès de l’organisme. Aucun contenu de répertoire tiers reproduit.
