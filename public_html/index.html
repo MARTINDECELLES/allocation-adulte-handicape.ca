@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aide Québec — Subventions, aide à domicile, monte-escaliers, fauteuils roulants par région</title>
+<meta name="description" content="Le répertoire le plus complet du Québec : subventions, crédits d'impôt, aide à domicile, monte-escaliers, fauteuils roulants et services pour aînés, personnes handicapées et proches aidants. Gratuit et indépendant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bleu:#0a3d62;--bleu-clair:#1e6091;--bleu-pale:#eaf2f8;--accent:#d98324;--accent-clair:#f3d9b9;--ivoire:#faf8f3;--texte:#1c2b36;--gris:#5c6b75;--bordure:#dbe4ea;--blanc:#fff;--vert:#2e7d52;--vert-pale:#e3f1e9;--mauve:#6b4e8f;--mauve-pale:#ece5f3;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:130px;}
+  body{font-family:'Outfit',sans-serif;color:var(--texte);background:var(--ivoire);line-height:1.65;}
+  h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:600;line-height:1.15;}
+  a{color:var(--bleu-clair);}
+  .avis-haut{background:#3a2a14;color:#f3d9b9;text-align:center;font-size:0.82rem;padding:0.5rem 1rem;}
+  .avis-haut strong{color:#fff;}
+  header{background:var(--bleu);color:var(--blanc);padding:0.9rem 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 18px rgba(10,61,98,0.18);}
+  .nav{max-width:1180px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;}
+  .logo{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:700;letter-spacing:-0.3px;display:flex;align-items:center;gap:0.5rem;color:#fff;text-decoration:none;}
+  .logo .fleur{color:var(--accent);font-size:1.25rem;}
+  .nav-liens{display:flex;gap:1.3rem;font-size:0.92rem;flex-wrap:wrap;}
+  .nav-liens a{color:#cfe0ec;text-decoration:none;transition:color .2s;}
+  .nav-liens a:hover{color:#fff;}
+  .hero{background:radial-gradient(circle at 82% 18%,rgba(217,131,36,0.13),transparent 45%),linear-gradient(160deg,var(--bleu) 0%,var(--bleu-clair) 100%);color:#fff;padding:3.4rem 1.5rem 2.8rem;}
+  .hero-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:2rem;flex-wrap:wrap;}
+  .hero-txt{flex:1;min-width:300px;}
+  .hero h1{font-size:clamp(1.9rem,4.6vw,3rem);margin:0 0 1rem;letter-spacing:-0.5px;}
+  .hero .sous{font-size:1.1rem;max-width:560px;margin:0 0 1.8rem;color:#dcebf4;font-weight:300;}
+  .hero-img{flex:0 0 300px;max-width:320px;}
+  .hero-img svg{width:100%;height:auto;}
+  .selecteur-rangee{display:flex;gap:0.6rem;flex-wrap:wrap;}
+  .selecteur-rangee select,.selecteur-rangee input{flex:1;min-width:190px;border:none;border-radius:12px;padding:0.85rem 1.05rem;font-family:'Outfit',sans-serif;font-size:1rem;color:var(--texte);background:#fff;outline:none;box-shadow:0 8px 24px rgba(0,0,0,0.18);}
+  #btn-recherche{flex:0 0 auto;border:none;border-radius:12px;padding:0.85rem 1.6rem;background:var(--accent);color:#fff;font-family:'Outfit',sans-serif;font-size:1rem;font-weight:500;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,0.18);transition:background .2s;}
+  #btn-recherche:hover{background:#c2741e;}
+  .section{max-width:1180px;margin:0 auto;padding:3.2rem 1.5rem;}
+  .section-titre{text-align:center;margin-bottom:2.2rem;}
+  .section-titre .surtitre{color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:1.6px;font-size:0.78rem;display:block;margin-bottom:0.5rem;}
+  .section-titre h2{font-size:clamp(1.6rem,3.4vw,2.3rem);color:var(--bleu);}
+  .section-titre p{color:var(--gris);max-width:600px;margin:0.7rem auto 0;}
+  .profils{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+  .profil{background:#fff;border:1px solid var(--bordure);border-radius:18px;padding:1.6rem;text-align:center;transition:transform .2s,box-shadow .2s;}
+  .profil:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(10,61,98,0.12);}
+  .profil .vis{height:96px;margin-bottom:0.8rem;display:flex;align-items:center;justify-content:center;}
+  .profil .vis svg{height:96px;width:auto;}
+  .profil h3{color:var(--bleu);font-size:1.25rem;margin-bottom:0.5rem;}
+  .profil p{color:var(--gris);font-size:0.9rem;margin-bottom:1rem;}
+  .profil a{display:inline-block;background:var(--bleu);color:#fff;text-decoration:none;padding:0.55rem 1.2rem;border-radius:50px;font-size:0.88rem;font-weight:500;transition:background .2s;}
+  .profil a:hover{background:var(--accent);}
+  .barre-cat{background:#fff;border-top:1px solid var(--bordure);border-bottom:1px solid var(--bordure);position:sticky;top:62px;z-index:90;}
+  .barre-cat-inner{max-width:1180px;margin:0 auto;padding:0.8rem 1.5rem;display:flex;gap:0.5rem;overflow-x:auto;}
+  .chip{border:1px solid var(--bordure);background:var(--ivoire);color:var(--gris);padding:0.42rem 0.95rem;border-radius:50px;font-family:'Outfit',sans-serif;font-size:0.86rem;cursor:pointer;white-space:nowrap;transition:all .18s;font-weight:500;}
+  .chip:hover{border-color:var(--accent);color:var(--accent);}
+  .chip.actif{background:var(--bleu);color:#fff;border-color:var(--bleu);}
+  .region-info{max-width:1180px;margin:1.6rem auto -0.6rem;padding:0 1.5rem;}
+  .region-info .boite{background:var(--bleu-pale);border:1px solid #cfe0ec;border-radius:12px;padding:0.9rem 1.2rem;font-size:0.9rem;color:var(--bleu);display:none;}
+  .region-info .boite strong{color:var(--bleu);}
+  .contexte-region{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.6rem;margin-bottom:1.5rem;}
+  .contexte-region h2{color:var(--bleu);font-size:1.5rem;}
+  .contexte-region .compte{color:var(--gris);font-size:0.95rem;}
+  .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.2rem;}
+  .carte{background:#fff;border:1px solid var(--bordure);border-radius:16px;padding:1.35rem;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;}
+  .carte:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(10,61,98,0.12);}
+  .tags{display:flex;gap:0.4rem;flex-wrap:wrap;margin-bottom:0.7rem;}
+  .tag{font-size:0.66rem;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;padding:0.2rem 0.55rem;border-radius:50px;}
+  .tag-cat{background:var(--bleu-pale);color:var(--bleu-clair);}
+  .tag-portee{background:var(--vert-pale);color:var(--vert);}
+  .tag-fed{background:#fbe7d2;color:#9a5a13;}
+  .tag-prive{background:var(--mauve-pale);color:var(--mauve);}
+  .tag-statut{background:#fde0e0;color:#b23b3b;}
+  .carte h3{color:var(--bleu);font-size:1.1rem;margin-bottom:0.4rem;}
+  .carte .desc{color:var(--gris);font-size:0.89rem;flex:1;margin-bottom:0.7rem;}
+  .carte .montant{font-weight:600;color:var(--accent);font-size:0.88rem;margin-bottom:0.7rem;}
+  .carte .lien{display:inline-flex;align-items:center;gap:0.4rem;color:#fff;background:var(--bleu-clair);text-decoration:none;font-weight:500;font-size:0.86rem;padding:0.5rem 0.95rem;border-radius:10px;align-self:flex-start;transition:background .2s;}
+  .carte .lien:hover{background:var(--bleu);}
+  .carte .lien.a-completer{background:var(--ivoire);color:var(--gris);border:1px dashed var(--bordure);}
+  .vide{text-align:center;color:var(--gris);padding:3rem 1rem;}
+  .bloc-clair{background:#fff;border-top:1px solid var(--bordure);border-bottom:1px solid var(--bordure);}
+  .accordeon{max-width:880px;margin:0 auto;}
+  .item{background:#fff;border:1px solid var(--bordure);border-radius:14px;margin-bottom:0.9rem;overflow:hidden;}
+  .item-tete{padding:1.1rem 1.35rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:500;color:var(--bleu);font-size:1.02rem;}
+  .item-tete:hover{background:var(--bleu-pale);}
+  .item-tete .gauche{display:flex;align-items:center;gap:0.8rem;}
+  .item-tete .ic{flex-shrink:0;}
+  .item-tete .plus{color:var(--accent);font-size:1.5rem;line-height:1;flex-shrink:0;transition:transform .2s;}
+  .item.ouvert .plus{transform:rotate(45deg);}
+  .item-corps{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+  .item-corps-inner{padding:0 1.35rem 1.25rem;color:var(--gris);font-size:0.95rem;}
+  .item-corps-inner .banniere{width:100%;height:auto;border-radius:10px;margin-bottom:1rem;}
+  .item-corps-inner p{margin-bottom:0.8rem;}
+  .item-corps-inner h4{color:var(--bleu);margin:1rem 0 0.4rem;font-size:1rem;}
+  .item-corps-inner ul{margin:0 0 0.9rem 1.2rem;}
+  .item-corps-inner li{margin-bottom:0.4rem;}
+  .article-meta{display:inline-block;background:var(--accent-clair);color:#8a5410;font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;padding:0.2rem 0.6rem;border-radius:50px;margin-bottom:0.6rem;}
+  .ressources{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;}
+  .ress{background:#fff;border:1px solid var(--bordure);border-radius:14px;padding:1.3rem;}
+  .ress h3{color:var(--bleu);font-size:1.06rem;margin-bottom:0.3rem;}
+  .ress .tel{font-weight:600;color:var(--accent);font-size:1.02rem;margin:0.25rem 0;}
+  .ress p{color:var(--gris);font-size:0.86rem;}
+  .ress a{font-size:0.86rem;font-weight:500;}
+  .cta{background:linear-gradient(135deg,var(--bleu) 0%,#072b45 100%);color:#fff;border-radius:22px;max-width:1000px;margin:0 auto;padding:2.8rem 2.4rem;text-align:center;position:relative;overflow:hidden;}
+  .cta::before{content:"";position:absolute;top:-60px;right:-60px;width:220px;height:220px;background:radial-gradient(circle,rgba(217,131,36,0.25),transparent 70%);border-radius:50%;}
+  .cta h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin-bottom:0.9rem;}
+  .cta p{color:#dcebf4;max-width:560px;margin:0 auto 1.7rem;font-weight:300;}
+  .cta .btn{display:inline-block;background:var(--accent);color:#fff;padding:0.8rem 1.9rem;border-radius:50px;text-decoration:none;font-weight:500;transition:background .2s,transform .2s;}
+  .cta .btn:hover{background:#c2741e;transform:translateY(-2px);}
+  .disclaimer{max-width:880px;margin:0 auto;background:#fff7ee;border:1px solid var(--accent-clair);border-left:5px solid var(--accent);border-radius:12px;padding:1.4rem 1.6rem;}
+  .disclaimer h3{color:#8a5410;font-size:1.12rem;margin-bottom:0.6rem;}
+  .disclaimer p{color:#6b5535;font-size:0.9rem;margin-bottom:0.6rem;}
+  footer{background:#072b45;color:#9fb6c6;padding:2.5rem 1.5rem;text-align:center;font-size:0.9rem;}
+  footer .logo{justify-content:center;margin-bottom:0.7rem;font-size:1.3rem;}
+  footer .liens-pied{display:flex;justify-content:center;gap:1.2rem;flex-wrap:wrap;margin:1rem 0;font-size:0.86rem;}
+  footer .liens-pied a{color:#9fb6c6;text-decoration:none;}
+  footer .liens-pied a:hover{color:#fff;}
+  footer .avis{max-width:740px;margin:1rem auto 0;font-size:0.77rem;color:#6f879a;line-height:1.55;}
+  @media(max-width:600px){.nav-liens{font-size:0.8rem;gap:0.8rem;}.barre-cat{top:108px;}.hero-img{display:none;}}
+</style>
+</head>
+<body>
+
+<div class="avis-haut">ⓘ Site d'information <strong>gratuit et indépendant</strong> — ne remplace pas un avis professionnel ni les sources officielles.</div>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#"><span class="fleur">⚜</span> Aide Québec</a>
+    <nav class="nav-liens">
+      <a href="#commencer">Par où commencer</a>
+      <a href="#repertoire">Répertoire</a>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+      <a href="#ressources">Ressources</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-txt">
+      <h1>Trouvez toute l'aide pour rester chez soi, en sécurité</h1>
+      <p class="sous">Subventions, aide à domicile, monte-escaliers, fauteuils roulants et services — pour aînés, personnes handicapées et proches aidants, partout au Québec.</p>
+      <div class="selecteur-rangee">
+        <select id="region" onchange="rendre()"></select>
+        <input id="recherche" type="text" placeholder="Rechercher (rampe, fauteuil, aide à domicile…)" oninput="rendre()" onkeydown="if(event.key==='Enter')lancerRecherche()">
+        <button id="btn-recherche" onclick="lancerRecherche()">Rechercher</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration accessibilité">
+        <rect x="0" y="0" width="320" height="240" rx="18" fill="#0d4b78"/>
+        <circle cx="250" cy="60" r="38" fill="#d98324" opacity="0.25"/>
+        <!-- maison -->
+        <path d="M60 150 L120 105 L180 150 Z" fill="#eaf2f8"/>
+        <rect x="78" y="150" width="84" height="60" fill="#f3d9b9"/>
+        <rect x="108" y="172" width="24" height="38" fill="#0d4b78"/>
+        <!-- rampe -->
+        <path d="M162 210 L250 210 L250 196 L196 196 Z" fill="#1e6091"/>
+        <line x1="196" y1="196" x2="170" y2="196" stroke="#1e6091" stroke-width="6" stroke-linecap="round"/>
+        <!-- personne en fauteuil -->
+        <circle cx="214" cy="168" r="10" fill="#fff"/>
+        <path d="M205 182 q9 -8 18 0 l2 14 -22 0 Z" fill="#fff"/>
+        <circle cx="210" cy="200" r="11" fill="none" stroke="#fff" stroke-width="3"/>
+        <circle cx="210" cy="200" r="3" fill="#fff"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- PAR OÙ COMMENCER -->
+<section class="section" id="commencer">
+  <div class="section-titre">
+    <span class="surtitre">Par où commencer</span>
+    <h2>Quelle est votre situation ?</h2>
+    <p>Chaque profil a ses propres programmes. Choisissez le vôtre pour aller droit au but.</p>
+  </div>
+  <div class="profils">
+    <div class="profil">
+      <div class="vis"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#eaf2f8"/><circle cx="50" cy="38" r="13" fill="#1e6091"/><path d="M30 74 q20 -22 40 0 Z" fill="#1e6091"/><path d="M36 30 q14 -10 28 0" stroke="#d98324" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+      <h3>Personne aînée</h3>
+      <p>Maintien à domicile, aide à domicile, sécurité et crédits d'impôt pour les 65 ans et plus.</p>
+      <a href="#" onclick="filtrer('Aide à domicile');return false;">Voir mes aides →</a>
+    </div>
+    <div class="profil">
+      <div class="vis"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#e3f1e9"/><circle cx="46" cy="32" r="10" fill="#2e7d52"/><path d="M40 44 l4 22 18 0" stroke="#2e7d52" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="50" cy="74" r="14" fill="none" stroke="#2e7d52" stroke-width="4"/><circle cx="50" cy="74" r="3" fill="#2e7d52"/><line x1="62" y1="66" x2="70" y2="58" stroke="#d98324" stroke-width="5" stroke-linecap="round"/></svg></div>
+      <h3>Personne handicapée</h3>
+      <p>Adaptation du domicile, fauteuils roulants, monte-escaliers, crédit d'impôt et REEI.</p>
+      <a href="#" onclick="filtrer('Logement et accessibilité');return false;">Voir mes aides →</a>
+    </div>
+    <div class="profil">
+      <div class="vis"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#ece5f3"/><path d="M50 70 C30 54 32 36 44 36 C50 36 50 42 50 42 C50 42 50 36 56 36 C68 36 70 54 50 70 Z" fill="#6b4e8f"/><path d="M30 58 q20 14 40 0" stroke="#d98324" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+      <h3>Proche aidant</h3>
+      <p>Soutien, répit, rémunération et crédit d'impôt pour ceux qui aident un proche.</p>
+      <a href="#" onclick="filtrer('Proches aidants');return false;">Voir mes aides →</a>
+    </div>
+  </div>
+</section>
+
+<!-- RÉPERTOIRE -->
+<div class="barre-cat" id="repertoire"><div class="barre-cat-inner" id="chips"></div></div>
+<div class="region-info"><div class="boite" id="boite-region"></div></div>
+<div class="section">
+  <div class="contexte-region">
+    <h2 id="titre-region">Tout le Québec</h2>
+    <span class="compte" id="compte"></span>
+  </div>
+  <div class="grille" id="grille"></div>
+</div>
+
+<!-- GUIDES -->
+<section class="bloc-clair">
+  <div class="section" id="guides">
+    <div class="section-titre">
+      <span class="surtitre">Guides pratiques</span>
+      <h2>Comprendre, étape par étape</h2>
+      <p>Des explications simples, écrites pour les vraies personnes. Cliquez pour lire.</p>
+    </div>
+    <div class="accordeon" id="articles"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="section-titre"><span class="surtitre">Questions fréquentes</span><h2>Vos questions, nos réponses</h2></div>
+  <div class="accordeon" id="faqs"></div>
+</section>
+
+<!-- RESSOURCES -->
+<section class="bloc-clair">
+  <div class="section" id="ressources">
+    <div class="section-titre"><span class="surtitre">Lignes d'aide</span><h2>Parler à une vraie personne</h2><p>Ces organismes officiels offrent de l'écoute et de l'accompagnement gratuit.</p></div>
+    <div class="ressources">
+      <div class="ress"><h3>Info-aidant (L'Appui)</h3><div class="tel">1 855 852-7784</div><p>Écoute, information et références pour proches aidants. Lun-ven, 8 h à 18 h.</p><a href="https://www.lappui.org/fr/" target="_blank" rel="noopener">lappui.org →</a></div>
+      <div class="ress"><h3>Office des personnes handicapées (OPHQ)</h3><div class="tel">1 800 567-1465</div><p>Accompagnement et information sur l'ensemble des aides aux personnes handicapées.</p><a href="https://www.ophq.gouv.qc.ca/" target="_blank" rel="noopener">ophq.gouv.qc.ca →</a></div>
+      <div class="ress"><h3>Société d'habitation du Québec</h3><div class="tel">1 800 463-4315</div><p>Programme d'adaptation de domicile (PAD) et programmes d'habitation.</p><a href="https://www.habitation.gouv.qc.ca/" target="_blank" rel="noopener">habitation.gouv.qc.ca →</a></div>
+      <div class="ress"><h3>Info-Santé / Info-Social</h3><div class="tel">811</div><p>Conseils de santé et soutien psychosocial, 24 h sur 24, 7 jours sur 7.</p><a href="https://www.quebec.ca/" target="_blank" rel="noopener">quebec.ca →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" id="accessibilite">
+  <div class="cta">
+    <h2>Besoin d'installer une rampe ou d'adapter un domicile ?</h2>
+    <p>Une fois votre subvention obtenue, notre équipe installe rampes d'accès, mains courantes et solutions adaptées partout au Québec.</p>
+    <a class="btn" href="#">Demander une soumission gratuite</a>
+  </div>
+</section>
+
+<!-- AVERTISSEMENT -->
+<section class="section">
+  <div class="disclaimer">
+    <h3>⚠️ Avertissement important</h3>
+    <p>Ce site est un <strong>répertoire d'information gratuit et indépendant</strong>. Il n'est affilié à aucun gouvernement, organisme public ou entreprise privée mentionnés, et ne les représente pas.</p>
+    <p>Les renseignements (montants, conditions, statuts, coordonnées) sont fournis <strong>à titre indicatif seulement</strong> et peuvent changer sans préavis. Ils ne constituent <strong>ni un avis juridique, ni financier, ni fiscal, ni médical</strong>. La mention d'une entreprise privée n'est pas une recommandation.</p>
+    <p>Avant toute démarche, <strong>vérifiez l'information à la source officielle</strong> et consultez au besoin un professionnel qualifié. Nous déclinons toute responsabilité quant aux décisions prises sur la base de ce site.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="logo"><span class="fleur" style="color:var(--accent)">⚜</span> Aide Québec</div>
+  <p>Le répertoire indépendant des aides aux aînés, personnes handicapées et proches aidants.</p>
+  <div class="liens-pied"><a href="#commencer">Commencer</a><a href="#repertoire">Répertoire</a><a href="#guides">Guides</a><a href="#faq">FAQ</a><a href="#ressources">Ressources</a></div>
+  <p class="avis">Site d'information indépendant, sans lien avec les gouvernements ni avec les entreprises mentionnées. Information fournie à titre indicatif seulement. Vérifiez toujours l'admissibilité, les montants et le statut de chaque programme ou service auprès de l'organisme ou de l'entreprise responsable avant d'agir.</p>
+</footer>
+
+<script>
+const REGIONS=["Tout le Québec","Montréal","Capitale-Nationale (Québec)","Laval","Montérégie","Laurentides","Lanaudière","Outaouais","Estrie","Mauricie","Centre-du-Québec","Chaudière-Appalaches","Saguenay–Lac-Saint-Jean","Bas-Saint-Laurent","Abitibi-Témiscamingue","Côte-Nord","Gaspésie–Îles-de-la-Madeleine"];
+const CATEGORIES=["Toutes","Logement et accessibilité","Monte-escaliers et ascenseurs","Fauteuils roulants et aides techniques","Aide à domicile","Aînés et maintien à domicile","Proches aidants","Aide financière et crédits d'impôt","Transport","Emploi et éducation","Loisirs et culture"];
+
+/* p: 'provincial' | 'federal' | nom de région.  type: 'gouv' | 'prive' | 'orgi' */
+const SUBVENTIONS=[
+ {t:"Programme d'adaptation de domicile (PAD)",c:"Logement et accessibilité",p:"provincial",type:"gouv",m:"Jusqu'à 50 000 $ (option 1) · 12 000 $ (option 2)",s:"Vérifier le statut des inscriptions",d:"Aide pour adapter le domicile d'une personne handicapée : rampes d'accès, élargissement de portes, barres d'appui, salle de bain adaptée. Administré par la SHQ.",l:"https://www.habitation.gouv.qc.ca/programme/programme/programme-dadaptation-de-domicile"},
+ {t:"Programme Petits établissements accessibles (PEA)",c:"Logement et accessibilité",p:"provincial",type:"gouv",m:"Aide maximale 30 000 $",d:"Aide aux propriétaires ou locataires de petits commerces, organismes ou bureaux pour réduire les obstacles (rampes, portes, etc.).",l:"https://www.habitation.gouv.qc.ca/"},
+ {t:"AccèsLogis Québec",c:"Logement et accessibilité",p:"provincial",type:"gouv",m:"Varie selon le projet",d:"Logements sociaux et communautaires abordables, incluant des logements adaptés pour personnes handicapées.",l:"https://www.habitation.gouv.qc.ca/programme/programme/acceslogis-quebec"},
+ {t:"RénoRégion",c:"Logement et accessibilité",p:"provincial",type:"gouv",m:"Jusqu'à 12 000 $",d:"Aide aux propriétaires à revenu modeste en milieu rural pour corriger des défectuosités majeures de leur résidence.",l:"https://www.habitation.gouv.qc.ca/"},
+
+ {t:"Monte-escalier et plateforme élévatrice : financement",c:"Monte-escaliers et ascenseurs",p:"provincial",type:"gouv",m:"Couvert par le PAD (jusqu'à 50 000 $)",d:"L'installation d'un monte-escalier, d'une plateforme élévatrice ou d'un ascenseur résidentiel peut être financée par le Programme d'adaptation de domicile lorsqu'elle est jugée nécessaire.",l:"https://www.habitation.gouv.qc.ca/programme/programme/programme-dadaptation-de-domicile"},
+ {t:"Fournisseurs de monte-escaliers et ascenseurs",c:"Monte-escaliers et ascenseurs",p:"provincial",type:"prive",m:"Service privé · Comparez plusieurs soumissions",d:"Des entreprises privées installent monte-escaliers, plateformes et ascenseurs résidentiels. Demandez toujours quelques soumissions et vérifiez la licence RBQ de l'installateur.",l:""},
+
+ {t:"Programme d'aides techniques (fauteuils roulants)",c:"Fauteuils roulants et aides techniques",p:"provincial",type:"gouv",m:"Équipements fournis ou financés",d:"Fournit des équipements adaptés : fauteuils roulants (manuels et motorisés), marchettes, aides à la posture et à la mobilité, selon l'évaluation d'un professionnel.",l:"https://www.ramq.gouv.qc.ca/fr"},
+ {t:"Aides à la mobilité (RAMQ)",c:"Fauteuils roulants et aides techniques",p:"provincial",type:"gouv",m:"Couverture publique",d:"La RAMQ couvre, sous conditions, l'attribution et la réparation de certaines aides à la mobilité comme les fauteuils roulants et triporteurs.",l:"https://www.ramq.gouv.qc.ca/fr"},
+ {t:"Fournisseurs d'équipements de mobilité",c:"Fauteuils roulants et aides techniques",p:"provincial",type:"prive",m:"Service privé",d:"Détaillants et fournisseurs privés vendent et louent fauteuils roulants, scooters et aides à la mobilité. Vérifiez si une partie est remboursable par un programme public.",l:""},
+
+ {t:"Soutien à domicile (CLSC)",c:"Aide à domicile",p:"provincial",type:"gouv",m:"Services publics gratuits ou à faible coût",d:"Soins et aide aux tâches quotidiennes offerts par votre CLSC après une évaluation des besoins. Première étape recommandée pour le maintien à domicile.",l:"https://www.quebec.ca/sante/systeme-et-services-de-sante/services-a-domicile"},
+ {t:"Chèque emploi-service (CES)",c:"Aide à domicile",p:"provincial",type:"gouv",m:"Allocation pour embaucher une aide",d:"Permet, via le CLSC, de recevoir une allocation pour embaucher soi-même une personne qui offre des services d'aide à domicile.",l:"https://www.quebec.ca/sante/systeme-et-services-de-sante/services-a-domicile"},
+ {t:"Crédit d'impôt maintien à domicile des aînés",c:"Aide à domicile",p:"provincial",type:"gouv",m:"Jusqu'à 35 % des dépenses admissibles",d:"Crédit remboursable pour les 70 ans et plus couvrant des services à domicile (aide, entretien, sécurité).",l:"https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-maintien-a-domicile-des-aines/"},
+ {t:"Amika — soins et aide à domicile",c:"Aide à domicile",p:"provincial",type:"prive",m:"Service privé",d:"Entreprise privée offrant des services de soins et d'aide à domicile. Vérifiez la couverture dans votre région et les tarifs.",l:"https://www.soinsamika.com/"},
+ {t:"Solution Domicile",c:"Aide à domicile",p:"provincial",type:"prive",m:"Service privé",d:"Services privés d'aide et de soutien à domicile pour aînés et personnes en perte d'autonomie.",l:"https://www.solution-domicile.com/"},
+ {t:"Aide Domicile Québec",c:"Aide à domicile",p:"provincial",type:"prive",m:"Service privé",d:"Services privés d'aide à domicile : assistance aux tâches quotidiennes, accompagnement et répit.",l:"https://www.aidedomicilequebec.com/"},
+ {t:"Aide chez soi",c:"Aide à domicile",p:"provincial",type:"prive",m:"Service privé",d:"Services privés d'aide à domicile et de répit pour personnes aînées ou en perte d'autonomie.",l:"https://aidechezsoi.com/"},
+ {t:"Bien chez soi",c:"Aide à domicile",p:"provincial",type:"prive",m:"Service privé",d:"Services privés à domicile pour aînés : aide quotidienne, présence et accompagnement.",l:"https://www.bienchezsoi.ca/"},
+
+ {t:"Crédit d'impôt pour aidant naturel",c:"Proches aidants",p:"provincial",type:"gouv",m:"Jusqu'à 1 453 $ par proche",d:"Crédit pour la personne qui soutient un proche ayant une déficience, afin de reconnaître son rôle et alléger sa charge.",l:"https://www.revenuquebec.ca/fr/"},
+ {t:"Soutien et répit (L'Appui)",c:"Proches aidants",p:"provincial",type:"orgi",m:"Écoute et références gratuites",d:"Service Info-aidant : écoute, information et orientation vers des ressources de répit. Téléphone 1 855 852-7784.",l:"https://www.lappui.org/fr/"},
+
+ {t:"Crédit d'impôt pour personnes handicapées (CIPH)",c:"Aide financière et crédits d'impôt",p:"federal",type:"gouv",m:"Réduction d'impôt + porte d'entrée au REEI",d:"Crédit fédéral pour une déficience grave et prolongée. S'obtient avec le formulaire T2201 signé par un professionnel de la santé.",l:"https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/segments/deductions-credits-impot-personnes-handicapees/credit-impot-personnes-handicapees.html"},
+ {t:"Régime enregistré d'épargne-invalidité (REEI)",c:"Aide financière et crédits d'impôt",p:"federal",type:"gouv",m:"Jusqu'à 90 000 $ en subventions et bons",d:"Compte d'épargne fédéral pour les personnes admissibles au CIPH (0 à 49 ans) : SCEI jusqu'à 70 000 $ et BCEI jusqu'à 20 000 $ (sans cotisation requise).",l:"https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/regime-enregistre-epargne-invalidite-reei.html"},
+ {t:"Supplément pour enfant handicapé",c:"Aide financière et crédits d'impôt",p:"provincial",type:"gouv",m:"Versement mensuel (sans égard au revenu)",d:"Aide mensuelle de Retraite Québec aux familles ayant un enfant admissible.",l:"https://www.retraitequebec.gouv.qc.ca/fr/enfants/supplement-enfant-handicape/Pages/supplement-pour-enfant-handicape.aspx"},
+ {t:"Déductions pour frais médicaux",c:"Aide financière et crédits d'impôt",p:"federal",type:"gouv",m:"Réduction du revenu imposable",d:"Les frais médicaux liés au handicap (soins, équipements) peuvent réduire l'impôt à payer, au fédéral comme au provincial.",l:"https://www.revenuquebec.ca/fr/"},
+
+ {t:"Transport adapté — Montréal (STM)",c:"Transport",p:"Montréal",type:"gouv",m:"Service de transport collectif",d:"Le transport adapté de la STM dessert l'île de Montréal. Admission sur évaluation.",l:"https://www.stm.info/fr/transport-adapte/admission/demande-dadmission"},
+ {t:"Transport adapté — Québec (RTC)",c:"Transport",p:"Capitale-Nationale (Québec)",type:"gouv",m:"Service de transport collectif",d:"Le Réseau de transport de la Capitale offre le transport adapté dans la région de Québec.",l:"https://www.rtcquebec.ca/"},
+ {t:"Transport adapté — Laval (STL)",c:"Transport",p:"Laval",type:"gouv",m:"Service de transport collectif",d:"La Société de transport de Laval offre un service de transport adapté sur son territoire.",l:"https://www.stlaval.qc.ca/"},
+ {t:"Transport adapté — votre région",c:"Transport",p:"provincial",type:"gouv",m:"Service de transport collectif",d:"Chaque région a sa société ou son organisme de transport adapté. Communiquez avec votre municipalité ou MRC pour l'admission.",l:"https://www.quebec.ca/transports/transport-adapte"},
+ {t:"Adaptation de véhicule (PAV)",c:"Transport",p:"provincial",type:"gouv",m:"Aide financière",d:"Aide pour modifier un véhicule : commandes manuelles, rampes, ancrages pour fauteuil roulant.",l:"https://www.habitation.gouv.qc.ca/"},
+ {t:"Vignette de stationnement (SAAQ)",c:"Transport",p:"provincial",type:"gouv",m:"Permis de stationnement",d:"Vignette délivrée par la SAAQ donnant accès aux espaces de stationnement réservés.",l:"https://saaq.gouv.qc.ca/"},
+
+ {t:"Contrat d'intégration au travail (CIT)",c:"Emploi et éducation",p:"provincial",type:"gouv",m:"Subvention salariale + adaptation du poste",d:"Aide à l'employeur pour l'embauche et le maintien en emploi d'une personne handicapée : soutien au salaire et adaptation du poste. Via Services Québec.",l:"https://www.quebec.ca/emploi/personnes-handicapees"},
+ {t:"Aide financière aux études adaptée",c:"Emploi et éducation",p:"provincial",type:"gouv",m:"Bourses, prêts et allocations",d:"Aide adaptée aux personnes étudiantes handicapées, incluant des allocations pour besoins particuliers.",l:"https://www.quebec.ca/education/aide-financiere-aux-etudes"},
+
+ {t:"Accompagnement en loisir (PACL)",c:"Loisirs et culture",p:"provincial",type:"gouv",m:"Soutien à l'embauche d'accompagnateurs",d:"Programme soutenant l'accompagnement des personnes handicapées dans les activités de loisir et de sport. Géré régionalement par les associations de loisir (ARLPH).",l:"https://aqlph.qc.ca/"},
+ {t:"Vignette d'accompagnement touristique et de loisir (VATL)",c:"Loisirs et culture",p:"provincial",type:"orgi",m:"Carte gratuite",d:"Carte permettant à un accompagnateur d'entrer gratuitement dans des lieux touristiques et de loisir participants.",l:"https://aqlph.qc.ca/"}
+];
+
+/* Ressources locales par région (santé + transport) */
+const TRANSIT={"Montréal":"STM","Capitale-Nationale (Québec)":"RTC","Laval":"STL","Montérégie":"exo / RTL","Outaouais":"STO","Estrie":"STS (Sherbrooke)","Mauricie":"STTR (Trois-Rivières)","Saguenay–Lac-Saint-Jean":"STS (Saguenay)"};
+
+const ARTICLES=[
+ {titre:"Le crédit d'impôt pour personnes handicapées (CIPH) : commencez ici",meta:"À lire en premier",ic:"📝",corps:`
+  <svg class="banniere" viewBox="0 0 600 150"><rect width="600" height="150" fill="#eaf2f8"/><circle cx="520" cy="40" r="60" fill="#d98324" opacity="0.18"/><rect x="40" y="35" width="120" height="80" rx="8" fill="#fff" stroke="#1e6091" stroke-width="3"/><line x1="58" y1="58" x2="142" y2="58" stroke="#1e6091" stroke-width="4"/><line x1="58" y1="76" x2="142" y2="76" stroke="#cfe0ec" stroke-width="4"/><line x1="58" y1="92" x2="110" y2="92" stroke="#cfe0ec" stroke-width="4"/><path d="M180 95 l18 18 36 -40" stroke="#2e7d52" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <p class="article-meta">À lire en premier</p>
+  <p>Le crédit d'impôt pour personnes handicapées (CIPH) est souvent la <strong>première démarche à faire</strong>, car il ouvre la porte à plusieurs autres programmes, dont le REEI.</p>
+  <h4>Qui est admissible ?</h4><p>Une personne atteinte d'une déficience grave et prolongée de ses fonctions physiques ou mentales, qui dure (ou devrait durer) au moins 12 mois.</p>
+  <h4>Comment l'obtenir ?</h4><ul><li>Remplir le formulaire <strong>T2201</strong> avec un professionnel de la santé.</li><li>L'envoyer à l'Agence du revenu du Canada pour approbation.</li><li>Une fois accepté, le crédit réduit l'impôt et peut parfois être transféré à un proche.</li></ul>
+  <p>Un refus n'est pas la fin : on peut demander une révision avec des précisions médicales.</p>`},
+ {titre:"Financer un monte-escalier, un ascenseur ou une rampe",meta:"Accessibilité",ic:"🛗",corps:`
+  <svg class="banniere" viewBox="0 0 600 150"><rect width="600" height="150" fill="#e3f1e9"/><rect x="60" y="30" width="90" height="90" fill="#fff" stroke="#2e7d52" stroke-width="3"/><path d="M70 110 l0 -15 18 0 0 -15 18 0 0 -15 18 0 0 -15" stroke="#2e7d52" stroke-width="5" fill="none"/><rect x="150" y="86" width="40" height="34" rx="4" fill="#1e6091"/><line x1="170" y1="86" x2="170" y2="40" stroke="#d98324" stroke-width="5"/><circle cx="500" cy="50" r="55" fill="#2e7d52" opacity="0.12"/></svg>
+  <p>Adapter un logement coûte cher, mais plusieurs programmes existent.</p>
+  <h4>Le Programme d'adaptation de domicile (PAD)</h4><p>Administré par la SHQ, il finance les travaux nécessaires pour entrer, sortir et circuler en sécurité — y compris monte-escaliers et plateformes élévatrices quand c'est justifié.</p>
+  <ul><li><strong>Option 1 :</strong> jusqu'à 50 000 $, avec l'aide d'un ergothérapeute.</li><li><strong>Option 2 :</strong> jusqu'à 12 000 $, travaux choisis dans une liste.</li></ul>
+  <p><strong>Conseil :</strong> vérifiez le statut du programme auprès de la SHQ (1 800 463-4315) et demandez plusieurs soumissions à des installateurs détenant une licence RBQ.</p>`},
+ {titre:"L'aide à domicile : public et privé, comment ça marche",meta:"Aide à domicile",ic:"🏠",corps:`
+  <svg class="banniere" viewBox="0 0 600 150"><rect width="600" height="150" fill="#ece5f3"/><path d="M70 95 L120 55 L170 95 Z" fill="#6b4e8f"/><rect x="85" y="95" width="70" height="40" fill="#fff" stroke="#6b4e8f" stroke-width="3"/><path d="M260 90 C244 78 246 64 256 64 C262 64 262 70 262 70 C262 70 262 64 268 64 C278 64 280 78 260 90 Z" fill="#d98324"/></svg>
+  <p>Pour rester chez soi, l'aide à domicile combine souvent services publics et privés.</p>
+  <h4>Du côté public</h4><ul><li><strong>CLSC :</strong> évaluation gratuite des besoins, puis services de soins et d'aide.</li><li><strong>Chèque emploi-service :</strong> allocation pour embaucher soi-même une aide, via le CLSC.</li><li><strong>Crédit d'impôt maintien à domicile :</strong> pour les 70 ans et plus.</li></ul>
+  <h4>Du côté privé</h4><p>Des entreprises offrent de l'aide à domicile (préposés, répit, accompagnement). Les tarifs et la couverture varient selon la région — comparez et demandez si une partie est remboursable.</p>`},
+ {titre:"Aînés : rester chez soi en sécurité",meta:"Aînés",ic:"👵",corps:`
+  <svg class="banniere" viewBox="0 0 600 150"><rect width="600" height="150" fill="#eaf2f8"/><circle cx="110" cy="60" r="22" fill="#1e6091"/><path d="M78 120 q32 -38 64 0 Z" fill="#1e6091"/><path d="M250 100 l40 0" stroke="#d98324" stroke-width="6" stroke-linecap="round"/><circle cx="300" cy="100" r="6" fill="#d98324"/></svg>
+  <p>La majorité des aînés veulent vieillir à la maison. Plusieurs aides le facilitent.</p>
+  <ul><li><strong>Crédit d'impôt maintien à domicile :</strong> jusqu'à 35 % de dépenses admissibles (70 ans et plus).</li><li><strong>Services du CLSC :</strong> aide aux tâches, soins à domicile.</li><li><strong>Adaptation du domicile :</strong> rampes, barres d'appui, monte-escalier.</li></ul>
+  <p>Première étape : appeler votre CLSC pour une évaluation, qui sert souvent de base aux autres demandes.</p>`},
+ {titre:"Proches aidants : vous n'êtes pas seul",meta:"Proches aidants",ic:"🤝",corps:`
+  <svg class="banniere" viewBox="0 0 600 150"><rect width="600" height="150" fill="#e3f1e9"/><path d="M120 95 C96 73 98 52 116 52 C126 52 126 62 126 62 C126 62 126 52 136 52 C154 52 156 73 120 95 Z" fill="#2e7d52"/><path d="M250 80 q24 16 48 0" stroke="#d98324" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+  <p>Prendre soin d'un proche est exigeant. Des ressources existent pour vous aussi.</p>
+  <ul><li><strong>Info-aidant (L'Appui) :</strong> 1 855 852-7784, lun-ven 8 h à 18 h.</li><li><strong>Crédit d'impôt pour aidant naturel :</strong> reconnaît votre rôle.</li><li><strong>Services de répit :</strong> pour souffler et préserver votre santé.</li></ul>
+  <p>Prendre soin de soi n'est pas un luxe : c'est ce qui permet de continuer à aider.</p>`}
+];
+
+const FAQS=[
+ {q:"Par quoi devrais-je commencer ?",r:"Pour une personne handicapée, le crédit d'impôt pour personnes handicapées (CIPH) est souvent la première étape, car il ouvre l'accès à d'autres programmes comme le REEI. Pour un aîné, commencez par une évaluation au CLSC."},
+ {q:"Quelle est la différence entre une aide gouvernementale et un service privé ?",r:"Les aides gouvernementales (étiquette verte ou orange) sont des programmes publics, souvent gratuits ou subventionnés. Les services privés (étiquette mauve) sont des entreprises payantes. Nous les présentons pour information; ce n'est pas une recommandation."},
+ {q:"Le monte-escalier est-il couvert par une subvention ?",r:"Il peut l'être par le Programme d'adaptation de domicile (PAD) lorsqu'il est jugé nécessaire pour circuler en sécurité. Faites évaluer le besoin et vérifiez le statut du programme auprès de la SHQ."},
+ {q:"Comment obtenir un fauteuil roulant ?",r:"Le Programme d'aides techniques et la RAMQ couvrent, sous conditions, l'attribution de fauteuils roulants après évaluation d'un professionnel. Des fournisseurs privés en vendent et en louent également."},
+ {q:"Ces aides sont-elles cumulables ?",r:"Souvent oui, mais certains programmes ont des restrictions liées au revenu ou empêchent deux aides pour le même besoin. Vérifiez les conditions de chacun."},
+ {q:"Faut-il payer pour faire une demande ?",r:"Non. Les demandes auprès des programmes gouvernementaux sont gratuites. Méfiez-vous de quiconque exige des frais pour « garantir » une subvention publique."},
+ {q:"Que faire en cas de refus ?",r:"Vous pouvez généralement demander une révision. Contactez l'organisme pour connaître la procédure et les délais; un refus peut souvent être renversé avec des précisions."},
+ {q:"Est-ce que ce site fait les demandes à ma place ?",r:"Non. C'est un répertoire d'information. Il vous oriente vers les bonnes sources, mais c'est vous (ou un organisme d'accompagnement) qui faites les demandes."}
+];
+
+let catActive="Toutes";
+function init(){
+ const sel=document.getElementById('region');
+ REGIONS.forEach(r=>{const o=document.createElement('option');o.value=r;o.textContent=r;sel.appendChild(o);});
+ const chips=document.getElementById('chips');
+ CATEGORIES.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c===catActive?' actif':'');b.textContent=c;b.dataset.cat=c;b.onclick=()=>setCat(c);chips.appendChild(b);});
+ document.getElementById('articles').innerHTML=ARTICLES.map((a,i)=>itemHTML('a'+i,a.ic,a.titre,a.corps)).join('');
+ document.getElementById('faqs').innerHTML=FAQS.map((f,i)=>itemHTML('f'+i,'',f.q,'<p>'+f.r+'</p>')).join('');
+ rendre();
+}
+function setCat(c){catActive=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('actif',x.dataset.cat===c));rendre();}
+function lancerRecherche(){rendre();aqGo('repertoire');}
+function aqGo(id){var el=document.getElementById(id);if(!el)return;if(window.aqScrollToEl){window.aqScrollToEl(el);}else{el.scrollIntoView({behavior:'smooth'});}}
+function filtrer(c){setCat(c);aqGo('repertoire');}
+function itemHTML(id,ic,titre,corps){const icone=ic?'<span class="ic">'+ic+'</span>':'';return '<div class="item" id="'+id+'"><div class="item-tete" onclick="bascule(\''+id+'\')"><span class="gauche">'+icone+'<span>'+titre+'</span></span><span class="plus">+</span></div><div class="item-corps"><div class="item-corps-inner">'+corps+'</div></div></div>';}
+function bascule(id){const it=document.getElementById(id);const corps=it.querySelector('.item-corps');const ouvert=it.classList.toggle('ouvert');corps.style.maxHeight=ouvert?(corps.scrollHeight+60)+'px':'0';}
+function rendre(){
+ const region=document.getElementById('region').value;
+ const q=document.getElementById('recherche').value.trim().toLowerCase();
+ document.getElementById('titre-region').textContent=region;
+ // bandeau local
+ const boite=document.getElementById('boite-region');
+ if(region!=='Tout le Québec'){
+   const tr=TRANSIT[region]||'votre société de transport régionale';
+   boite.style.display='block';
+   boite.innerHTML='<strong>Ressources locales — '+region+' :</strong> pour le soutien à domicile et l\'évaluation des besoins, contactez votre CISSS ou CIUSSS. Le transport adapté est assuré par '+tr+'. Pour le loisir, communiquez avec l\'association régionale (ARLPH).';
+ } else { boite.style.display='none'; }
+ const liste=SUBVENTIONS.filter(s=>{
+   const prov=(s.p==='provincial'||s.p==='federal');
+   const okRegion=(region==='Tout le Québec')||prov||(s.p===region);
+   const okCat=(catActive==='Toutes')||(s.c===catActive);
+   const okQ=!q||(s.t+' '+s.d).toLowerCase().includes(q);
+   return okRegion&&okCat&&okQ;
+ });
+ document.getElementById('compte').textContent=liste.length+(liste.length>1?' résultats':' résultat');
+ const grille=document.getElementById('grille');
+ if(liste.length===0){grille.innerHTML='<div class="vide">Aucun résultat. Essayez une autre catégorie ou un autre mot-clé.</div>';return;}
+ grille.innerHTML=liste.map(s=>{
+   let portee,classe;
+   if(s.type==='prive'){portee='Service privé';classe='tag-prive';}
+   else if(s.p==='federal'){portee='Canada (fédéral)';classe='tag-fed';}
+   else if(s.p==='provincial'){portee='Tout le Québec';classe='tag-portee';}
+   else{portee=s.p;classe='tag-portee';}
+   const statut=s.s?'<span class="tag tag-statut">'+s.s+'</span>':'';
+   const bouton=s.l?'<a class="lien" href="'+s.l+'" target="_blank" rel="noopener">'+(s.type==='prive'?'Visiter le site →':'Site officiel →')+'</a>':'<a class="lien a-completer" href="#">Lien à ajouter</a>';
+   const montant=s.m?'<div class="montant">💰 '+s.m+'</div>':'';
+   return '<div class="carte"><div class="tags"><span class="tag tag-cat">'+s.c+'</span><span class="tag '+classe+'">'+portee+'</span>'+statut+'</div><h3>'+s.t+'</h3><div class="desc">'+s.d+'</div>'+montant+bouton+'</div>';
+ }).join('');
+}
+init();
+</script>
+<script>
+(function(){
+  var inFrame = window.parent !== window;
+  function ph(){ if(inFrame){ parent.postMessage({aqHeight:document.documentElement.scrollHeight},'*'); } }
+  window.addEventListener('load',ph);
+  window.addEventListener('resize',ph);
+  document.addEventListener('click',function(){ setTimeout(ph,450); });
+  setInterval(ph,1500);
+  if(inFrame){
+    window.aqScrollToEl=function(el){ var y=el.getBoundingClientRect().top + window.scrollY; parent.postMessage({aqScrollTo:y},'*'); };
+    document.addEventListener('click',function(e){
+      var a=e.target.closest && e.target.closest('a[href^="#"]');
+      if(a){ var id=a.getAttribute('href').slice(1);
+        if(id){ var el=document.getElementById(id); if(el){ e.preventDefault(); window.aqScrollToEl(el); } } }
+    });
+  }
+})();
+</script>
+</body>
+</html>
