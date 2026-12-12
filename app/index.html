@@ -328,6 +328,18 @@ footer .avis{font-size:.85rem}
 .aq-ramp-quick{display:inline-flex;align-items:center;min-height:44px;padding:.65rem .9rem;border:1px solid #ddd2e9;border-radius:4px;background:transparent;color:#fff;font:inherit;font-weight:600;cursor:pointer}
 .aq-ramp-quick:hover{background:white;color:#4b2875}
 @media(max-width:560px){.aq-ramp-result{grid-template-columns:1fr;gap:.45rem}.aq-ramp-actions a,.aq-ramp-quick{width:100%;justify-content:center}}
+
+/* Résultat immédiat des recherches de rampes */
+.aq-ramp-live[hidden]{display:none!important}
+.aq-ramp-live{margin-top:.8rem;background:#fff;border-left:5px solid #f5bf37;border-radius:6px;padding:1rem 1.15rem;color:#302044;box-shadow:0 6px 18px #24133c22}
+.aq-ramp-live-label{display:block;font-size:.72rem;letter-spacing:.06em;font-weight:700;color:#006d9c;margin-bottom:.3rem}
+.aq-ramp-live h2{color:#4b2875;font-size:1.5rem;margin:0 0 .4rem}
+.aq-ramp-live p{color:#302044;margin:.3rem 0;font-size:.94rem}
+.aq-ramp-live-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.65rem 0}
+.aq-ramp-live-actions a{display:inline-flex;align-items:center;background:#4b2875;color:white;text-decoration:none;border-radius:4px;min-height:44px;padding:.55rem .8rem;font-size:.88rem;font-weight:700}
+.aq-ramp-live-actions a+a{color:#4b2875;background:white;border:1px solid #4b2875}
+.aq-ramp-live p.aq-ramp-live-disclosure{font-size:.8rem;color:#4b495b}
+@media(max-width:560px){.aq-ramp-live-actions a{width:100%;justify-content:center}}
 </style>
 <link rel="canonical" href="https://allocation-adulte-handicape.ca/">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -372,7 +384,7 @@ footer .avis{font-size:.85rem}
         <select aria-label="Région du Québec" id="region" onchange="rendre()"></select>
         <input aria-label="Rechercher dans le répertoire" id="recherche" type="text" placeholder="Rechercher (rampe, fauteuil, aide à domicile…)" oninput="rendre()" onkeydown="if(event.key==='Enter')lancerRecherche()">
         <button id="btn-recherche" onclick="lancerRecherche()">Rechercher</button>
-      </div><div class="aq-hero-links"><a href="#carte-quebec">Explorer la carte du Québec →</a><a href="#ressources">Parler à quelqu’un →</a><button type="button" class="aq-ramp-quick" onclick="aqSearchRamp()">Je cherche une rampe d’accès →</button></div>
+      </div><aside id="aq-ramp-live" class="aq-ramp-live" aria-label="Fournisseur de rampes d’accès" hidden><span class="aq-ramp-live-label">FOURNISSEUR PRIVÉ · LIEN COMMERCIAL</span><h2>Groupe We Care</h2><p>Rampes d’accès pour fauteuils roulants au Québec — vente, location et installation.</p><div class="aq-ramp-live-actions"><a href="https://www.groupewecare.ca/rampe-pour-handicape/?utm_source=aide_quebec&amp;utm_medium=referral&amp;utm_campaign=accessibilite&amp;utm_content=recherche_immediate" target="_blank" rel="sponsored noopener">Voir les rampes et demander une soumission →</a><a href="/subvention-rampe-acces-handicape.html">Aides financières</a></div><p class="aq-ramp-live-disclosure">Groupe We Care est lié à l’éditeur d’Aide Québec. Ce fournisseur privé ne gère pas les subventions; son choix est facultatif.</p></aside><div class="aq-hero-links"><a href="#carte-quebec">Explorer la carte du Québec →</a><a href="#ressources">Parler à quelqu’un →</a><button type="button" class="aq-ramp-quick" onclick="aqSearchRamp()">Je cherche une rampe d’accès →</button></div>
     </div>
     <div class="hero-img">
       <svg viewBox="0 0 510 425" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration d’une personne en fauteuil roulant et de sa proche aidante devant une maison">
@@ -754,7 +766,7 @@ function init(){
  rendre();
 }
 function setCat(c){catActive=c;document.querySelectorAll('.chip').forEach(x=>{x.classList.toggle('actif',x.dataset.cat===c);x.setAttribute('aria-pressed',String(x.dataset.cat===c));});rendre();}
-function lancerRecherche(){rendre();aqGo('repertoire');}
+function lancerRecherche(){rendre();const q=normaliser(document.getElementById('recherche').value.trim());aqGo(aqIsRampQuery(q)?'aq-ramp-result':'repertoire');}
 function aqGo(id){var el=document.getElementById(id);if(!el)return;if(window.aqScrollToEl){window.aqScrollToEl(el);}else{el.scrollIntoView({behavior:'smooth'});}}
 function filtrer(c){setCat(c);aqGo('repertoire');}
 function itemHTML(id,ic,titre,corps){const icone=ic?'<span class="ic">'+ic+'</span>':'';return '<div class="item" id="'+id+'"><div class="item-tete" onclick="bascule(\''+id+'\')"><span class="gauche">'+icone+'<span>'+titre+'</span></span><span class="plus">+</span></div><div class="item-corps"><div class="item-corps-inner">'+corps+'</div></div></div>';}
@@ -766,12 +778,14 @@ function aqIsRampQuery(q){
 function aqSearchRamp(){
  document.getElementById('recherche').value='rampe';
  setCat('Toutes');
- aqGo('repertoire');
+ aqGo('aq-ramp-live');
 }
 function rendre(){
  const region=document.getElementById('region').value;
  const q=normaliser(document.getElementById('recherche').value.trim());
  const rampQuery=aqIsRampQuery(q);
+ const immediate=document.getElementById('aq-ramp-live');
+ if(immediate)immediate.hidden=!rampQuery;
  const rampPanel=document.getElementById('aq-ramp-result');
  if(rampPanel)rampPanel.hidden=!(rampQuery||(!q&&catActive==='Logement et accessibilité'));
  document.getElementById('titre-region').textContent=region;
@@ -785,14 +799,14 @@ function rendre(){
  const liste=SUBVENTIONS.filter(s=>{
    const prov=(s.p==='provincial'||s.p==='federal');
    const okRegion=(region==='Tout le Québec')||prov||(s.p===region);
-   const okCat=(catActive==='Toutes')||(s.c===catActive);
+   const okCat=(catActive==='Toutes')||(s.c===catActive)||(rampQuery&&s.c==='Logement et accessibilité');
    const searchText=normaliser(s.t+' '+s.d+' '+s.c);
    const okQ=!q||searchText.includes(q)||(rampQuery&&s.type!=='prive'&&s.c==='Logement et accessibilité'&&/\brampes?\b/.test(searchText));
    return okRegion&&okCat&&okQ;
  });
  document.getElementById('compte').textContent=liste.length+(liste.length>1?' résultats du répertoire':' résultat du répertoire')+(rampPanel&&!rampPanel.hidden?' · 1 fournisseur privé distinct':'');
  const grille=document.getElementById('grille');
- if(liste.length===0){grille.innerHTML='<div class="vide">Aucun résultat. Essayez une autre catégorie ou un autre mot-clé.</div>';return;}
+ if(liste.length===0){grille.innerHTML=rampQuery?'<div class="vide">Aucune aide publique ne correspond aux filtres actuels. Consultez le guide des subventions ci-dessus.</div>':'<div class="vide">Aucun résultat. Essayez une autre catégorie ou un autre mot-clé.</div>';return;}
  grille.innerHTML=liste.map(s=>{
    let portee,classe;
    if(s.type==='prive'){portee='Service privé';classe='tag-prive';}
