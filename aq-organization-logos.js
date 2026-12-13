@@ -64,7 +64,18 @@ const logos=Object.freeze({
   "transportvasy.qc.ca": "https://transportvasy.qc.ca/documents/images/logos/l_transportvasy.png",
   "rapho.org": "https://rapho.org/wp-content/uploads/2022/09/logo.png",
   "alzheimerestrie.com": "https://alzheimer.ca/estrie/themes/custom/alz_base/logo--fr.png",
-  "sahr.ca": "https://alzheimer.ca/hautrichelieu/themes/custom/alz_base/logo--fr.png"
+  "sahr.ca": "https://alzheimer.ca/hautrichelieu/themes/custom/alz_base/logo--fr.png",
+  "soinsamika.com": "https://www.soinsamika.com/cdn/shop/files/logo-amika-resize-fr.png?v=1746009757&width=400",
+  "bienchezsoi.ca": "https://bienchezsoi.ca/medias/logo.png?w=1920",
+  "abcharlevoix.com": "https://abcharlevoix.com/wp-content/uploads/2024/03/LogoCAB-Charlevoix-1.png",
+  "cabml.ca": "https://cabml.ca/client_file/themes/logos/logo_tag.png?rand=512904",
+  "cabboucherville.ca": "https://www.cabboucherville.ca/client_file/themes/logos/logo_tag.svg",
+  "cabgc.org": "https://cabgc.org/client_file/themes/logos/logo_tag.png?rand=533943",
+  "cabchicchocs.ca": "https://cabchicchocs.ca/client_file/themes/logos/logo_tag.png?rand=387523",
+  "cabhsf.org": "https://cabhsf.org/wp-content/uploads/2026/05/cabh-horizontal-rgb.svg",
+  "cabmrccoaticook.org": "https://cabmrccoaticook.org/images/logo-inverse.png",
+  "cabvalleyfield.com": "https://cabvalleyfield.com/app/themes/cab/images/logo_cab.jpg",
+  "cabmontcalm.com": "https://cabmontcalm.com/client_file/themes/logos/logo_tag.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
