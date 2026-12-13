@@ -33,7 +33,7 @@ function logoFor(href,title){
  if(host==="parkinsonquebec.ca"&&!/parkinson quebec/.test(name))return "";
  if(host==="popotes.org"&&!/popote|regroupement/.test(name))return "";
  if(host==="lappui.org"&&!/appui|info.aidant/.test(name))return "";
- return Object.hasOwn(logos,host)?logos[host]:"";
+ return Object.prototype.hasOwnProperty.call(logos,host)?logos[host]:"";
 }
 const NS="http://www.w3.org/2000/svg";
 function fallback(mark,href,title){
@@ -49,7 +49,7 @@ const waiting=new WeakMap();
 const observer="IntersectionObserver" in window?new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;observer.unobserve(entry.target);const task=waiting.get(entry.target);if(task){waiting.delete(entry.target);task();}}},{rootMargin:"0px"}):null;
 function markFor(href,title){
  const mark=document.createElement("span");mark.className="aq-org-mark";mark.setAttribute("aria-hidden","true");const generic=fallback(mark,href,title);const src=logoFor(href,title);
- if(src){const load=()=>{const img=document.createElement("img");img.alt="";img.width=48;img.height=48;img.loading="lazy";img.decoding="async";img.referrerPolicy="no-referrer";img.hidden=true;img.addEventListener("load",()=>{generic.hidden=true;generic.setAttribute("hidden","");img.hidden=false;},{once:true});img.addEventListener("error",()=>img.remove(),{once:true});mark.append(img);img.src=src;};if(observer){waiting.set(mark,load);observer.observe(mark);}else load();}
+ if(src){const load=()=>{const img=document.createElement("img");img.alt="";img.width=48;img.height=48;img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";img.hidden=true;img.addEventListener("load",()=>{generic.hidden=true;generic.setAttribute("hidden","");img.hidden=false;},{once:true});img.addEventListener("error",()=>img.remove(),{once:true});mark.append(img);img.src=src;};if(observer){waiting.set(mark,load);observer.observe(mark);}else load();}
  return mark;
 }
 function enhance(card){
