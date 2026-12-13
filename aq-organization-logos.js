@@ -122,7 +122,21 @@ const logos=Object.freeze({
   "captchpl.org": "https://www.captchpl.org/wp-content/uploads/2020/01/logo.png",
   "asepl.org": "https://static.wixstatic.com/media/8b19d1_3b1b8ca9482d48c5acb5c0104490697a~mv2.png/v1/fill/w_290,h_70,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20clair%20copie.png",
   "albatrosquebec.ca": "https://albatrosquebec.ca/wp-content/uploads/2021/10/albatros-logo-bleu.svg",
-  "associationtroublesanxieuxcotenord.com": "https://associationtroublesanxieuxcotenord.com/wp-content/uploads/2025/03/Associat-logo-trans.png"
+  "associationtroublesanxieuxcotenord.com": "https://associationtroublesanxieuxcotenord.com/wp-content/uploads/2025/03/Associat-logo-trans.png",
+  "acsmmontreal.qc.ca": "https://acsmmontreal.qc.ca/wp-content/uploads/2023/02/CMHA-logo-french-2-1.svg",
+  "centredesoutienentraidants.com": "https://www.centredesoutienentraidants.com/wp-content/uploads/2020/01/logo.svg",
+  "reseauaidancemonteregie.org": "https://reseauaidancemonteregie.org/wp-content/uploads/2025/09/RAM_Logo-2-200x70.png",
+  "maisonsdeslucioles.ca": "https://maisonsdeslucioles.ca/app/uploads/2022/12/logo.svg",
+  "servicesauxaines.org": "https://servicesauxaines.org/wp-content/themes/SAC/assets/images/im_logo-fr.svg",
+  "etoiledepacho.ca": "https://etoiledepacho.ca/wp-content/uploads/2025/09/etoile-de-pacho-logo-e1762442493402.png",
+  "lmdp.org": "https://lmdp.org/gestion/wp-content/uploads/2020/08/logo-lmdp.png",
+  "aidantsvalleebatiscan.org": "https://www.aidantsvalleebatiscan.org//wp-content/uploads/2024/07/logo-aidants-vallee-batiscan.png",
+  "prochesaidantsdeschenaux.com": "https://prochesaidantsdeschenaux.com/wp-content/uploads/2023/04/Logo-proche-aidant-des-chenaux-1.png",
+  "michel-sarrazin.ca": "https://michel-sarrazin.ca/themes/default/images/common/logo.png",
+  "sebreakeyville.ca": "https://sebreakeyville.ca/uploads/3/7/1/8/37188555/editor/service-d-entraide-logo.png?1746217912",
+  "lahalte.ca": "https://i0.wp.com/lahalte.ca/wp-content/uploads/2026/11/Logo_final_40e_020426-Mise_en_page_1-removebg-preview.png?resize=438%2C256&ssl=1",
+  "apacn.org": "https://j67zg8jyqnxe.cdn.fastcloudwp.com/2016/11/logo-association-des-proches-aidants-de-la-capitale-nationale-2.png",
+  "lienpartage.org": "https://lienpartage.org/attachments/Logo/lien-partage_1.jpg"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
