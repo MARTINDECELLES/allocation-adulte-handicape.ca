@@ -75,7 +75,21 @@ const logos=Object.freeze({
   "cabhsf.org": "https://cabhsf.org/wp-content/uploads/2026/05/cabh-horizontal-rgb.svg",
   "cabmrccoaticook.org": "https://cabmrccoaticook.org/images/logo-inverse.png",
   "cabvalleyfield.com": "https://cabvalleyfield.com/app/themes/cab/images/logo_cab.jpg",
-  "cabmontcalm.com": "https://cabmontcalm.com/client_file/themes/logos/logo_tag.png"
+  "cabmontcalm.com": "https://cabmontcalm.com/client_file/themes/logos/logo_tag.png",
+  "kamaide.com": "https://kamaide.com/wp-content/themes/eesad/img/logo_kamaide.png",
+  "coupdemainadomicile.com": "https://static.wixstatic.com/media/de6cdb_5cc1796d631d4ae0a6ec49e50e6cd00b~mv2.png/v1/fill/w_138,h_90,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo.png",
+  "cooplsje.com": "https://cdn.prod.website-files.com/6a3d680e5f8d367f474ee62f/6a3e7c98988d8fb565eaa563_97a8eaeb636b5b45d9d41e729276520c_Logo_aidechezsoi_hor_coul.png",
+  "aidechezsoindl.ca": "https://www.aidechezsoindl.ca/wp-content/uploads/2025/01/logo-vertical_aidechezsoi-ndl.png",
+  "acsrs.coop": "https://acsrs.coop/wp-content/uploads/2025/07/Logo-ACS_royaume-saguenay_c.png",
+  "aideadomicilequebec.com": "https://aideadomicilequebec.com/sites/aideadomicilequebec.com/files/logo-capdiamant.png",
+  "tempsdaidechezsoi.com": "https://tempsdaidechezsoi.com/wp-content/uploads/2025/06/logo-Temps-dAide-Chez-Soi.png",
+  "agencepourvivrechezsoi.com": "https://agencepourvivrechezsoi.com/wp-content/themes/eesad/img/logo.png",
+  "cadmaski.com": "https://cadmaski.com/wp-content/uploads/2023/04/logo-cadmaski.webp",
+  "aidechezsoideschenaux.com": "https://aidechezsoideschenaux.com/img/logo-light.html",
+  "aidesmekinac.ca": "https://aidesmekinac.ca/wp-content/uploads/2023/01/aide-chez-soi-mekinac-logo-300x193.png",
+  "interville.ca": "https://www.interville.ca/wp-content/uploads/2019/10/logo-interville.png",
+  "aideadomicilecoaticook.com": "https://aideadomicilecoaticook.com/wp-content/themes/eesad/img/logo_eesad-coaticook.png",
+  "aidedomicilehsf.com": "https://aidedomicilehsf.com/wp-content/themes/eesad/img/logo-hsf.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
