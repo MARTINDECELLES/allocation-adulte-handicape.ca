@@ -22,7 +22,33 @@ const logos=Object.freeze({
   "parkinsonestrie.org": "https://parkinsonestrie.org/wp-content/themes/NGV/assets/src/img/logo-min.svg",
   "cabgatineau.com": "https://cabgatineau.com/client_file/themes/logos/logo_tag.png",
   "cabacces.ca": "https://www.cabacces.ca/client_file/themes/logos/logo_tag.jpg",
-  "sto.ca": "https://www.sto.ca/site/assets/files/1042/sto_logo.svg"
+  "sto.ca": "https://www.sto.ca/site/assets/files/1042/sto_logo.svg",
+  "procheaidance.quebec": "https://procheaidance.quebec/wp-content/uploads/2026/04/logopaqc-header.svg",
+  "revenuquebec.ca": "https://www.revenuquebec.ca/_assets/2de4d468cde668d9af75f4a7863e2331/Images/logo.svg?1796225348",
+  "stm.info": "https://www.stm.info/img/logo_stm_chevrons.svg",
+  "alzheimermontreal.ca": "https://alzheimermontreal.ca/wp-content/uploads/2025/04/FR-Logo45-droite-300x49.png",
+  "alzheimerlaurentides.com": "https://alzheimerlaurentides.com/wp-content/uploads/2024/12/cropped-cropped-logo-300x82.jpg",
+  "alzheimerchap.qc.ca": "https://alzheimerchap.qc.ca/includes/images/logo-small3v2.jpg",
+  "repit-ressource.com": "https://repit-ressource.com/wp-content/uploads/2021/01/logo-principal.svg",
+  "amelys.ca": "https://amelys.ca/wp-content/uploads/2023/05/logo-couleur-fr-300x87.png",
+  "groupewecare.ca": "https://www.groupewecare.ca/wp-content/uploads/2025/08/groupewecare-logo-696-696.webp",
+  "cabquebec.org": "https://cabquebec.org/wp-content/uploads/2026/03/logocab-05-300x120.png",
+  "cabmtl-nord.org": "https://cabmtl-nord.org/wp-content/uploads/2023/03/Logo-CAB.png",
+  "cabgranby.ca": "https://www.cabgranby.ca/wp-content/uploads/2024/03/LOGO-CABG-480x240.png",
+  "cabhsm.org": "https://cabhsm.org/client_file/themes/logos/logo_tag.png?rand=606486",
+  "cabportcartier.com": "https://cabportcartier.com/client_file/themes/logos/logo_tag.png",
+  "lenordest.org": "https://static.wixstatic.com/media/1deee5_b868421ee71a4107b6e424da61b67d7c~mv2.png/v1/fill/w_157,h_68,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/nordest%20petit_sans%20bas.png",
+  "cabdesiles.com": "https://cabdesiles.com/client_file/themes/logos/logo_tag.png?rand=617746",
+  "cabmatapedia.com": "https://cabmatapedia.com/client_file/themes/logos/logo_tag.png?rand=768950",
+  "cabdesmoulins.org": "https://cabdesmoulins.org/client_file/themes/logos/logo_tag.png?rand=817253",
+  "cabmrclassomption.com": "https://cabmrclassomption.com/client_file/themes/logos/logo_tag.png?rand=399650",
+  "cabartisans.org": "https://cabartisans.org/images/logo@2x.png",
+  "cab-laurentides.org": "https://static.wixstatic.com/media/eafb44_9207a30c9b5d4137918c236475ea1117~mv2.png/v1/fill/w_300,h_206,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cabl%20transparent.png",
+  "cabvr.org": "https://cabvr.org/wp-content/uploads/2019/12/LOGO-CABVR-web.png",
+  "cabtemis.org": "https://cabtemis.org/wp-content/uploads/2022/11/cab_temiscouata.png",
+  "benevolealma.com": "https://cdn.prod.website-files.com/65429dace3092b5421a8a801/6a0da60062e84fb7a023a2aa_CABL_logos_cabl-logo-principal-creme-de-menthe-p-500.png",
+  "actionbenevole.ca": "https://www.actionbenevole.ca/client_file/themes/logos/logo_tag.png",
+  "cablsp.com": "https://static.wixstatic.com/media/67349f_481667aecac242f195ebb2cad1692ea5~mv2.png/v1/fill/w_409,h_121,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CAB_LOGO-2025_Long%20RGB.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
@@ -30,6 +56,7 @@ function logoFor(href,title){
  const host=u.hostname.toLowerCase().replace(/^www\./,""),name=normalize(title);
  if(host==="alzheimer.ca" && /federation/.test(name)&&/federationquebecoise/.test(u.pathname))return "https://alzheimer.ca/federationquebecoise/themes/custom/alz_base/logo--fr.png";
  if(host==="caap.quebec"&&!/\bcaap\b/.test(name))return "";
+ if(host==="procheaidance.quebec"&&!/^(proche aidance quebec|repertoire.*proche aidance quebec)/.test(name))return "";
  if(host==="parkinsonquebec.ca"&&!/parkinson quebec/.test(name))return "";
  if(host==="popotes.org"&&!/popote|regroupement/.test(name))return "";
  if(host==="lappui.org"&&!/appui|info.aidant/.test(name))return "";
@@ -45,11 +72,9 @@ function fallback(mark,href,title){
  else if(/rampe|equipement|fauteuil/.test(normalize(title)))path="M3 19h18M3 16 17 7h4M7 13v6M17 7v12";
  const p=document.createElementNS(NS,"path");p.setAttribute("d",path);svg.append(p);mark.append(svg);return svg;
 }
-const waiting=new WeakMap();
-const observer="IntersectionObserver" in window?new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;observer.unobserve(entry.target);const task=waiting.get(entry.target);if(task){waiting.delete(entry.target);task();}}},{rootMargin:"0px"}):null;
 function markFor(href,title){
  const mark=document.createElement("span");mark.className="aq-org-mark";mark.setAttribute("aria-hidden","true");const generic=fallback(mark,href,title);const src=logoFor(href,title);
- if(src){const load=()=>{const img=document.createElement("img");img.alt="";img.width=48;img.height=48;img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";img.hidden=true;img.addEventListener("load",()=>{generic.hidden=true;generic.setAttribute("hidden","");img.hidden=false;},{once:true});img.addEventListener("error",()=>img.remove(),{once:true});mark.append(img);img.src=src;};if(observer){waiting.set(mark,load);observer.observe(mark);}else load();}
+ if(src){const img=document.createElement("img");img.alt="";img.width=64;img.height=64;img.loading="lazy";img.decoding="async";img.referrerPolicy="no-referrer";img.className="aq-logo-pending";img.addEventListener("load",()=>{generic.setAttribute("hidden","");img.classList.remove("aq-logo-pending");mark.classList.add("aq-has-logo");},{once:true});img.addEventListener("error",()=>img.remove(),{once:true});mark.append(img);img.src=src;if(img.complete&&img.naturalWidth){generic.setAttribute("hidden","");img.classList.remove("aq-logo-pending");mark.classList.add("aq-has-logo");}}
  return mark;
 }
 function enhance(card){

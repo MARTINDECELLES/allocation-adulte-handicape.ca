@@ -11,3 +11,6 @@
 .carte .aq-org-heading,.resource .aq-org-heading{margin-bottom:.5rem}
 @media(max-width:560px){.aq-org-mark{width:54px;height:54px;flex-basis:54px;padding:5px}.aq-org-mark img{max-width:43px;max-height:43px}.aq-org-heading{gap:.55rem}}
 @media print{.aq-org-mark{display:none}}
+
+/* Visible logos at mobile size; transparent images retain their original proportions. */
+.aq-org-mark{width:76px;height:76px;flex-basis:76px;padding:5px}.aq-org-mark img{width:100%;height:100%;max-width:64px;max-height:64px;object-fit:contain}.aq-org-mark img.aq-logo-pending{opacity:0}.aq-org-mark.aq-has-logo{border-color:#ded5e7}.aq-org-mark svg[hidden]{display:none!important}@media(max-width:560px){.aq-org-mark{width:68px;height:68px;flex-basis:68px;padding:4px}.aq-org-mark img{max-width:58px;max-height:58px}}
