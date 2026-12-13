@@ -195,7 +195,16 @@ const logos=Object.freeze({
   "arlphat.ca": "https://arlphat.ca/wp-content/themes/arlphat/assets/images/logo-arlphat.svg",
   "lsbj.ca": "https://lsbj.ca/wp-content/uploads/Logo.png",
   "urlsgim.com": "https://urlsgim.com/wp-content/themes/henri/_assets/images/logo-couleurs.svg",
-  "arlphca.com": "https://www.arlphca.com/wp-content/uploads/2021/05/logo-arlphca.png"
+  "arlphca.com": "https://www.arlphca.com/wp-content/uploads/2021/05/logo-arlphca.png",
+  "zlm.qc.ca": "https://zlm.qc.ca/wp-content/themes/ekloweb/dist/img/logo-zlm.svg",
+  "aqriph.com": "https://aqriph.com/images/aqriph-logo.svg",
+  "gophs.net": "https://gophs.net/images/default-logo.png",
+  "rop03.com": "https://rop03.com/img/logo.png",
+  "actionhandicapestrie.org": "https://actionhandicapestrie.org/wp-content/uploads/2022/03/logo-action-handicap-estrie-h-renv.png",
+  "cradi.com": "https://cradi.com/wp-content/themes/atypictheme-child/assets/images/cradi-logo-header.svg",
+  "caphcn.ca": "https://static.wixstatic.com/media/a53b7c_1d7e1c44492b47bd8ce36667bf27dda0~mv2.png/v1/fill/w_241,h_115,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/caph-logo-brun-2.png",
+  "tcraphl.org": "https://tcraphl.org/wp-content/themes/tcraphl-wordpress-theme/images/logo-header.png",
+  "handicaplaurentides.ca": "https://handicaplaurentides.ca/wp-content/themes/ekloweb/dist/img/rcphl-Logo-color.svg"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
