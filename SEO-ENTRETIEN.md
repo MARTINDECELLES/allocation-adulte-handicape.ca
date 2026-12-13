@@ -1,0 +1,3 @@
+# Pages régionales — entretien
+
+Les 17 pages régionales et la page aides-et-services-quebec.html sont des instantanés HTML du répertoire au 12 décembre 2026. Elles reprennent les informations déjà présentes dans index.html, sans nouvelle vérification des fiches. Lors d'une prochaine mise à jour de SUBVENTIONS, mettre aussi à jour ces pages, leurs listes structurées et le sitemap si nécessaire. Les fiches multirégionales peuvent figurer dans plusieurs pages sans constituer plusieurs organisations. Le fichier app/index.html reste identique au fichier index.html. Le sitemap contient 26 URL canoniques. Les pages sont prêtes dans GitHub, mais leur disponibilité en production et leur indexation doivent être confirmées.
