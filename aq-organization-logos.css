@@ -1,0 +1,13 @@
+/* Compact, decorative organization identifiers. Never replace readable names. */
+.aq-org-heading{display:flex;align-items:center;gap:.65rem;min-width:0}
+.aq-org-heading>h3,.aq-org-heading>a{flex:1;min-width:0;overflow-wrap:anywhere;margin:0!important}
+.aq-org-heading>a{font-weight:700;line-height:1.4;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px}
+.aq-org-mark{width:60px;height:60px;flex:0 0 60px;border:1px solid #e3dce9;border-radius:50%;background:#fff;display:grid;place-items:center;position:relative;overflow:hidden;box-sizing:border-box;padding:6px;color:#69418e}
+.aq-org-mark svg{width:25px;height:25px;grid-area:1/1}
+.aq-org-mark img{width:100%;height:100%;max-width:48px;max-height:48px;object-fit:contain;grid-area:1/1;display:block}
+.aq-org-mark img[hidden],.aq-org-mark svg[hidden]{display:none!important}
+.aq-org-heading .aq-org-mark{align-self:center}
+.aq-inline-resource .aq-org-heading{margin-bottom:.15rem}
+.carte .aq-org-heading,.resource .aq-org-heading{margin-bottom:.5rem}
+@media(max-width:560px){.aq-org-mark{width:54px;height:54px;flex-basis:54px;padding:5px}.aq-org-mark img{max-width:43px;max-height:43px}.aq-org-heading{gap:.55rem}}
+@media print{.aq-org-mark{display:none}}
