@@ -111,6 +111,7 @@ for path in sorted(ROOT.glob("ressources-*.html"))+[ROOT/"aides-et-services-queb
         im=card.select_one(".aq-org-mark img[src]")
         old=existing.get(k) or aliases.get(k) or (im["src"] if im else None) or (hosts.get(h) if h not in SHARED else None)
         entries.append((name,k,u,h,old,path.name))
+PROVIDER_SOURCES = {"maison saint andre abitibi ouest":"https://maisonstandreao.ca/","aide chez soi moisson val d or":"https://www.aidechezsoivd.com","societe alzheimer abitibi temiscamingue":"https://alzheimer.ca/abitibi/fr/notre-organisme","societe alzheimer vallee de l or":"https://alzheimer.ca/abitibi/fr/notre-organisme"}
 def process(job):
     name,k,u,h,old,page=job
     if old and old.startswith("/") and (ROOT/old.lstrip("/")).is_file():return {"name":name,"key":k,"page":page,"status":"cached","local":old}
@@ -119,7 +120,8 @@ def process(job):
             local,source=local_asset(old)
             return {"name":name,"key":k,"page":page,"status":"existing-image-validated","local":local,"source":source}
         except Exception:pass
-    if not lookup_site(u):return {"name":name,"key":k,"page":page,"status":"needs-exact-provider-source","website":u}
+    if k in PROVIDER_SOURCES: u=PROVIDER_SOURCES[k]
+    elif not lookup_site(u):return {"name":name,"key":k,"page":page,"status":"needs-exact-provider-source","website":u}
     try:
         for src,score in candidates(u):
             if score<85:continue
