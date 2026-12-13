@@ -159,7 +159,18 @@ const logos=Object.freeze({
   "soupapesdelabonnehumeur.com": "https://soupapesdelabonnehumeur.com/fichiersUploadOpt/0-240-0-0-640-335-69f2a00c69f3f730b8d6969769c79579bbef119e12569ac65/20231019130541-logolessoupapes.png",
   "centrecommunautairejonquiere.ca": "https://centrecommunautairejonquiere.ca/templates/images/Logo-Centre.png",
   "cpaq.org": "https://cpaq.org/wp-content/uploads/2024/09/Logo1.png",
-  "rdpalesmoulins.ca": "https://rdpalesmoulins.ca/wp-content/uploads/2024/06/proches-aidants-logo.png"
+  "rdpalesmoulins.ca": "https://rdpalesmoulins.ca/wp-content/uploads/2024/06/proches-aidants-logo.png",
+  "tactemis.ca": "https://tactemis.ca/wp-content/themes/ctat/assets/images/brand/2.png",
+  "mobilitecharlevoix.ca": "https://mobilitecharlevoix.ca/wp-content/uploads/2025/08/logo-mobilite.svg",
+  "transportportneuf.com": "https://transportportneuf.com/images/logo-2.svg",
+  "tpmrcb.ca": "https://www.tpmrcb.ca/wp-content/uploads/2024/06/12165354/Logo-Vertical.png?ver=17971548",
+  "mobilibus.ca": "https://mobilibus.ca/wp-content/uploads/MRCDD_Logo_Mobilibus_USP_noir_RGB.png",
+  "avecbili.ca": "https://avecbili.ca/wp/wp-content/uploads/2023/10/Bili-Logo-Plan-de-travail-23.svg",
+  "tcamontmagny.ca": "https://tcamontmagny.ca/wp-content/uploads/2021/08/tca-logo-mobile.png",
+  "transportadaptelotbiniere.com": "https://express-lotbiniere.com/wp-content/uploads/2026/07/D-express_header_logo.webp",
+  "transportautonomie.com": "https://transportautonomie.com/includes/images/logo.png",
+  "amibus.org": "https://amibus.org/wp-content/uploads/logo-amibus.png",
+  "transporthsf.com": "https://transporthsf.com/wp-content/uploads/2016/11/logo.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
