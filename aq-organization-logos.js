@@ -73,7 +73,6 @@ const logos=Object.freeze({
   "cabgc.org": "https://cabgc.org/client_file/themes/logos/logo_tag.png?rand=533943",
   "cabchicchocs.ca": "https://cabchicchocs.ca/client_file/themes/logos/logo_tag.png?rand=387523",
   "cabhsf.org": "https://cabhsf.org/wp-content/uploads/2026/05/cabh-horizontal-rgb.svg",
-  "cabmrccoaticook.org": "https://cabmrccoaticook.org/images/logo-inverse.png",
   "cabvalleyfield.com": "https://cabvalleyfield.com/app/themes/cab/images/logo_cab.jpg",
   "cabmontcalm.com": "https://cabmontcalm.com/client_file/themes/logos/logo_tag.png",
   "kamaide.com": "https://kamaide.com/wp-content/themes/eesad/img/logo_kamaide.png",
@@ -85,11 +84,20 @@ const logos=Object.freeze({
   "tempsdaidechezsoi.com": "https://tempsdaidechezsoi.com/wp-content/uploads/2025/06/logo-Temps-dAide-Chez-Soi.png",
   "agencepourvivrechezsoi.com": "https://agencepourvivrechezsoi.com/wp-content/themes/eesad/img/logo.png",
   "cadmaski.com": "https://cadmaski.com/wp-content/uploads/2023/04/logo-cadmaski.webp",
-  "aidechezsoideschenaux.com": "https://aidechezsoideschenaux.com/img/logo-light.html",
   "aidesmekinac.ca": "https://aidesmekinac.ca/wp-content/uploads/2023/01/aide-chez-soi-mekinac-logo-300x193.png",
   "interville.ca": "https://www.interville.ca/wp-content/uploads/2019/10/logo-interville.png",
   "aideadomicilecoaticook.com": "https://aideadomicilecoaticook.com/wp-content/themes/eesad/img/logo_eesad-coaticook.png",
-  "aidedomicilehsf.com": "https://aidedomicilehsf.com/wp-content/themes/eesad/img/logo-hsf.png"
+  "aidedomicilehsf.com": "https://aidedomicilehsf.com/wp-content/themes/eesad/img/logo-hsf.png",
+  "plumeau.qc.ca": "https://plumeau.qc.ca/wp-content/uploads/2025/01/Logo-plumeau-vecteur.webp",
+  "coupdebalai.com": "https://static.wixstatic.com/media/599c70_1f17e23f8b9b42d6bc8ab0431ceef0a9~mv2.png/v1/fill/w_118,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CDB%20LOGO_edited.png",
+  "csadvg.ca": "https://www.csadvg.ca/wp-content/uploads/2014/12/Logo-csadvg1.gif",
+  "coopsd.com": "https://www.coopsd.com/wp-content/themes/eesad/img/Logo-Coop-MRC-Montmagny.png",
+  "coopservicesadomicile.com": "https://www.coopservicesadomicile.com/wp-content/uploads/2026/03/Logo-Coop-30-ans.png",
+  "aidedomicile.ca": "https://www.aidedomicile.ca/medias/img/logo-services-communaute-rousseau.png",
+  "aideadomicilevs.ca": "https://aideadomicilevs.ca/wp-content/uploads/2025/08/sadvs_logo.svg",
+  "cpmaide.ca": "https://cpmaide.ca/wp-content/themes/coupdepoussemoissons/images/logo_seul.jpg",
+  "coopbria.ca": "https://coopbria.ca/wp-content/themes/eesad/img/logo_bria.png",
+  "baluchonrepit.com": "https://baluchonrepit.com/images/logo/logo-baluchon.svg"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
