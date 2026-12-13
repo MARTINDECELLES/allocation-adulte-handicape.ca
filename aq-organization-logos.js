@@ -110,7 +110,19 @@ const logos=Object.freeze({
   "centreevasion.com": "https://centreevasion.com/wp-content/uploads/2022/11/cropped-logo_small.jpg",
   "ccrva.org": "https://ccrva.org/wp-content/uploads/2020/07/cropped-logo_CCRVA-e1594237509993-8.jpg",
   "eveilcoaticook.ca": "https://eveilcoaticook.ca/wp-content/uploads/2021/03/logo-EveilCoaticook.svg",
-  "maisonstraphael.org": "https://maisonstraphael.org/wp-content/uploads/2023/07/MSR_LOGO_2022_COLOR_FR.svg"
+  "maisonstraphael.org": "https://maisonstraphael.org/wp-content/uploads/2023/07/MSR_LOGO_2022_COLOR_FR.svg",
+  "repitla.ca": "https://repitla.ca/wp-content/uploads/2021/10/RLA_logo.svg",
+  "oqpac.com": "https://www.oqpac.com/wp-content/uploads/2019/12/logo_OQPAC.png",
+  "mfm.qc.ca": "https://www.mfm.qc.ca/wp-content/uploads/2020/12/MFM-logo2018.png",
+  "presencelotbiniere.com": "https://images.squarespace-cdn.com/content/v1/66a7a6b857f08a7c242eceee/33cd0bbe-8986-4891-a797-0d6e5d30ba4d/Logo_Presence_Lotbiniere_Horiz_Couleur.png?format=1500w",
+  "palliaide.com": "https://palliaide.com/wp-content/uploads/2021/06/logo.png",
+  "entraideplus.org": "https://entraideplus.org/wp-content/uploads/2021/02/LEntraidePlus-logo-service-aines-et-proches-aidant.png.webp",
+  "prochesaidantsshawinigan.ca": "https://prochesaidantsshawinigan.ca/wp-content/uploads/2021/04/maison-des-proches-aidant-logo4.png",
+  "repitbienetre.com": "https://static.wixstatic.com/media/82cabe_0e73011c0414490898f7116f8c2454fb~mv2.png/v1/fill/w_245,h_140,al_c,lg_1,q_85,enc_avif,quality_auto/Logo.png",
+  "captchpl.org": "https://www.captchpl.org/wp-content/uploads/2020/01/logo.png",
+  "asepl.org": "https://static.wixstatic.com/media/8b19d1_3b1b8ca9482d48c5acb5c0104490697a~mv2.png/v1/fill/w_290,h_70,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20clair%20copie.png",
+  "albatrosquebec.ca": "https://albatrosquebec.ca/wp-content/uploads/2021/10/albatros-logo-bleu.svg",
+  "associationtroublesanxieuxcotenord.com": "https://associationtroublesanxieuxcotenord.com/wp-content/uploads/2025/03/Associat-logo-trans.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
