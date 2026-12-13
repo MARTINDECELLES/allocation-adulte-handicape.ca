@@ -211,7 +211,13 @@ const logos=Object.freeze({
   "creehealth.org": "https://creehealth.org/themes/custom/healthy/logo.svg",
   "prochesaidantsbny.ca": "https://prochesaidantsbny.ca/app/themes/prochesaidantsbny/public/build/assets/logo-BoGIpV2r.svg",
   "rabq.ca": "https://rabq.ca/wp-content/uploads/2025/05/logo_rabq.svg",
-  "saaq.gouv.qc.ca": "https://saaq.gouv.qc.ca/_assets/3137b1a864c689786cac76b3def62dd1/Assets/img/logo-quebec.svg?1789570253"
+  "saaq.gouv.qc.ca": "https://saaq.gouv.qc.ca/_assets/3137b1a864c689786cac76b3def62dd1/Assets/img/logo-quebec.svg?1789570253",
+  "amos.quebec": "https://amos.quebec/themes/core/assets/medias/images/default/logo_amos.svg",
+  "ville.lasarre.qc.ca": "https://www.lasarre.ca/wp-content/themes/ville.lasarre.qc.ca/dist/images/logo-v2.png",
+  "temiscaming.net": "https://temiscaming.net/upload/client/temiscaming-logo.png",
+  "drummondville.ca": "https://www.drummondville.ca/wp-content/themes/ville-drummondville/img/logo-ville-drummondville-2026-header.svg",
+  "erable.ca": "https://www.erable.ca/themes/mrc-erable/assets/medias/images/logos/mrc-erable.svg",
+  "mrcbeaucecentre.ca": "https://www.mrcbeaucecentre.ca/wp-content/themes/mrcbc/dist/svg/logo-mrc-beauce-centre.svg"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
