@@ -136,7 +136,17 @@ const logos=Object.freeze({
   "sebreakeyville.ca": "https://sebreakeyville.ca/uploads/3/7/1/8/37188555/editor/service-d-entraide-logo.png?1746217912",
   "lahalte.ca": "https://i0.wp.com/lahalte.ca/wp-content/uploads/2026/11/Logo_final_40e_020426-Mise_en_page_1-removebg-preview.png?resize=438%2C256&ssl=1",
   "apacn.org": "https://j67zg8jyqnxe.cdn.fastcloudwp.com/2016/11/logo-association-des-proches-aidants-de-la-capitale-nationale-2.png",
-  "lienpartage.org": "https://lienpartage.org/attachments/Logo/lien-partage_1.jpg"
+  "lienpartage.org": "https://lienpartage.org/attachments/Logo/lien-partage_1.jpg",
+  "reseaudamis.ca": "https://www.reseaudamis.ca/wp-content/uploads/2026/02/Logo-Header.png",
+  "asmfmh.org": "https://asmfmh.org/wp-content/uploads/2023/01/logo-bilingue-2023-asmfmh-400x75.png",
+  "ccbm.qc.ca": "https://cabcm.org/wp-content/uploads/2025/02/CABCM_Signature_Simple_Hor_250x66.png.webp",
+  "monastere.ca": "https://monastere.ca/wp-content/uploads/2023/09/Logotype_Vectoriel_Monastere-1.svg",
+  "aanbr.org": "https://aanbr.org/wp-content/uploads/2023/09/logo_full.svg",
+  "prochesaidants.ca": "https://prochesaidants.ca/wp-content/uploads/2024/04/Logo-Menu.svg",
+  "cible-emploi.qc.ca": "https://groupehumanova.ca/wp-content/uploads/2025/09/groupehumanova-rvb-logo-sanssymbole-grispale-scaled.png",
+  "rsabm.ca": "https://rsabm.ca/wp-content/uploads/2021/01/logo269X98px-300x109.png",
+  "rpab.ca": "https://images.squarespace-cdn.com/content/v1/67e44ca09f0b8d3945924ebe/e9cbaa1e-fab6-435f-8e21-2fcd1344d680/regroupement-des-proches-aidants-de-bellechasse-logo.png?format=1500w",
+  "maisonalois.org": "https://maisonalois.org/wp-content/uploads/2026/11/Logo-Site-WP-1875-x-688-px.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
