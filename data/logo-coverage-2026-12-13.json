@@ -3,7 +3,7 @@
     {
       "page": "ressources-bas-saint-laurent.html",
       "total": 29,
-      "branded": 16
+      "branded": 17
     },
     {
       "page": "ressources-saguenay-lac-saint-jean.html",
@@ -33,7 +33,7 @@
     {
       "page": "ressources-outaouais.html",
       "total": 25,
-      "branded": 17
+      "branded": 18
     },
     {
       "page": "ressources-abitibi-temiscamingue.html",
@@ -63,7 +63,7 @@
     {
       "page": "ressources-laval.html",
       "total": 13,
-      "branded": 7
+      "branded": 8
     },
     {
       "page": "ressources-lanaudiere.html",
@@ -86,7 +86,7 @@
       "branded": 12
     }
   ],
-  "registry": 264,
+  "registry": 267,
   "missing": [
     {
       "region": "ressources-saguenay-lac-saint-jean.html",
@@ -425,11 +425,6 @@
     },
     {
       "region": "ressources-bas-saint-laurent.html",
-      "name": "Société Alzheimer — Bas-Saint-Laurent",
-      "url": "https://alzheimer.ca/bassaintlaurent/fr"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
       "name": "Logis-Aide des Basques",
       "url": "https://www.logisaide.com"
     },
@@ -637,11 +632,6 @@
       "region": "ressources-laval.html",
       "name": "ARLPH Laval",
       "url": "https://www.arlphl.qc.ca"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Regroupement des organismes de promotion de personnes handicapées de Laval",
-      "url": "https://www.ropphl.org"
     },
     {
       "region": "ressources-laurentides.html",
@@ -902,11 +892,6 @@
       "region": "ressources-outaouais.html",
       "name": "Association des neurotraumatisés de l&#39;Outaouais",
       "url": "https://www.ano.ca"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Albatros Gatineau - La Lièvre",
-      "url": "https://www.albatrosgatineaulalievre.org"
     },
     {
       "region": "ressources-outaouais.html",

@@ -1011,5 +1011,5 @@ function revealHash(){let id;try{id=decodeURIComponent(location.hash.slice(1));}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(id){const el=document.getElementById(id);if(el)window.aqRevealSection(el);}},true);
 panels.forEach(panel=>panel.addEventListener('toggle',()=>{if(panel.open)panels.forEach(p=>{if(p!==panel)p.open=false;});}));
 window.addEventListener('hashchange',revealHash);revealHash();
-})();</script><script src="/aq-organization-logos.js?v=20261213f" defer></script></body>
+})();</script><script src="/aq-organization-logos.js?v=20261213g" defer></script></body>
 </html>
