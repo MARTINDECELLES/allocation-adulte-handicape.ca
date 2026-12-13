@@ -3,7 +3,7 @@
     {
       "page": "ressources-bas-saint-laurent.html",
       "total": 29,
-      "branded": 15
+      "branded": 16
     },
     {
       "page": "ressources-saguenay-lac-saint-jean.html",
@@ -23,12 +23,12 @@
     {
       "page": "ressources-estrie.html",
       "total": 37,
-      "branded": 24
+      "branded": 29
     },
     {
       "page": "ressources-montreal.html",
       "total": 43,
-      "branded": 22
+      "branded": 25
     },
     {
       "page": "ressources-outaouais.html",
@@ -53,17 +53,17 @@
     {
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
       "total": 15,
-      "branded": 7
+      "branded": 9
     },
     {
       "page": "ressources-chaudiere-appalaches.html",
       "total": 37,
-      "branded": 19
+      "branded": 21
     },
     {
       "page": "ressources-laval.html",
       "total": 13,
-      "branded": 5
+      "branded": 7
     },
     {
       "page": "ressources-lanaudiere.html",
@@ -73,91 +73,21 @@
     {
       "page": "ressources-laurentides.html",
       "total": 26,
-      "branded": 16
+      "branded": 18
     },
     {
       "page": "ressources-monteregie.html",
       "total": 48,
-      "branded": 33
+      "branded": 35
     },
     {
       "page": "ressources-centre-du-quebec.html",
       "total": 21,
-      "branded": 11
+      "branded": 12
     }
   ],
-  "registry": 245,
+  "registry": 264,
   "missing": [
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Trans-apte",
-      "url": "https://transapte.com"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Transport adapté de la MRC de La Matanie",
-      "url": "https://www.mrcdematane.qc.ca"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Transport adapté La Caravelle",
-      "url": "https://transportlacaravelle.com"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Transport adapté et collectif de La Mitis",
-      "url": "https://tacmitis.org"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Association de personnes handicapées L’Éveil des Basques",
-      "url": "https://eveildesbasques.org"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Transport adapté de la MRC de Rimouski-Neigette",
-      "url": "https://www.mrcrimouskineigette.qc.ca"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Transport adapté et collectif Roulami",
-      "url": "https://mrctemiscouata.qc.ca"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Société Alzheimer — Bas-Saint-Laurent",
-      "url": "https://alzheimer.ca/bassaintlaurent/fr"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Aide Maison de la Vallée de la Matapédia",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Logis-Aide des Basques",
-      "url": "https://www.logisaide.com"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Les Services à domicile de la région de Matane",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Les Bourgeons de la Mitis",
-      "url": "https://www.aidechezsoi.com"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Centre d&#39;action bénévole de La Mitis",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-bas-saint-laurent.html",
-      "name": "Fédération pour personnes handicapées du KRTB",
-      "url": "https://aqriph.com/membres"
-    },
     {
       "region": "ressources-saguenay-lac-saint-jean.html",
       "name": "Transport adapté Lac-Saint-Jean-Est",
@@ -252,216 +182,6 @@
       "region": "ressources-mauricie.html",
       "name": "Regroupement d’organismes de promotion pour personnes handicapées — Mauricie",
       "url": "https://ropphmauricie.net"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Transport adapté de la MRC de Brome-Missisquoi",
-      "url": "https://www.mrcbm.qc.ca"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Trans-Autonomie",
-      "url": "https://transportcollectif.org"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Transport adapté de la MRC de Memphrémagog",
-      "url": "https://transportmemphremagog.com"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Coopérative de solidarité Autonomie chez-soi",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Service d’aide à domicile du Granit inc.",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "REM/​Aide à domicile",
-      "url": "https://www.aide-domicile.ca"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "La Coopérative de services à domicile de Sherbrooke",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Coopérative de solidarité de services à domicile Memphrémagog",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Coopérative de soutien à domicile du Pays des Vergers",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Association des personnes aphasiques Granby-Région",
-      "url": "https://www.apag.ca"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Centre d&#39;action bénévole de la MRC de Coaticook",
-      "url": "https://www.cabmrccoaticook.org/"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Le Hameau des Cultures",
-      "url": "https://www.lehameaudescultures.org"
-    },
-    {
-      "region": "ressources-estrie.html",
-      "name": "Association du Syndrome de Down",
-      "url": "https://www.asdet21.org/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Accès Bénévolat — accompagnement médical",
-      "url": "https://www.accesbenevolat.org/autres-services"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Centre de bénévolat SARPAD",
-      "url": "https://sarpad.com/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Parkinson Montréal-Laval",
-      "url": "https://parkinsonmontreallaval.ca"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Tellement Mieux à la Maison",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Les Associés de l’entretien ménager (LOGIS + NET)",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "La MaisonNette Sud-Ouest",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Coopérative de solidarité Novaide",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Centre Philou",
-      "url": "https://centrephilou.com"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Les Allumettes Proches Aidantes",
-      "url": "https://www.lesallumettes-prochesaidantes.org/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Regroupement des aidantes et aidants naturels de Montréal",
-      "url": "https://www.raanm.net"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Ami Quebec",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Finautonome",
-      "url": "https://www.finautonome.org/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Services de soutien à la famille Hay Doun",
-      "url": "https://www.haydoun.ca"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "SOS Aînés Maltraitance",
-      "url": "https://www.sosainesmaltraitance.com/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Solidarité de parents de personnes Handicapées",
-      "url": "https://www.spph.net"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Société de soins palliatifs à domicile du Grand Montréal",
-      "url": "https://www.societedesoinspalliatifs.com/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Le Temps d&#39;une Pause",
-      "url": "https://tempsdunepause.org/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Fondation Émergence Inc",
-      "url": "https://www.fondationemergence.org/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Groupe des aidants du Sud-Ouest",
-      "url": "https://www.gaso.ca"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "Arborescence Québec",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-montreal.html",
-      "name": "DéPhy Montréal",
-      "url": "https://dephy-mtl.org"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "GUTAC Vallée-de-la-Gatineau",
-      "url": "https://gutacvg.ca"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Corporation des transports adapté et collectif de Papineau",
-      "url": "https://ctacpapineau.com"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Coop des 1001 corvées",
-      "url": "https://www.coopdes1001corvees.ca"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Le Mont d’Or",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Remue Ménage de l’Outaouais",
-      "url": "https://www.rmo.ca"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Association des neurotraumatisés de l&#39;Outaouais",
-      "url": "https://www.ano.ca"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Albatros Gatineau - La Lièvre",
-      "url": "https://www.albatrosgatineaulalievre.org"
-    },
-    {
-      "region": "ressources-outaouais.html",
-      "name": "Voix et solidarité des aidants naturels de la Vallée-de-la-Gatineau",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
     },
     {
       "region": "ressources-abitibi-temiscamingue.html",
@@ -619,176 +339,6 @@
       "url": "https://www.lsq.quebec"
     },
     {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Régie intermunicipale de transport Gaspésie–Îles-de-la-Madeleine (RÉGÎM)",
-      "url": "https://regim.info"
-    },
-    {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Transport adapté et collectif des Îles",
-      "url": "https://www.muniles.ca"
-    },
-    {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Multi-Services Corporation d’aide à domicile",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Entre-Tiens de la Haute-Gaspésie",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Entre-Tiens d’Avignon",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Entre-Tiens Chaleurs inc.",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Corporation de services d’aide à domicile «L’Essentiel»",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "name": "Association des aînés de la MRC Rocher percé",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Transport adapté de la MRC de Bellechasse",
-      "url": "https://www.mrcbellechasse.qc.ca"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Transport adapté de la MRC de La Nouvelle-Beauce",
-      "url": "https://www.nouvellebeauce.com"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Transport adapté de la région de Thetford",
-      "url": "https://www.mrcdesappalaches.ca"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Transport Accès L’Islet",
-      "url": "https://mrclislet.com"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Transport adapté collectif L’Islet-Sud",
-      "url": "https://www.transadaptelislet.ca"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Société de transport de Lévis",
-      "url": "https://www.stlevis.ca"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Coopérative Aide Chez Soi en Beauce",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Coopérative de services à domicile l’Islet Nord-Sud",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Coopérative de services Rive-Sud",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Coopérative de solidarité de services à domicile de Lotbinière",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Coopérative de solidarité de services à domicile des Etchemins",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Regroupement des organismes de personnes handicapées Région Chaudière-Appalaches",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Centre d&#39;action bénévole des Appalaches",
-      "url": "https://www.cabappalaches.org/"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Nouvel Essor",
-      "url": "https://www.nouvelessor.org"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Regroupement des personnes aidantes de Lotbinière",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Accueil-Sérénité de Bellechasse",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Association bénévole Beauce-Sartigan",
-      "url": "https://www.benevolatbeauce.com"
-    },
-    {
-      "region": "ressources-chaudiere-appalaches.html",
-      "name": "Regroupement des organismes de personnes handicapées — Chaudière-Appalaches",
-      "url": "https://www.rophrca.org"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Transport adapté — Laval (STL)",
-      "url": "https://www.stlaval.qc.ca/"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Société Alzheimer — Laval",
-      "url": "https://www.alzheimerlaval.org"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Parkinson Montréal-Laval",
-      "url": "https://parkinsonmontreallaval.ca"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Coopérative de soutien à domicile de Laval",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Comité d&#39;animation du troisième âge de Laval",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Association Lavalloise des personnes aidantes",
-      "url": "https://procheaidance.quebec/ressources-et-outils/"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "ARLPH Laval",
-      "url": "https://www.arlphl.qc.ca"
-    },
-    {
-      "region": "ressources-laval.html",
-      "name": "Regroupement des organismes de promotion de personnes handicapées de Laval",
-      "url": "https://www.ropphl.org"
-    },
-    {
       "region": "ressources-lanaudiere.html",
       "name": "Transport adapté de la MRC de Matawinie",
       "url": "https://mrcmatawinie.org"
@@ -839,6 +389,261 @@
       "url": "https://www.arlphlanaudiere.org"
     },
     {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Trans-apte",
+      "url": "https://transapte.com"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Transport adapté de la MRC de La Matanie",
+      "url": "https://www.mrcdematane.qc.ca"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Transport adapté La Caravelle",
+      "url": "https://transportlacaravelle.com"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Transport adapté et collectif de La Mitis",
+      "url": "https://tacmitis.org"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Association de personnes handicapées L’Éveil des Basques",
+      "url": "https://eveildesbasques.org"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Transport adapté de la MRC de Rimouski-Neigette",
+      "url": "https://www.mrcrimouskineigette.qc.ca"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Transport adapté et collectif Roulami",
+      "url": "https://mrctemiscouata.qc.ca"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Société Alzheimer — Bas-Saint-Laurent",
+      "url": "https://alzheimer.ca/bassaintlaurent/fr"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Logis-Aide des Basques",
+      "url": "https://www.logisaide.com"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Les Services à domicile de la région de Matane",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Les Bourgeons de la Mitis",
+      "url": "https://www.aidechezsoi.com"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Centre d&#39;action bénévole de La Mitis",
+      "url": "https://www.actionbenevolebsl.org/cab-la-mitis"
+    },
+    {
+      "region": "ressources-bas-saint-laurent.html",
+      "name": "Fédération pour personnes handicapées du KRTB",
+      "url": "https://aqriph.com/membres"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "Transport adapté de la MRC de Brome-Missisquoi",
+      "url": "https://www.mrcbm.qc.ca"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "Trans-Autonomie",
+      "url": "https://transportcollectif.org"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "Transport adapté de la MRC de Memphrémagog",
+      "url": "https://transportmemphremagog.com"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "REM/​Aide à domicile",
+      "url": "https://www.aide-domicile.ca"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "Association des personnes aphasiques Granby-Région",
+      "url": "https://www.apag.ca"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "Centre d&#39;action bénévole de la MRC de Coaticook",
+      "url": "https://www.cabmrccoaticook.org/"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "Le Hameau des Cultures",
+      "url": "https://www.lehameaudescultures.org"
+    },
+    {
+      "region": "ressources-estrie.html",
+      "name": "Association du Syndrome de Down",
+      "url": "https://www.asdet21.org/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Accès Bénévolat — accompagnement médical",
+      "url": "https://www.accesbenevolat.org/autres-services"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Centre de bénévolat SARPAD",
+      "url": "https://sarpad.com/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Parkinson Montréal-Laval",
+      "url": "https://parkinsonmontreallaval.ca"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Les Associés de l’entretien ménager (LOGIS + NET)",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "La MaisonNette Sud-Ouest",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Centre Philou",
+      "url": "https://centrephilou.com"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Les Allumettes Proches Aidantes",
+      "url": "https://www.lesallumettes-prochesaidantes.org/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Regroupement des aidantes et aidants naturels de Montréal",
+      "url": "https://www.raanm.net"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Ami Quebec",
+      "url": "https://procheaidance.quebec/ressources-et-outils/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Finautonome",
+      "url": "https://www.finautonome.org/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Services de soutien à la famille Hay Doun",
+      "url": "https://www.haydoun.ca"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "SOS Aînés Maltraitance",
+      "url": "https://www.sosainesmaltraitance.com/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Solidarité de parents de personnes Handicapées",
+      "url": "https://www.spph.net"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Société de soins palliatifs à domicile du Grand Montréal",
+      "url": "https://www.societedesoinspalliatifs.com/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Le Temps d&#39;une Pause",
+      "url": "https://tempsdunepause.org/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Fondation Émergence Inc",
+      "url": "https://www.fondationemergence.org/"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "Groupe des aidants du Sud-Ouest",
+      "url": "https://www.gaso.ca"
+    },
+    {
+      "region": "ressources-montreal.html",
+      "name": "DéPhy Montréal",
+      "url": "https://dephy-mtl.org"
+    },
+    {
+      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
+      "name": "Régie intermunicipale de transport Gaspésie–Îles-de-la-Madeleine (RÉGÎM)",
+      "url": "https://regim.info"
+    },
+    {
+      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
+      "name": "Transport adapté et collectif des Îles",
+      "url": "https://www.muniles.ca"
+    },
+    {
+      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
+      "name": "Multi-Services Corporation d’aide à domicile",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
+      "name": "Entre-Tiens de la Haute-Gaspésie",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
+      "name": "Corporation de services d’aide à domicile «L’Essentiel»",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-gaspesie-iles-de-la-madeleine.html",
+      "name": "Association des aînés de la MRC Rocher percé",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-laval.html",
+      "name": "Transport adapté — Laval (STL)",
+      "url": "https://www.stlaval.qc.ca/"
+    },
+    {
+      "region": "ressources-laval.html",
+      "name": "Société Alzheimer — Laval",
+      "url": "https://www.alzheimerlaval.org"
+    },
+    {
+      "region": "ressources-laval.html",
+      "name": "Parkinson Montréal-Laval",
+      "url": "https://parkinsonmontreallaval.ca"
+    },
+    {
+      "region": "ressources-laval.html",
+      "name": "Comité d&#39;animation du troisième âge de Laval",
+      "url": "https://procheaidance.quebec/ressources-et-outils/"
+    },
+    {
+      "region": "ressources-laval.html",
+      "name": "ARLPH Laval",
+      "url": "https://www.arlphl.qc.ca"
+    },
+    {
+      "region": "ressources-laval.html",
+      "name": "Regroupement des organismes de promotion de personnes handicapées de Laval",
+      "url": "https://www.ropphl.org"
+    },
+    {
       "region": "ressources-laurentides.html",
       "name": "Transport adapté et collectif de la MRC Rivière-du-Nord",
       "url": "https://tacrdn.ca"
@@ -850,18 +655,8 @@
     },
     {
       "region": "ressources-laurentides.html",
-      "name": "Coopérative de solidarité Aide Chez Soi des Basses-Laurentides",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-laurentides.html",
       "name": "Coopérative de Solidarité Aide Chez Soi des Pays-d’en-Haut",
       "url": "https://www.marteau-plumeau.com"
-    },
-    {
-      "region": "ressources-laurentides.html",
-      "name": "Coopérative de solidarité Aide chez soi des Sommets",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
     },
     {
       "region": "ressources-laurentides.html",
@@ -935,16 +730,6 @@
     },
     {
       "region": "ressources-monteregie.html",
-      "name": "Coopérative de solidarité en service d’aide à domicile Mobil’Aide",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-monteregie.html",
-      "name": "Coopérative de solidarité d’aide à domicile Aide-Atout",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-monteregie.html",
       "name": "Société Alzheimer Rive-Sud",
       "url": "https://alzheimerrivesud.ca"
     },
@@ -964,6 +749,86 @@
       "url": "https://www.maisontornesols.org"
     },
     {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Transport adapté de la MRC de Bellechasse",
+      "url": "https://www.mrcbellechasse.qc.ca"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Transport adapté de la MRC de La Nouvelle-Beauce",
+      "url": "https://www.nouvellebeauce.com"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Transport adapté de la région de Thetford",
+      "url": "https://www.mrcdesappalaches.ca"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Transport Accès L’Islet",
+      "url": "https://mrclislet.com"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Transport adapté collectif L’Islet-Sud",
+      "url": "https://www.transadaptelislet.ca"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Société de transport de Lévis",
+      "url": "https://www.stlevis.ca"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Coopérative Aide Chez Soi en Beauce",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Coopérative de services à domicile l’Islet Nord-Sud",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Coopérative de services Rive-Sud",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Coopérative de solidarité de services à domicile des Etchemins",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Regroupement des organismes de personnes handicapées Région Chaudière-Appalaches",
+      "url": "https://procheaidance.quebec/ressources-et-outils/"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Centre d&#39;action bénévole des Appalaches",
+      "url": "https://www.cabappalaches.org/"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Nouvel Essor",
+      "url": "https://www.nouvelessor.org"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Accueil-Sérénité de Bellechasse",
+      "url": "https://www.accueil-serenite.org/"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Association bénévole Beauce-Sartigan",
+      "url": "https://www.benevolatbeauce.com"
+    },
+    {
+      "region": "ressources-chaudiere-appalaches.html",
+      "name": "Regroupement des organismes de personnes handicapées — Chaudière-Appalaches",
+      "url": "https://www.rophrca.org"
+    },
+    {
       "region": "ressources-centre-du-quebec.html",
       "name": "Rouli-Bus",
       "url": "https://www.victoriaville.ca"
@@ -981,11 +846,6 @@
     {
       "region": "ressources-centre-du-quebec.html",
       "name": "Coopérative de solidarité d’aide domestique La Maisonnée Nicolet-Yamaska",
-      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
-    },
-    {
-      "region": "ressources-centre-du-quebec.html",
-      "name": "Logisoutien inc.",
       "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
     },
     {
@@ -1012,6 +872,46 @@
       "region": "ressources-centre-du-quebec.html",
       "name": "Regroupement d’organismes de personnes handicapées du Centre-du-Québec",
       "url": "https://www.rophcq.com"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "GUTAC Vallée-de-la-Gatineau",
+      "url": "https://gutacvg.ca"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "Corporation des transports adapté et collectif de Papineau",
+      "url": "https://ctacpapineau.com"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "Coop des 1001 corvées",
+      "url": "https://www.coopdes1001corvees.ca"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "Le Mont d’Or",
+      "url": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "Remue Ménage de l’Outaouais",
+      "url": "https://www.rmo.ca"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "Association des neurotraumatisés de l&#39;Outaouais",
+      "url": "https://www.ano.ca"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "Albatros Gatineau - La Lièvre",
+      "url": "https://www.albatrosgatineaulalievre.org"
+    },
+    {
+      "region": "ressources-outaouais.html",
+      "name": "Voix et solidarité des aidants naturels de la Vallée-de-la-Gatineau",
+      "url": "https://voixetsolidarite.ca/a-propos/notre-mission"
     }
   ]
 }
