@@ -2,54 +2,47 @@
   "entries": 496,
   "unique_entries": 484,
   "results_by_status": {
-    "existing-image-validated": 270,
-    "explicit-logo-candidate": 47,
+    "cached": 318,
     "unresolved": 80,
-    "needs-exact-provider-source": 87
+    "explicit-logo-candidate": 3,
+    "needs-exact-provider-source": 83
   },
-  "cached_name_aliases": 316,
+  "cached_name_aliases": 319,
   "results": [
     {
       "name": "Centre d’action bénévole de Rouyn-Noranda",
       "key": "centre d action benevole de rouyn noranda",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8e926ed784c6389583ef.png",
-      "source": "https://benevolern.com/client_file/themes/logos/logo_tag.jpg?rand=500105"
+      "status": "cached",
+      "local": "/images/organization-logos/8e926ed784c6389583ef.png"
     },
     {
       "name": "Transport adapté Amos",
       "key": "transport adapte amos",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/331256727d02fced07b5.png",
-      "source": "https://amos.quebec/themes/core/assets/medias/images/default/logo_amos.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/331256727d02fced07b5.png"
     },
     {
       "name": "Corporation du transport public adapté d’Abitibi-Ouest",
       "key": "corporation du transport public adapte d abitibi ouest",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4eb41e6e767bae8dbd76.png",
-      "source": "https://www.lasarre.ca/wp-content/themes/ville.lasarre.qc.ca/dist/images/logo-v2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4eb41e6e767bae8dbd76.png"
     },
     {
       "name": "Transport adapté La Calèche d’or",
       "key": "transport adapte la caleche d or",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/8cb6bc223d7f4bded300.png",
-      "source": "https://malartic.nyc3.digitaloceanspaces.com/site/_600x600_fit_center-center_82_none/logomalarticlebleu-highres.png?mtime=1626320675",
-      "website": "https://malartic.quebec"
+      "status": "cached",
+      "local": "/images/organization-logos/8cb6bc223d7f4bded300.png"
     },
     {
       "name": "Transport adapté Rouyn-Noranda",
       "key": "transport adapte rouyn noranda",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/0946149e3e724521d8ed.png",
-      "source": "https://www.rouyn-noranda.ca/themes/init-theme/assets/medias/images/logos/logo-100.svg",
-      "website": "https://www.rouyn-noranda.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/0946149e3e724521d8ed.png"
     },
     {
       "name": "Transport collectif Bell",
@@ -62,17 +55,15 @@
       "name": "Transport adapté du Long Sault",
       "key": "transport adapte du long sault",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/72e2cb8b5f4ac0729f4f.png",
-      "source": "https://www.temiscaming.net/temiscaming.net/upload/client/temiscaming-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/72e2cb8b5f4ac0729f4f.png"
     },
     {
       "name": "Transport adapté et collectif du Témiscamingue",
       "key": "transport adapte et collectif du temiscamingue",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4c8ec4705c9c0f76c1c4.png",
-      "source": "https://tactemis.ca/wp-content/themes/ctat/assets/images/brand/2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4c8ec4705c9c0f76c1c4.png"
     },
     {
       "name": "Transport La Promenade",
@@ -85,15 +76,19 @@
       "name": "Société Alzheimer — Abitibi-Témiscamingue",
       "key": "societe alzheimer abitibi temiscamingue",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "needs-exact-provider-source",
-      "website": "https://alzheimer.ca/federationquebecoise/fr/societes-alzheimer/liste"
+      "status": "explicit-logo-candidate",
+      "local": "/images/organization-logos/aeac3e229c0dbbb6b8e5.png",
+      "source": "https://alzheimer.ca/abitibi/sites/abitibi/files/styles/hero/public/2022-07/Sans%20titre%20%287%29.png?itok=3O9DlnpG",
+      "website": "https://alzheimer.ca/abitibi/fr/notre-organisme"
     },
     {
       "name": "Société Alzheimer — Vallée de l’Or",
       "key": "societe alzheimer vallee de l or",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "needs-exact-provider-source",
-      "website": "https://alzheimer.ca/federationquebecoise/fr/societes-alzheimer/liste"
+      "status": "explicit-logo-candidate",
+      "local": "/images/organization-logos/aeac3e229c0dbbb6b8e5.png",
+      "source": "https://alzheimer.ca/abitibi/sites/abitibi/files/styles/hero/public/2022-07/Sans%20titre%20%287%29.png?itok=3O9DlnpG",
+      "website": "https://alzheimer.ca/abitibi/fr/notre-organisme"
     },
     {
       "name": "Parkinson Abitibi-Témiscamingue",
@@ -106,17 +101,17 @@
       "name": "Maison Saint-André Abitibi-Ouest",
       "key": "maison saint andre abitibi ouest",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "needs-exact-provider-source",
-      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+      "status": "explicit-logo-candidate",
+      "local": "/images/organization-logos/a5f7c521c99d50dcb417.png",
+      "source": "https://maisonstandreao.ca/wp-content/uploads/2021/05/MSAAO-Logo.png",
+      "website": "https://maisonstandreao.ca/"
     },
     {
       "name": "Les Intrépides de Rouyn-Noranda",
       "key": "les intrepides de rouyn noranda",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/e679385eec2e19a5739d.png",
-      "source": "https://lesintrepides.ca/wp-content/uploads/2022/02/Logo-intrepides.png",
-      "website": "https://lesintrepides.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/e679385eec2e19a5739d.png"
     },
     {
       "name": "Les aides à domicile du Témiscamingue",
@@ -150,8 +145,8 @@
       "name": "Aide chez soi – Moisson Val-d’Or",
       "key": "aide chez soi moisson val d or",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "needs-exact-provider-source",
-      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+      "status": "unresolved",
+      "website": "https://www.aidechezsoivd.com"
     },
     {
       "name": "La Bouée d'Espoir",
@@ -164,9 +159,8 @@
       "name": "Regroupement proches-aidants Rouyn Noranda",
       "key": "regroupement proches aidants rouyn noranda",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6b48d07ddc0aa8e4c226.png",
-      "source": "https://static.wixstatic.com/media/631f86_3a29f00e76ac4bbfa9c554c56aa12d79~mv2.png/v1/fill/w_349,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20RPARN.png"
+      "status": "cached",
+      "local": "/images/organization-logos/6b48d07ddc0aa8e4c226.png"
     },
     {
       "name": "Proches Aidants de la Vallée-de-l'Or",
@@ -179,51 +173,43 @@
       "name": "Regroupement Proches-aidants Abitibi-Ouest",
       "key": "regroupement proches aidants abitibi ouest",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/11a7280f606fdc74a800.png",
-      "source": "https://prochesaidants.ca/wp-content/uploads/2024/04/Logo-Menu.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/11a7280f606fdc74a800.png"
     },
     {
       "name": "ARLPH Abitibi-Témiscamingue",
       "key": "arlph abitibi temiscamingue",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a85f314c8215a3060624.png",
-      "source": "https://arlphat.ca/wp-content/themes/arlphat/assets/images/logo-arlphat.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/a85f314c8215a3060624.png"
     },
     {
       "name": "Regroupement d’associations de personnes handicapées de l’Abitibi-Témiscamingue",
       "key": "regroupement d associations de personnes handicapees de l abitibi temiscamingue",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/772309b529e2923a8918.png",
-      "source": "https://raphat.ca/wp-content/uploads/2024/05/RAPHAT.png",
-      "website": "https://www.raphat.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/772309b529e2923a8918.png"
     },
     {
       "name": "Centre d’action bénévole Région Témis",
       "key": "centre d action benevole region temis",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/3bb164baf59f2c97f847.png",
-      "source": "https://cabtemis.org/wp-content/uploads/2022/11/cab_temiscouata.png"
+      "status": "cached",
+      "local": "/images/organization-logos/3bb164baf59f2c97f847.png"
     },
     {
       "name": "Centre d’action bénévole des Seigneuries",
       "key": "centre d action benevole des seigneuries",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/9bb23691a158be1c2cee.png",
-      "source": "https://www.actionbenevolebsl.org/themes/custom/om/img/cab-bsl.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/9bb23691a158be1c2cee.png"
     },
     {
       "name": "Trans-apte",
       "key": "trans apte",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/d0f61dce934ea65e8db5.png",
-      "source": "https://monraoul.com/wp-content/uploads/2025/11/Logo-carre-Raoul.png",
-      "website": "https://transapte.com"
+      "status": "cached",
+      "local": "/images/organization-logos/d0f61dce934ea65e8db5.png"
     },
     {
       "name": "Transport adapté de la MRC de La Matanie",
@@ -243,19 +229,15 @@
       "name": "Transport adapté et collectif de La Mitis",
       "key": "transport adapte et collectif de la mitis",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/f3629f487b8a78cb6b3d.png",
-      "source": "https://tacmitis.org/wp-content/uploads/2021/02/logo-tac-mitis.png",
-      "website": "https://tacmitis.org"
+      "status": "cached",
+      "local": "/images/organization-logos/f3629f487b8a78cb6b3d.png"
     },
     {
       "name": "Association de personnes handicapées L’Éveil des Basques",
       "key": "association de personnes handicapees l eveil des basques",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/b30a93c036edb6f3805c.png",
-      "source": "https://eveildesbasques.org/wp-content/uploads/2026/10/2026-2.jpg",
-      "website": "https://eveildesbasques.org"
+      "status": "cached",
+      "local": "/images/organization-logos/b30a93c036edb6f3805c.png"
     },
     {
       "name": "Société des transports de Rimouski",
@@ -275,9 +257,8 @@
       "name": "Transport adapté Vas-Y",
       "key": "transport adapte vas y",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1787fc1bea01f99c4a73.png",
-      "source": "https://transportvasy.qc.ca/documents/images/logos/l_transportvasy.png"
+      "status": "cached",
+      "local": "/images/organization-logos/1787fc1bea01f99c4a73.png"
     },
     {
       "name": "Transport adapté et collectif Roulami",
@@ -290,33 +271,29 @@
       "name": "Société Alzheimer — Bas-Saint-Laurent",
       "key": "societe alzheimer bas saint laurent",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ea0f0b5b61947014a4c0.png",
-      "source": "https://cdn.ca.yapla.com/company/CPYCX2B8nZaYAqpK0JDeNWvUT/account/logo_alz-1-1-1782829800.png"
+      "status": "cached",
+      "local": "/images/organization-logos/ea0f0b5b61947014a4c0.png"
     },
     {
       "name": "Parkinson Bas-Saint-Laurent",
       "key": "parkinson bas saint laurent",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ceb18d1f3202e1963a44.png",
-      "source": "https://parkinsonbsl.ca/wp-content/uploads/2023/08/logo-parkinson-BSL-221x300.png"
+      "status": "cached",
+      "local": "/images/organization-logos/ceb18d1f3202e1963a44.png"
     },
     {
       "name": "Aide Maison de la Vallée de la Matapédia",
       "key": "aide maison de la vallee de la matapedia",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/0e64bcc5e58afdb9973b.png",
-      "source": "https://aidemaison.org/wp-content/themes/eesad/img/logo_aide-maison.png"
+      "status": "cached",
+      "local": "/images/organization-logos/0e64bcc5e58afdb9973b.png"
     },
     {
       "name": "Services Kam-Aide",
       "key": "services kam aide",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/206e3da714da0a44a5e8.png",
-      "source": "https://kamaide.com/wp-content/themes/eesad/img/logo_kamaide.png"
+      "status": "cached",
+      "local": "/images/organization-logos/206e3da714da0a44a5e8.png"
     },
     {
       "name": "Logis-Aide des Basques",
@@ -336,9 +313,8 @@
       "name": "Coup de main à domicile de Rimouski",
       "key": "coup de main a domicile de rimouski",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fff2db7d9cdbe645c980.png",
-      "source": "https://static.wixstatic.com/media/de6cdb_5cc1796d631d4ae0a6ec49e50e6cd00b~mv2.png/v1/fill/w_138,h_90,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/fff2db7d9cdbe645c980.png"
     },
     {
       "name": "Les Bourgeons de la Mitis",
@@ -351,65 +327,57 @@
       "name": "Centre d’action bénévole des Seigneuries inc.",
       "key": "centre d action benevole des seigneuries inc",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/9bb23691a158be1c2cee.png",
-      "source": "https://www.actionbenevolebsl.org/themes/custom/om/img/cab-bsl.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/9bb23691a158be1c2cee.png"
     },
     {
       "name": "Centre d’action bénévole région Témis",
       "key": "centre d action benevole region temis",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/3bb164baf59f2c97f847.png",
-      "source": "https://cabtemis.org/wp-content/uploads/2022/11/cab_temiscouata.png"
+      "status": "cached",
+      "local": "/images/organization-logos/3bb164baf59f2c97f847.png"
     },
     {
       "name": "Fondation André-Côté",
       "key": "fondation andre cote",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/dedb5a571206673108e7.png",
-      "source": "https://www.fondationandrecote.ca/wp-content/uploads/2025/04/cropped-Logo-sans-texte-192x192.png"
+      "status": "cached",
+      "local": "/images/organization-logos/dedb5a571206673108e7.png"
     },
     {
       "name": "service kam aide inc",
       "key": "service kam aide inc",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/206e3da714da0a44a5e8.png",
-      "source": "https://kamaide.com/wp-content/themes/eesad/img/logo_kamaide.png"
+      "status": "cached",
+      "local": "/images/organization-logos/206e3da714da0a44a5e8.png"
     },
     {
       "name": "Répit-Loisirs-Autonomie",
       "key": "repit loisirs autonomie",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fdfd91c694abb4779a1e.png",
-      "source": "https://repitla.ca/wp-content/uploads/2021/10/RLA_logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/fdfd91c694abb4779a1e.png"
     },
     {
       "name": "Centre d'action bénévole de La Mitis",
       "key": "centre d action benevole de la mitis",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/9bb23691a158be1c2cee.png",
-      "source": "https://www.actionbenevolebsl.org/themes/custom/om/img/cab-bsl.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/9bb23691a158be1c2cee.png"
     },
     {
       "name": "Centre d'aide aux proches aidants des Basques",
       "key": "centre d aide aux proches aidants des basques",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1dcd97c12d5c7d023219.png",
-      "source": "https://lecapab.com/wp-content/uploads/2023/11/LOGO_2019_sanstxt.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/1dcd97c12d5c7d023219.png"
     },
     {
       "name": "URLS Bas-Saint-Laurent",
       "key": "urls bas saint laurent",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b02bb2d33ff7eff56100.png",
-      "source": "https://urls-bsl.qc.ca/images/Upload/Gabarits/Logos/logo-header.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/b02bb2d33ff7eff56100.png"
     },
     {
       "name": "Fédération pour personnes handicapées du KRTB",
@@ -422,33 +390,29 @@
       "name": "Regroupement des organismes de personnes handicapées du Bas-du-Fleuve",
       "key": "regroupement des organismes de personnes handicapees du bas du fleuve",
       "page": "ressources-bas-saint-laurent.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8d46f612574af720e814.png",
-      "source": "https://rophbf.com/wp-content/uploads/2024/06/Logo_ROPH_Couleur_Grand.png"
+      "status": "cached",
+      "local": "/images/organization-logos/8d46f612574af720e814.png"
     },
     {
       "name": "Transport adapté — Québec (RTC)",
       "key": "transport adapte quebec rtc",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/473cfeba8e5de0201fb3.png",
-      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/R%C3%A9seau_de_transport_de_la_Capitale_Logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/473cfeba8e5de0201fb3.png"
     },
     {
       "name": "Mobilité Collective Charlevoix",
       "key": "mobilite collective charlevoix",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/49ff26842d43388d9618.png",
-      "source": "https://mobilitecharlevoix.ca/wp-content/uploads/2025/08/logo-mobilite.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/49ff26842d43388d9618.png"
     },
     {
       "name": "PLUmobile",
       "key": "plumobile",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e28f43048462387a7ad7.png",
-      "source": "https://plumobile.ca/wp-content/uploads/2023/09/Group-1703.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/e28f43048462387a7ad7.png"
     },
     {
       "name": "Transport adapté de la MRC de La Jacques-Cartier",
@@ -461,57 +425,50 @@
       "name": "Corporation de transport régional de Portneuf",
       "key": "corporation de transport regional de portneuf",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/367da3827c40114dc96a.png",
-      "source": "https://transportportneuf.com/images/logo-2.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/367da3827c40114dc96a.png"
     },
     {
       "name": "Centre d’action bénévole de Québec",
       "key": "centre d action benevole de quebec",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2bd7d44e4c2329af857d.png",
-      "source": "https://cabquebec.org/wp-content/uploads/2026/03/logocab-05-300x120.png"
+      "status": "cached",
+      "local": "/images/organization-logos/2bd7d44e4c2329af857d.png"
     },
     {
       "name": "Centre d’action bénévole de Charlevoix",
       "key": "centre d action benevole de charlevoix",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4bae011ee6c2cfd3e987.png",
-      "source": "https://abcharlevoix.com/wp-content/uploads/2024/03/LogoCAB-Charlevoix-1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4bae011ee6c2cfd3e987.png"
     },
     {
       "name": "Société Alzheimer — Québec",
       "key": "societe alzheimer quebec",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8b0f9f6b5bf48beec9c5.png",
-      "source": "https://images.squarespace-cdn.com/content/66fedcf7d283156188d15e8e/f65c3a95-8bef-4c6f-b5fb-c7afd3907bab/Logo+SAQ_Fond+bleu.png?content-type=image%2Fpng"
+      "status": "cached",
+      "local": "/images/organization-logos/8b0f9f6b5bf48beec9c5.png"
     },
     {
       "name": "Parkinson Capitale-Nationale Chaudière-Appalaches",
       "key": "parkinson capitale nationale chaudiere appalaches",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/94f8b788627b73c71e18.png",
-      "source": "https://www.pcnca.ca/wp-content/themes/prqca/dist/svg/logo-pcnca.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/94f8b788627b73c71e18.png"
     },
     {
       "name": "Services à domicile du Cap Diamant",
       "key": "services a domicile du cap diamant",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/dc8f6380f5335390b97e.png",
-      "source": "https://www.aideadomicilequebec.com/sites/aideadomicilequebec.com/files/logo-capdiamant.png"
+      "status": "cached",
+      "local": "/images/organization-logos/dc8f6380f5335390b97e.png"
     },
     {
       "name": "Temps d’Aide Chez Soi",
       "key": "temps d aide chez soi",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b4b48bb86e4e919e2282.png",
-      "source": "https://tempsdaidechezsoi.com/wp-content/uploads/2025/06/logo-Temps-dAide-Chez-Soi.png"
+      "status": "cached",
+      "local": "/images/organization-logos/b4b48bb86e4e919e2282.png"
     },
     {
       "name": "Coopérative de solidarité de services à domicile Orléans",
@@ -524,17 +481,15 @@
       "name": "CAAP — Capitale-Nationale",
       "key": "caap capitale nationale",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png",
-      "source": "https://caap.quebec/wp-content/uploads/2024/03/caap-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png"
     },
     {
       "name": "Coopérative de solidarité de services à domicile de Québec",
       "key": "cooperative de solidarite de services a domicile de quebec",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ad004af0f57a0e4331f0.png",
-      "source": "https://www.aidedomicilequebec.com/wp-content/uploads/2021/05/logo-Services-aide-a-domicile-QC.png"
+      "status": "cached",
+      "local": "/images/organization-logos/ad004af0f57a0e4331f0.png"
     },
     {
       "name": "Aide à domicile le Halo",
@@ -547,9 +502,8 @@
       "name": "Agence pour vivre chez soi",
       "key": "agence pour vivre chez soi",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/0d75df9c1be0d4ce5ef7.png",
-      "source": "https://agencepourvivrechezsoi.com/wp-content/themes/eesad/img/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/0d75df9c1be0d4ce5ef7.png"
     },
     {
       "name": "Regroupement des personnes handicapées visuelles régions 03-12",
@@ -562,9 +516,8 @@
       "name": "Organisation québécoise des personnes atteintes du cancer",
       "key": "organisation quebecoise des personnes atteintes du cancer",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e67dc0a2b98499e1499a.png",
-      "source": "https://www.oqpac.com/wp-content/uploads/2019/12/logo_OQPAC.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e67dc0a2b98499e1499a.png"
     },
     {
       "name": "Deuil-Jeunesse",
@@ -577,26 +530,22 @@
       "name": "Albatros Capitale-Nationale",
       "key": "albatros capitale nationale",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2da724919dc2a2ef9da5.png",
-      "source": "https://albatrosquebec.ca/wp-content/uploads/2021/10/albatros-logo-bleu.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/2da724919dc2a2ef9da5.png"
     },
     {
       "name": "Association Bénévole de la côte de Beaupré",
       "key": "association benevole de la cote de beaupre",
       "page": "ressources-capitale-nationale.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/16ccab77eb306a3d7224.png",
-      "source": "https://associationbenevolecb.com/static/img/logo.png",
-      "website": "https://associationbenevolecb.com"
+      "status": "cached",
+      "local": "/images/organization-logos/16ccab77eb306a3d7224.png"
     },
     {
       "name": "Maisons des Lucioles",
       "key": "maisons des lucioles",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bddd97008da30b25b9bf.png",
-      "source": "https://maisonsdeslucioles.ca/app/uploads/2022/12/logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/bddd97008da30b25b9bf.png"
     },
     {
       "name": "Maison Michel-Sarrazin",
@@ -609,114 +558,99 @@
       "name": "Association des proches aidants de la Capitale-Nationale",
       "key": "association des proches aidants de la capitale nationale",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/55ce2a343483f80b4faf.png",
-      "source": "https://j67zg8jyqnxe.cdn.fastcloudwp.com/2016/11/logo-association-des-proches-aidants-de-la-capitale-nationale-2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/55ce2a343483f80b4faf.png"
     },
     {
       "name": "Le Monastère des Augustines",
       "key": "le monastere des augustines",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b60483cbc85f95d33e6b.png",
-      "source": "https://monastere.ca/wp-content/uploads/2023/09/Logotype_Vectoriel_Monastere-1.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/b60483cbc85f95d33e6b.png"
     },
     {
       "name": "Laura Lémerveil",
       "key": "laura lemerveil",
       "page": "ressources-capitale-nationale.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/e90a9fa6079bb306e74d.png",
-      "source": "https://lauralemerveil.ca/wp-content/uploads/2023/02/laura_lemerveil_logo-menu_blanc.png",
-      "website": "https://lauralemerveil.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/e90a9fa6079bb306e74d.png"
     },
     {
       "name": "Partenaires Communautaires Jeffery Hale",
       "key": "partenaires communautaires jeffery hale",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/5f3cc4e8ffe336b0c40a.png",
-      "source": "https://jhpartners.net/wp-content/uploads/2025/11/Jh-partners-logo-icn.png"
+      "status": "cached",
+      "local": "/images/organization-logos/5f3cc4e8ffe336b0c40a.png"
     },
     {
       "name": "Carrefour des proches aidants de Québec",
       "key": "carrefour des proches aidants de quebec",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a231426c0cc159296e07.png",
-      "source": "https://cpaq.org/wp-content/uploads/2024/09/Logo1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/a231426c0cc159296e07.png"
     },
     {
       "name": "ARLPH Capitale-Nationale",
       "key": "arlph capitale nationale",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d0f51ece28ee7eaafe30.png",
-      "source": "https://www.arlph03.com/wp-content/uploads/2017/10/logo_arl_header2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/d0f51ece28ee7eaafe30.png"
     },
     {
       "name": "Regroupement des organismes de personnes handicapées de la région 03 (ROP03)",
       "key": "regroupement des organismes de personnes handicapees de la region 03 rop03",
       "page": "ressources-capitale-nationale.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fdf560a3fd878d17890b.png",
-      "source": "https://rop03.com/img/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/fdf560a3fd878d17890b.png"
     },
     {
       "name": "Centre d’action bénévole du Lac Saint-Pierre",
       "key": "centre d action benevole du lac saint pierre",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/01713e839ccbf682c95f.png",
-      "source": "https://static.wixstatic.com/media/67349f_481667aecac242f195ebb2cad1692ea5~mv2.png/v1/fill/w_409,h_121,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CAB_LOGO-2025_Long%20RGB.png"
+      "status": "cached",
+      "local": "/images/organization-logos/01713e839ccbf682c95f.png"
     },
     {
       "name": "Centre d’action bénévole de l’Érable",
       "key": "centre d action benevole de l erable",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b9602d7851e83a1cfe47.png",
-      "source": "https://caberable.org/client_file/themes/logos/logo_tag.png?rand=993485"
+      "status": "cached",
+      "local": "/images/organization-logos/b9602d7851e83a1cfe47.png"
     },
     {
       "name": "Transport des personnes de la MRC de Bécancour",
       "key": "transport des personnes de la mrc de becancour",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/605a7d7f13aace3049ea.png",
-      "source": "https://www.tpmrcb.ca/wp-content/uploads/2024/06/12165354/Logo-Vertical.png?ver=17971548"
+      "status": "cached",
+      "local": "/images/organization-logos/605a7d7f13aace3049ea.png"
     },
     {
       "name": "Mobilibus",
       "key": "mobilibus",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/711e164de5a3c2af5fc2.png",
-      "source": "https://mobilibus.ca/wp-content/uploads/MRCDD_Logo_Mobilibus_USP_noir_RGB.png"
+      "status": "cached",
+      "local": "/images/organization-logos/711e164de5a3c2af5fc2.png"
     },
     {
       "name": "Transport Diligence",
       "key": "transport diligence",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b9f496d8d8ade19212eb.png",
-      "source": "https://www.drummondville.ca/wp-content/themes/ville-drummondville/img/logo-ville-drummondville-2026-header.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/b9f496d8d8ade19212eb.png"
     },
     {
       "name": "Transport adapté de la MRC de L’Érable",
       "key": "transport adapte de la mrc de l erable",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/30549dd12c1984f0385e.png",
-      "source": "https://www.erable.ca/themes/mrc-erable/assets/medias/images/logos/mrc-erable.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/30549dd12c1984f0385e.png"
     },
     {
       "name": "Bili",
       "key": "bili",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/30f732424d24b655f31e.png",
-      "source": "https://avecbili.ca/wp/wp-content/uploads/2023/10/Bili-Logo-Plan-de-travail-23.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/30f732424d24b655f31e.png"
     },
     {
       "name": "Rouli-Bus",
@@ -736,17 +670,15 @@
       "name": "Parkinson Centre-du-Québec Mauricie",
       "key": "parkinson centre du quebec mauricie",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/eb2d4924d9fb035e6f06.png",
-      "source": "https://parkinsonmcq.ca/sites/default/files/images/PCQM_logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/eb2d4924d9fb035e6f06.png"
     },
     {
       "name": "BRIA Coopérative de soutien à domicile",
       "key": "bria cooperative de soutien a domicile",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4d60e0353c76f141dafc.png",
-      "source": "https://coopbria.ca/wp-content/themes/eesad/img/logo_bria.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4d60e0353c76f141dafc.png"
     },
     {
       "name": "Coopérative de solidarité d’aide à domicile de la MRC de Bécancour",
@@ -766,9 +698,8 @@
       "name": "Logisoutien inc.",
       "key": "logisoutien inc",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/93af0ec8eee50e4e21cf.png",
-      "source": "https://logisoutien.ca/wp-content/uploads/2018/03/cropped-icone-LogiSoutien-180x180.png"
+      "status": "cached",
+      "local": "/images/organization-logos/93af0ec8eee50e4e21cf.png"
     },
     {
       "name": "Solution ménage de l’Érable",
@@ -795,17 +726,15 @@
       "name": "Association des Personnes Proches Aidantes Drummond",
       "key": "association des personnes proches aidantes drummond",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fc73ca2e7f400ea756c4.png",
-      "source": "https://appad.ca/wp-content/uploads/logo_header_APPAD.png"
+      "status": "cached",
+      "local": "/images/organization-logos/fc73ca2e7f400ea756c4.png"
     },
     {
       "name": "Association des personnes proches aidantes de Bécancour-Nicolet-Yamaska",
       "key": "association des personnes proches aidantes de becancour nicolet yamaska",
       "page": "ressources-centre-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/0dbd200eed0fba27a02e.png",
-      "source": "https://prochesaidantsbny.ca/app/themes/prochesaidantsbny/public/build/assets/logo-BoGIpV2r.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/0dbd200eed0fba27a02e.png"
     },
     {
       "name": "ARLPH Centre-du-Québec",
@@ -818,26 +747,22 @@
       "name": "Regroupement d’organismes de personnes handicapées du Centre-du-Québec",
       "key": "regroupement d organismes de personnes handicapees du centre du quebec",
       "page": "ressources-centre-du-quebec.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/3ef9ea712eab54cfb761.png",
-      "source": "https://www.rophcq.com/app/uploads/2019/12/logo-rophcq.png",
-      "website": "https://www.rophcq.com"
+      "status": "cached",
+      "local": "/images/organization-logos/3ef9ea712eab54cfb761.png"
     },
     {
       "name": "Centre d’action bénévole des MRC de Montmagny et de L’Islet",
       "key": "centre d action benevole des mrc de montmagny et de l islet",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ec92999cecbd026956ff.png",
-      "source": "https://cabml.ca/client_file/themes/logos/logo_tag.png?rand=512904"
+      "status": "cached",
+      "local": "/images/organization-logos/ec92999cecbd026956ff.png"
     },
     {
       "name": "Accès Transport Beauce-Centre",
       "key": "acces transport beauce centre",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/5966b8359b70b88f1cee.png",
-      "source": "https://www.mrcbeaucecentre.ca/wp-content/themes/mrcbc/dist/svg/logo-mrc-beauce-centre.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/5966b8359b70b88f1cee.png"
     },
     {
       "name": "Transport adapté de la MRC de Bellechasse",
@@ -850,10 +775,8 @@
       "name": "Transport adapté de la MRC de La Nouvelle-Beauce",
       "key": "transport adapte de la mrc de la nouvelle beauce",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/bf3fcfb5938f86ff07b9.png",
-      "source": "https://www.nouvellebeauce.com/wp-content/themes/mrc/images/MRC_NouvelleBeauce_Renverse.svg",
-      "website": "https://www.nouvellebeauce.com"
+      "status": "cached",
+      "local": "/images/organization-logos/bf3fcfb5938f86ff07b9.png"
     },
     {
       "name": "Transport adapté de la région de Thetford",
@@ -873,25 +796,22 @@
       "name": "Transport collectif et adapté de la MRC de Montmagny",
       "key": "transport collectif et adapte de la mrc de montmagny",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e5b3d3ec3b01a559c653.png",
-      "source": "https://tcamontmagny.ca/wp-content/uploads/2021/08/tca-logo-mobile.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e5b3d3ec3b01a559c653.png"
     },
     {
       "name": "Service de transport adapté et collectif de Lotbinière",
       "key": "service de transport adapte et collectif de lotbiniere",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/9582f86c57c96a104937.png",
-      "source": "https://express-lotbiniere.com/wp-content/uploads/2026/07/D-express_header_logo.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/9582f86c57c96a104937.png"
     },
     {
       "name": "Transport Autonomie Beauce-Etchemins",
       "key": "transport autonomie beauce etchemins",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/726dd12bee2fbce44b0d.png",
-      "source": "https://www.transportautonomie.com/includes/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/726dd12bee2fbce44b0d.png"
     },
     {
       "name": "Transport adapté collectif L’Islet-Sud",
@@ -911,17 +831,15 @@
       "name": "Société Alzheimer — Chaudière-Appalaches",
       "key": "societe alzheimer chaudiere appalaches",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/25fcc037c291df969baf.png",
-      "source": "https://www.alzheimerchap.qc.ca/includes/images/logo-small3v2.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/25fcc037c291df969baf.png"
     },
     {
       "name": "CAAP — Chaudière-Appalaches",
       "key": "caap chaudiere appalaches",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png",
-      "source": "https://caap.quebec/wp-content/uploads/2024/03/caap-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png"
     },
     {
       "name": "Coopérative Aide Chez Soi en Beauce",
@@ -934,9 +852,8 @@
       "name": "Coopérative de services à domicile de la MRC de Montmagny",
       "key": "cooperative de services a domicile de la mrc de montmagny",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7df0008fc261420617a5.png",
-      "source": "https://www.coopsd.com/wp-content/themes/eesad/img/Logo-Coop-MRC-Montmagny.png"
+      "status": "cached",
+      "local": "/images/organization-logos/7df0008fc261420617a5.png"
     },
     {
       "name": "Coopérative de services à domicile l’Islet Nord-Sud",
@@ -949,9 +866,8 @@
       "name": "Coopérative de services à domicile Région de Thetford",
       "key": "cooperative de services a domicile region de thetford",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b264bed5a392f1c50a50.png",
-      "source": "https://www.coopservicesadomicile.com/wp-content/uploads/2026/03/Logo-Coop-30-ans.png"
+      "status": "cached",
+      "local": "/images/organization-logos/b264bed5a392f1c50a50.png"
     },
     {
       "name": "Coopérative de services Rive-Sud",
@@ -964,9 +880,8 @@
       "name": "Coopérative de solidarité de services à domicile de Lotbinière",
       "key": "cooperative de solidarite de services a domicile de lotbiniere",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1b84df5f334793b83bbd.png",
-      "source": "https://cooplotbiniere.com/wp-content/themes/eesad/img/logo_coos.png"
+      "status": "cached",
+      "local": "/images/organization-logos/1b84df5f334793b83bbd.png"
     },
     {
       "name": "Coopérative de solidarité de services à domicile des Etchemins",
@@ -979,25 +894,22 @@
       "name": "Albatros Lévis",
       "key": "albatros levis",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/c8242fac52fd59c8aa5f.png",
-      "source": "https://albatroslevis.com/wp-content/uploads/2025/04/logo-albatros-35ans-long.png"
+      "status": "cached",
+      "local": "/images/organization-logos/c8242fac52fd59c8aa5f.png"
     },
     {
       "name": "Groupe d'Accompagnement Jonathan",
       "key": "groupe d accompagnement jonathan",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6bffc8524e36ee973e1e.png",
-      "source": "https://groupejonathan.ca/wp-content/uploads/2024/06/GroupeAccompagnementJonathan-logo-v2.png.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/6bffc8524e36ee973e1e.png"
     },
     {
       "name": "Présence Lotbinière",
       "key": "presence lotbiniere",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8c0d1ee82838bae5d501.png",
-      "source": "https://images.squarespace-cdn.com/content/v1/66a7a6b857f08a7c242eceee/33cd0bbe-8986-4891-a797-0d6e5d30ba4d/Logo_Presence_Lotbiniere_Horiz_Couleur.png?format=1500w"
+      "status": "cached",
+      "local": "/images/organization-logos/8c0d1ee82838bae5d501.png"
     },
     {
       "name": "Regroupement des organismes de personnes handicapées Région Chaudière-Appalaches",
@@ -1010,43 +922,36 @@
       "name": "Centre d'action bénévole des Appalaches",
       "key": "centre d action benevole des appalaches",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/be49c06918fd96830c1d.png",
-      "source": "https://www.cabappalaches.org/wp-content/uploads/2025/05/Plan-de-travail-1.webp",
-      "website": "https://www.cabappalaches.org/"
+      "status": "cached",
+      "local": "/images/organization-logos/be49c06918fd96830c1d.png"
     },
     {
       "name": "SERVICE D'ENTRAIDE DE BREAKEYVILLE",
       "key": "service d entraide de breakeyville",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4c6df0b9c81567ca161a.png",
-      "source": "https://sebreakeyville.ca/uploads/3/7/1/8/37188555/editor/service-d-entraide-logo.png?1746217912"
+      "status": "cached",
+      "local": "/images/organization-logos/4c6df0b9c81567ca161a.png"
     },
     {
       "name": "Lien-Partage",
       "key": "lien partage",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/339bad0380b34ee91f51.png",
-      "source": "https://lienpartage.org/attachments/Logo/lien-partage_1.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/339bad0380b34ee91f51.png"
     },
     {
       "name": "Regroupement des proches aidants de Bellechasse",
       "key": "regroupement des proches aidants de bellechasse",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/274e712374a3ea131562.png",
-      "source": "https://images.squarespace-cdn.com/content/v1/67e44ca09f0b8d3945924ebe/e9cbaa1e-fab6-435f-8e21-2fcd1344d680/regroupement-des-proches-aidants-de-bellechasse-logo.png?format=1500w"
+      "status": "cached",
+      "local": "/images/organization-logos/274e712374a3ea131562.png"
     },
     {
       "name": "Nouvel Essor",
       "key": "nouvel essor",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/1dbc2ab0f39317f62127.png",
-      "source": "https://nouvelessor.org/wp-content/uploads/2019/03/cropped-logo-1-oiseau-1.jpg",
-      "website": "https://www.nouvelessor.org"
+      "status": "cached",
+      "local": "/images/organization-logos/1dbc2ab0f39317f62127.png"
     },
     {
       "name": "Regroupement des personnes aidantes de Lotbinière",
@@ -1073,9 +978,8 @@
       "name": "ARLPH Chaudière-Appalaches",
       "key": "arlph chaudiere appalaches",
       "page": "ressources-chaudiere-appalaches.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/58f3c6d5229b4143b0a3.png",
-      "source": "https://www.arlphca.com/wp-content/uploads/2021/05/logo-arlphca.png"
+      "status": "cached",
+      "local": "/images/organization-logos/58f3c6d5229b4143b0a3.png"
     },
     {
       "name": "Regroupement des organismes de personnes handicapées — Chaudière-Appalaches",
@@ -1088,25 +992,22 @@
       "name": "Centre d’action bénévole de Port-Cartier",
       "key": "centre d action benevole de port cartier",
       "page": "ressources-cote-nord.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7a98bd89a12e31e3dbde.png",
-      "source": "https://cabportcartier.com/client_file/themes/logos/logo_tag.png"
+      "status": "cached",
+      "local": "/images/organization-logos/7a98bd89a12e31e3dbde.png"
     },
     {
       "name": "Centre d’action bénévole Le Nordest",
       "key": "centre d action benevole le nordest",
       "page": "ressources-cote-nord.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/56bf55096945db6598bf.png",
-      "source": "https://static.wixstatic.com/media/1deee5_b868421ee71a4107b6e424da61b67d7c~mv2.png/v1/fill/w_157,h_68,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/nordest%20petit_sans%20bas.png"
+      "status": "cached",
+      "local": "/images/organization-logos/56bf55096945db6598bf.png"
     },
     {
       "name": "Transport adapté de Baie-Comeau",
       "key": "transport adapte de baie comeau",
       "page": "ressources-cote-nord.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/01df022e016c571ee9f8.png",
-      "source": "https://www.ville.baie-comeau.qc.ca/wp-content/uploads/2022/03/logo-baie-comeau.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/01df022e016c571ee9f8.png"
     },
     {
       "name": "Transport adapté de la MRC de La Haute-Côte-Nord",
@@ -1168,9 +1069,8 @@
       "name": "Association des troubles anxieux de la Côte-Nord",
       "key": "association des troubles anxieux de la cote nord",
       "page": "ressources-cote-nord.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b5dfbcb1860754b1256b.png",
-      "source": "https://associationtroublesanxieuxcotenord.com/wp-content/uploads/2025/03/Associat-logo-trans.png"
+      "status": "cached",
+      "local": "/images/organization-logos/b5dfbcb1860754b1256b.png"
     },
     {
       "name": "Association des aidants naturels de la Côte-Nord",
@@ -1190,25 +1090,22 @@
       "name": "Table de concertation des associations de personnes handicapées de la Côte-Nord",
       "key": "table de concertation des associations de personnes handicapees de la cote nord",
       "page": "ressources-cote-nord.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a98f5356e7144072ea97.png",
-      "source": "https://static.wixstatic.com/media/a53b7c_1d7e1c44492b47bd8ce36667bf27dda0~mv2.png/v1/fill/w_241,h_115,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/caph-logo-brun-2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/a98f5356e7144072ea97.png"
     },
     {
       "name": "Centre d’action bénévole de Sherbrooke",
       "key": "centre d action benevole de sherbrooke",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fae40752e4ddfab99128.png",
-      "source": "https://cabsherbrooke.org/wp-content/uploads/2025/05/cabs_logo-rgb.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/fae40752e4ddfab99128.png"
     },
     {
       "name": "Centre d’action bénévole de Granby",
       "key": "centre d action benevole de granby",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/757754a74c54f764f15f.png",
-      "source": "https://www.cabgranby.ca/wp-content/uploads/2024/03/LOGO-CABG-480x240.png"
+      "status": "cached",
+      "local": "/images/organization-logos/757754a74c54f764f15f.png"
     },
     {
       "name": "Transport adapté de la MRC de Brome-Missisquoi",
@@ -1221,313 +1118,267 @@
       "name": "Acti-Bus",
       "key": "acti bus",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b6ffead7a861cdf569ed.png",
-      "source": "https://mrcdecoaticook.qc.ca/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/b6ffead7a861cdf569ed.png"
     },
     {
       "name": "Ami-Bus",
       "key": "ami bus",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a03347a61ca6b2403992.png",
-      "source": "https://amibus.org/wp-content/uploads/logo-amibus.png"
+      "status": "cached",
+      "local": "/images/organization-logos/a03347a61ca6b2403992.png"
     },
     {
       "name": "Transport de personnes HSF",
       "key": "transport de personnes hsf",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/0a4b65ff382e21ae264a.png",
-      "source": "https://transporthsf.com/wp-content/uploads/2016/11/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/0a4b65ff382e21ae264a.png"
     },
     {
       "name": "Trans-Autonomie",
       "key": "trans autonomie",
       "page": "ressources-estrie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/6b99859cf66582adf94e.png",
-      "source": "https://transportcollectif.org/wp-content/uploads/2015/12/tcg_couleur.png",
-      "website": "https://transportcollectif.org"
+      "status": "cached",
+      "local": "/images/organization-logos/6b99859cf66582adf94e.png"
     },
     {
       "name": "Transport adapté de la MRC de Memphrémagog",
       "key": "transport adapte de la mrc de memphremagog",
       "page": "ressources-estrie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/dd2f7a12d49ad5bb35cd.png",
-      "source": "https://transportmemphremagog.com/wp-content/uploads/2018/07/mrc_logo.svg",
-      "website": "https://transportmemphremagog.com"
+      "status": "cached",
+      "local": "/images/organization-logos/dd2f7a12d49ad5bb35cd.png"
     },
     {
       "name": "Société de transport de Sherbrooke",
       "key": "societe de transport de sherbrooke",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/54585d2b83f593a08380.png",
-      "source": "https://www.sts.qc.ca/wp-content/uploads/2025/11/logoSTS_Couleur.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/54585d2b83f593a08380.png"
     },
     {
       "name": "Service de transport collectif des Sources",
       "key": "service de transport collectif des sources",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2e6b2b458b7fc591e161.png",
-      "source": "https://stcdessources.com/wp-content/themes/stc-des-sources/assets/images/logo-menu.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/2e6b2b458b7fc591e161.png"
     },
     {
       "name": "Transport adapté pour nous",
       "key": "transport adapte pour nous",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ef12f2a53bad2b94c71d.png",
-      "source": "https://www.tapournous.ca/wp-content/uploads/2025/09/LOGO_TAPOURNOUS_Mobile-e1759425052600.png"
+      "status": "cached",
+      "local": "/images/organization-logos/ef12f2a53bad2b94c71d.png"
     },
     {
       "name": "Trans-Appel",
       "key": "trans appel",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/3d923440d0030b6142e3.png",
-      "source": "https://trans-appel.com/wp-content/uploads/Trans-Appel-logo01.png"
+      "status": "cached",
+      "local": "/images/organization-logos/3d923440d0030b6142e3.png"
     },
     {
       "name": "Société Alzheimer — Estrie",
       "key": "societe alzheimer estrie",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bb2b05d1df143030c5c5.png",
-      "source": "https://alzheimer.ca/estrie/themes/custom/alz_base/logo--fr.png"
+      "status": "cached",
+      "local": "/images/organization-logos/bb2b05d1df143030c5c5.png"
     },
     {
       "name": "Société Alzheimer — Granby et régions",
       "key": "societe alzheimer granby et regions",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f33d3dbcc5466458de1a.png",
-      "source": "https://www.alzheimergranby.ca/wp-content/uploads/2025/02/Logo-SABMHY-1.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/f33d3dbcc5466458de1a.png"
     },
     {
       "name": "Parkinson Estrie",
       "key": "parkinson estrie",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/40201b4f0f23274b4504.png",
-      "source": "https://parkinsonestrie.org/wp-content/themes/NGV/assets/src/img/logo-min.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/40201b4f0f23274b4504.png"
     },
     {
       "name": "CAAP — Estrie",
       "key": "caap estrie",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png",
-      "source": "https://caap.quebec/wp-content/uploads/2024/03/caap-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png"
     },
     {
       "name": "Coopérative de solidarité Autonomie chez-soi",
       "key": "cooperative de solidarite autonomie chez soi",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7fee01ec6165c2543e31.png",
-      "source": "https://www.autonomiechezsoi.ca/wp-content/uploads/2024/06/Logo-Coop-Autonomie-Chez-soi-247x300.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/7fee01ec6165c2543e31.png"
     },
     {
       "name": "Service d’aide à domicile du Granit inc.",
       "key": "service d aide a domicile du granit inc",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/c0f1e7c50962ae5db896.png",
-      "source": "https://sadgranit.com/wp-content/uploads/2024/05/Logo-Aide-a-domicile-du-Granit-scaled-308x74.png"
+      "status": "cached",
+      "local": "/images/organization-logos/c0f1e7c50962ae5db896.png"
     },
     {
       "name": "REM/​Aide à domicile",
       "key": "rem aide a domicile",
       "page": "ressources-estrie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/ecfebf2dd15b383405d0.png",
-      "source": "https://www.aide-domicile.ca/wp-content/uploads/2025/08/logo-blanc-entete.png",
-      "website": "https://www.aide-domicile.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/ecfebf2dd15b383405d0.png"
     },
     {
       "name": "La Coopérative de services à domicile de Sherbrooke",
       "key": "la cooperative de services a domicile de sherbrooke",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1ea2a38750639a2ca9ec.png",
-      "source": "https://plusquedutravail.ca/wp-content/uploads/2024/06/logo-couleur.png"
+      "status": "cached",
+      "local": "/images/organization-logos/1ea2a38750639a2ca9ec.png"
     },
     {
       "name": "Coopérative de solidarité de services à domicile Memphrémagog",
       "key": "cooperative de solidarite de services a domicile memphremagog",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e310faf672837d701fc5.png",
-      "source": "https://www.servicesadomicile.ca/wp-content/uploads/2024/09/logo-cssdm-secondaire.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/e310faf672837d701fc5.png"
     },
     {
       "name": "Aide à domicile MRC de Coaticook",
       "key": "aide a domicile mrc de coaticook",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/285a8fac78339ebd62c2.png",
-      "source": "https://aideadomicilecoaticook.com/wp-content/themes/eesad/img/logo_eesad-coaticook.png"
+      "status": "cached",
+      "local": "/images/organization-logos/285a8fac78339ebd62c2.png"
     },
     {
       "name": "Aide à domicile Haut-Saint-François",
       "key": "aide a domicile haut saint francois",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f1fb701af77f47fac891.png",
-      "source": "https://aidedomicilehsf.com/wp-content/themes/eesad/img/logo-hsf.png"
+      "status": "cached",
+      "local": "/images/organization-logos/f1fb701af77f47fac891.png"
     },
     {
       "name": "Coopérative de soutien à domicile du Pays des Vergers",
       "key": "cooperative de soutien a domicile du pays des vergers",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e5fd381017e1cf6ff716.png",
-      "source": "https://soutienadomicile.coop/wp-content/themes/eesad/img/logo1_pays-des-vergers.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e5fd381017e1cf6ff716.png"
     },
     {
       "name": "Association des personnes aphasiques Granby-Région",
       "key": "association des personnes aphasiques granby region",
       "page": "ressources-estrie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/71d74b06f5e0c26cad0f.png",
-      "source": "https://apag.ca/wp-content/uploads/2025/03/APAG.svg",
-      "website": "https://www.apag.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/71d74b06f5e0c26cad0f.png"
     },
     {
       "name": "L'Éveil Coaticook",
       "key": "l eveil coaticook",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/cce3dcb6ae525ddc5729.png",
-      "source": "https://eveilcoaticook.ca/wp-content/uploads/2021/03/logo-EveilCoaticook.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/cce3dcb6ae525ddc5729.png"
     },
     {
       "name": "Centre d'action bénévole du Haut-Saint-François",
       "key": "centre d action benevole du haut saint francois",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4a87868fe64a6bdd6df8.png",
-      "source": "https://cabhsf.org/wp-content/uploads/2026/05/cabh-horizontal-rgb.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/4a87868fe64a6bdd6df8.png"
     },
     {
       "name": "Centre d'action bénévole de la MRC de Coaticook",
       "key": "centre d action benevole de la mrc de coaticook",
       "page": "ressources-estrie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/3a3485b5eae312f732ea.png",
-      "source": "https://www.cabmrccoaticook.org/images/logo-inverse.png",
-      "website": "https://www.cabmrccoaticook.org/"
+      "status": "cached",
+      "local": "/images/organization-logos/3a3485b5eae312f732ea.png"
     },
     {
       "name": "Le Hameau des Cultures",
       "key": "le hameau des cultures",
       "page": "ressources-estrie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/dc72ee49968a38cad9d1.png",
-      "source": "https://www.lehameaudescultures.org/wp-content/uploads/2026/04/Nouveau_HameaudesCultures_couleurs-1.jpg",
-      "website": "https://www.lehameaudescultures.org"
+      "status": "cached",
+      "local": "/images/organization-logos/dc72ee49968a38cad9d1.png"
     },
     {
       "name": "Société Alzheimer Brome Missisquoi et Haute Yamaska",
       "key": "societe alzheimer brome missisquoi et haute yamaska",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f33d3dbcc5466458de1a.png",
-      "source": "https://www.alzheimergranby.ca/wp-content/uploads/2025/02/Logo-SABMHY-1.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/f33d3dbcc5466458de1a.png"
     },
     {
       "name": "Le Réseau d'Amis de Sherbrooke",
       "key": "le reseau d amis de sherbrooke",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/21952b0fff4db72ad27a.png",
-      "source": "https://www.reseaudamis.ca/wp-content/uploads/2026/02/Logo-Header.png"
+      "status": "cached",
+      "local": "/images/organization-logos/21952b0fff4db72ad27a.png"
     },
     {
       "name": "Association du Syndrome de Down",
       "key": "association du syndrome de down",
       "page": "ressources-estrie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/566c74c2a808512f49bd.png",
-      "source": "https://min.asdet21.org/images/files/logo21_asd_cmjn.png",
-      "website": "https://www.asdet21.org/"
+      "status": "cached",
+      "local": "/images/organization-logos/566c74c2a808512f49bd.png"
     },
     {
       "name": "Regroupement Soutien aux Aidants de Brome-Missisquoi (Maison Gilles-Carle de Brome-Missisquoi)",
       "key": "regroupement soutien aux aidants de brome missisquoi maison gilles carle de brome missisquoi",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6b98ba13e857048375da.png",
-      "source": "https://rsabm.ca/wp-content/uploads/2021/01/logo269X98px-300x109.png"
+      "status": "cached",
+      "local": "/images/organization-logos/6b98ba13e857048375da.png"
     },
     {
       "name": "La Maison soutien aux aidants",
       "key": "la maison soutien aux aidants",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e19873d796e1c76b9c73.png",
-      "source": "https://servicesauxaidants.ca/wp-content/uploads/2025/03/Maison-soutien-aux-aidants-logo-top-siteweb-noir.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e19873d796e1c76b9c73.png"
     },
     {
       "name": "Les Soupapes de la Bonne Humeur inc.",
       "key": "les soupapes de la bonne humeur inc",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ad1c5537a33eed16a97b.png",
-      "source": "https://www.soupapesdelabonnehumeur.com/fichiersUploadOpt/0-240-0-0-640-335-69f2a00c69f3f730b8d6969769c79579bbef119e12569ac65/20231019130541-logolessoupapes.png"
+      "status": "cached",
+      "local": "/images/organization-logos/ad1c5537a33eed16a97b.png"
     },
     {
       "name": "Conseil Sport Loisir de l’Estrie",
       "key": "conseil sport loisir de l estrie",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b21732b98240885f31e0.png",
-      "source": "https://www.csle.qc.ca/wp-content/uploads/2019/08/logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/b21732b98240885f31e0.png"
     },
     {
       "name": "Action handicap Estrie",
       "key": "action handicap estrie",
       "page": "ressources-estrie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/93518be36facdf02e2ff.png",
-      "source": "https://actionhandicapestrie.org/wp-content/uploads/2022/03/logo-action-handicap-estrie-h-renv.png"
+      "status": "cached",
+      "local": "/images/organization-logos/93518be36facdf02e2ff.png"
     },
     {
       "name": "Centre d’action bénévole des Îles-de-la-Madeleine",
       "key": "centre d action benevole des iles de la madeleine",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ebe8fe1d57189fd5c9ee.png",
-      "source": "https://cabdesiles.com/client_file/themes/logos/logo_tag.png?rand=617746"
+      "status": "cached",
+      "local": "/images/organization-logos/ebe8fe1d57189fd5c9ee.png"
     },
     {
       "name": "Centre d’action bénévole Ascension Escuminac",
       "key": "centre d action benevole ascension escuminac",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b7a7cd6d3f659b755e19.png",
-      "source": "https://cabmatapedia.com/client_file/themes/logos/logo_tag.png?rand=768950"
+      "status": "cached",
+      "local": "/images/organization-logos/b7a7cd6d3f659b755e19.png"
     },
     {
       "name": "Régie intermunicipale de transport Gaspésie–Îles-de-la-Madeleine (RÉGÎM)",
       "key": "regie intermunicipale de transport gaspesie iles de la madeleine regim",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/52707aaffeaed9c8fb0d.png",
-      "source": "https://regim.info/system/wp-content/themes/mlog_regim/images/icon-alerte-fonce.png",
-      "website": "https://regim.info"
+      "status": "cached",
+      "local": "/images/organization-logos/52707aaffeaed9c8fb0d.png"
     },
     {
       "name": "Transport adapté et collectif intégré des Marées",
       "key": "transport adapte et collectif integre des marees",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e302b82f73db7bc7c538.png",
-      "source": "https://tacim.org/wp-content/uploads/2025/07/thumbnail_TACIM_Logo-original-2010-e1751480179259.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/e302b82f73db7bc7c538.png"
     },
     {
       "name": "Transport adapté et collectif des Îles",
@@ -1540,17 +1391,15 @@
       "name": "Transport des Anses",
       "key": "transport des anses",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4d1327d33eae3520e001.png",
-      "source": "https://mrcrocherperce.qc.ca/wp-content/themes/henri/_assets/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4d1327d33eae3520e001.png"
     },
     {
       "name": "Société Alzheimer — Gaspésie–Îles-de-la-Madeleine",
       "key": "societe alzheimer gaspesie iles de la madeleine",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6d23e483c23337e45db3.png",
-      "source": "https://sagim.ca/wp-content/uploads/2020/10/Wdmkf-Blue-GASPESIE-ILES-DE-LA-MADELEINE.png"
+      "status": "cached",
+      "local": "/images/organization-logos/6d23e483c23337e45db3.png"
     },
     {
       "name": "Multi-Services Corporation d’aide à domicile",
@@ -1570,17 +1419,15 @@
       "name": "Entre-Tiens d’Avignon",
       "key": "entre tiens d avignon",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2b8df07103bd059c6f7a.png",
-      "source": "https://entretiensdavignon.com/wp-content/uploads/2023/07/logo-entretiens-davignon.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/2b8df07103bd059c6f7a.png"
     },
     {
       "name": "Entre-Tiens Chaleurs inc.",
       "key": "entre tiens chaleurs inc",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a22005d5e626d8cd0e67.png",
-      "source": "https://cancergaspesie.ca/wp-content/uploads/logo-Entre-Tiens-Chaleurs.png"
+      "status": "cached",
+      "local": "/images/organization-logos/a22005d5e626d8cd0e67.png"
     },
     {
       "name": "Corporation de services d’aide à domicile «L’Essentiel»",
@@ -1600,57 +1447,50 @@
       "name": "Centre d'action Bénévole des Chic Chocs",
       "key": "centre d action benevole des chic chocs",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7c3c2860c05cc0281c33.png",
-      "source": "https://cabchicchocs.ca/client_file/themes/logos/logo_tag.png?rand=387523"
+      "status": "cached",
+      "local": "/images/organization-logos/7c3c2860c05cc0281c33.png"
     },
     {
       "name": "URLS Gaspésie–Îles-de-la-Madeleine",
       "key": "urls gaspesie iles de la madeleine",
       "page": "ressources-gaspesie-iles-de-la-madeleine.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/027ae34adf27e0e29435.png",
-      "source": "https://urlsgim.com/wp-content/themes/henri/_assets/images/logo-couleurs.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/027ae34adf27e0e29435.png"
     },
     {
       "name": "Centre d’action bénévole des Moulins",
       "key": "centre d action benevole des moulins",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/40adbac852cb7a956780.png",
-      "source": "https://cabdesmoulins.org/client_file/themes/logos/logo_tag.png?rand=817253"
+      "status": "cached",
+      "local": "/images/organization-logos/40adbac852cb7a956780.png"
     },
     {
       "name": "Centre d’action bénévole MRC L’Assomption",
       "key": "centre d action benevole mrc l assomption",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b429e5e8c31bade9d4aa.png",
-      "source": "https://cabmrclassomption.com/client_file/themes/logos/logo_tag.png?rand=399650"
+      "status": "cached",
+      "local": "/images/organization-logos/b429e5e8c31bade9d4aa.png"
     },
     {
       "name": "Exo — transport adapté",
       "key": "exo transport adapte",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b80c0e753e8f427acbb6.png",
-      "source": "https://exo.quebec/uploads/logos/Logo-exo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/b80c0e753e8f427acbb6.png"
     },
     {
       "name": "Transport adapté de la MRC de D’Autray",
       "key": "transport adapte de la mrc de d autray",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bef11502ff85c3c3672b.png",
-      "source": "https://mrcautray.qc.ca/wp-content/themes/mrcautray/dist/images/logo-mrcautray.png"
+      "status": "cached",
+      "local": "/images/organization-logos/bef11502ff85c3c3672b.png"
     },
     {
       "name": "Transport adapté de la MRC de Joliette",
       "key": "transport adapte de la mrc de joliette",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b4a9757a43bedca919f2.png",
-      "source": "https://mrcjoliette.qc.ca/wp-content/uploads/2026/11/logo-mrc-joliette-2026-cmyk-e1794948698287.png"
+      "status": "cached",
+      "local": "/images/organization-logos/b4a9757a43bedca919f2.png"
     },
     {
       "name": "Transport adapté de la MRC de Matawinie",
@@ -1663,25 +1503,22 @@
       "name": "Transport collectif et adapté de la MRC de Montcalm",
       "key": "transport collectif et adapte de la mrc de montcalm",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f4a47fdd7e3634180e8a.png",
-      "source": "https://www.mrcmontcalm.com/themes/core/assets/medias/images/default/logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/f4a47fdd7e3634180e8a.png"
     },
     {
       "name": "Société Alzheimer — Lanaudière",
       "key": "societe alzheimer lanaudiere",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7adb1e3b4333937bbd37.png",
-      "source": "https://www.sadl.org/includes/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/7adb1e3b4333937bbd37.png"
     },
     {
       "name": "CAAP — Lanaudière",
       "key": "caap lanaudiere",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png",
-      "source": "https://caap.quebec/wp-content/uploads/2024/03/caap-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png"
     },
     {
       "name": "Coopérative de soutien à domicile d’Autray",
@@ -1694,9 +1531,8 @@
       "name": "Services d’aide à domicile du Rousseau Inc.",
       "key": "services d aide a domicile du rousseau inc",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/c35ba3f402d0adf4a517.png",
-      "source": "https://www.aidedomicile.ca/medias/img/logo-services-communaute-rousseau.png"
+      "status": "cached",
+      "local": "/images/organization-logos/c35ba3f402d0adf4a517.png"
     },
     {
       "name": "Coopérative d’aide à domicile Dimavie",
@@ -1716,33 +1552,29 @@
       "name": "Aux couleurs de la vie Lanaudière",
       "key": "aux couleurs de la vie lanaudiere",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6c4e068962414f01705f.png",
-      "source": "https://auxcouleursdelavie.org/wp-content/uploads/2024/11/acdlv-logo.jpg#268"
+      "status": "cached",
+      "local": "/images/organization-logos/6c4e068962414f01705f.png"
     },
     {
       "name": "Société Alzheimer de Lanaudière",
       "key": "societe alzheimer de lanaudiere",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7adb1e3b4333937bbd37.png",
-      "source": "https://www.sadl.org/includes/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/7adb1e3b4333937bbd37.png"
     },
     {
       "name": "Association sclérose en plaques de Lanaudière",
       "key": "association sclerose en plaques de lanaudiere",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/258d1718dc10ca30ca40.png",
-      "source": "https://static.wixstatic.com/media/8b19d1_3b1b8ca9482d48c5acb5c0104490697a~mv2.png/v1/fill/w_290,h_70,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20clair%20copie.png"
+      "status": "cached",
+      "local": "/images/organization-logos/258d1718dc10ca30ca40.png"
     },
     {
       "name": "Centre d'Action Bénévole Communautaire Matawinie",
       "key": "centre d action benevole communautaire matawinie",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4cebb92ea5f9dcbb76ba.png",
-      "source": "https://cabcm.org/wp-content/uploads/2025/02/CABCM_Signature_Simple_Hor_250x66.png.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/4cebb92ea5f9dcbb76ba.png"
     },
     {
       "name": "L'Entraide pour la déficience intellectuelle du Joliette métropolitain",
@@ -1762,34 +1594,29 @@
       "name": "Les Répits de Gaby",
       "key": "les repits de gaby",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8d717fea9956277a6cca.png",
-      "source": "https://repitsdegaby.com/images/repits-de-gaby-logo-md.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/8d717fea9956277a6cca.png"
     },
     {
       "name": "Centre d'action bénévole Montcalm",
       "key": "centre d action benevole montcalm",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/985fdcd9282abe444add.png",
-      "source": "https://cabmontcalm.com/client_file/themes/logos/logo_tag.png"
+      "status": "cached",
+      "local": "/images/organization-logos/985fdcd9282abe444add.png"
     },
     {
       "name": "Regroupement des aidants naturels du comté de L'Assomption",
       "key": "regroupement des aidants naturels du comte de l assomption",
       "page": "ressources-lanaudiere.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/e83f4d1b93cd941e1749.png",
-      "source": "https://static.wixstatic.com/media/d3bd97_889f785fbc40409ea09a43176df35275~mv2.png/v1/crop/x_89,y_278,w_816,h_418/fill/w_141,h_75,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Sans%20titre%20(9).png",
-      "website": "https://www.aidantslassomption.org/"
+      "status": "cached",
+      "local": "/images/organization-logos/e83f4d1b93cd941e1749.png"
     },
     {
       "name": "Le réseau des proches aidants Les Moulins",
       "key": "le reseau des proches aidants les moulins",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1187c022ef956714e83c.png",
-      "source": "https://rdpalesmoulins.ca/wp-content/uploads/2024/06/proches-aidants-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/1187c022ef956714e83c.png"
     },
     {
       "name": "Centre d'action bénévole Émilie Gamelin",
@@ -1802,10 +1629,8 @@
       "name": "Réseau des aidants naturels d'Autray",
       "key": "reseau des aidants naturels d autray",
       "page": "ressources-lanaudiere.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/ffbe5124101bef2d33e1.png",
-      "source": "https://www.aidantsautray.org/wp-content/uploads/2022/10/Mini-Logo-RANDA-2022-200px-Blanc-sur-vert.png",
-      "website": "https://www.aidantsautray.org"
+      "status": "cached",
+      "local": "/images/organization-logos/ffbe5124101bef2d33e1.png"
     },
     {
       "name": "ARLPH Lanaudière",
@@ -1818,33 +1643,29 @@
       "name": "Table de concertation régionale des associations de personnes handicapées de Lanaudière",
       "key": "table de concertation regionale des associations de personnes handicapees de lanaudiere",
       "page": "ressources-lanaudiere.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2d2eea400199c43ca0ba.png",
-      "source": "https://tcraphl.org/wp-content/themes/tcraphl-wordpress-theme/images/logo-header.png"
+      "status": "cached",
+      "local": "/images/organization-logos/2d2eea400199c43ca0ba.png"
     },
     {
       "name": "Centre d’action bénévole Les Artisans de l’aide",
       "key": "centre d action benevole les artisans de l aide",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/065c95ed5620ca91461a.png",
-      "source": "https://cabartisans.org/images/logo@2x.png"
+      "status": "cached",
+      "local": "/images/organization-logos/065c95ed5620ca91461a.png"
     },
     {
       "name": "Centre d’action bénévole Laurentides",
       "key": "centre d action benevole laurentides",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2ef67f6048470b4b1bd3.png",
-      "source": "https://static.wixstatic.com/media/eafb44_9207a30c9b5d4137918c236475ea1117~mv2.png/v1/fill/w_300,h_206,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cabl%20transparent.png"
+      "status": "cached",
+      "local": "/images/organization-logos/2ef67f6048470b4b1bd3.png"
     },
     {
       "name": "Transport adapté de la MRC d’Argenteuil",
       "key": "transport adapte de la mrc d argenteuil",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2e8d04ba7b51d68ad107.png",
-      "source": "https://argenteuil.qc.ca/wp-content/themes/mrc/dist/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/2e8d04ba7b51d68ad107.png"
     },
     {
       "name": "Transport adapté et collectif de la MRC Rivière-du-Nord",
@@ -1857,33 +1678,29 @@
       "name": "Transport adapté et collectif des Laurentides",
       "key": "transport adapte et collectif des laurentides",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4bdbe585158a1b0fe8e6.png",
-      "source": "https://www.transportlaurentides.ca/wp-content/uploads/2023/12/logo-tacl-300.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4bdbe585158a1b0fe8e6.png"
     },
     {
       "name": "Transport adapté et collectif d’Antoine-Labelle",
       "key": "transport adapte et collectif d antoine labelle",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8543ac9f9c4b1a612c29.png",
-      "source": "https://tacal.ca/wp-content/uploads/2016/12/logos-Tacal.png"
+      "status": "cached",
+      "local": "/images/organization-logos/8543ac9f9c4b1a612c29.png"
     },
     {
       "name": "Société Alzheimer — Laurentides",
       "key": "societe alzheimer laurentides",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/83f6903d994abe638291.png",
-      "source": "https://alzheimerlaurentides.com/wp-content/uploads/2024/12/cropped-cropped-logo-300x82.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/83f6903d994abe638291.png"
     },
     {
       "name": "CAAP — Laurentides",
       "key": "caap laurentides",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png",
-      "source": "https://caap.quebec/wp-content/uploads/2024/03/caap-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png"
     },
     {
       "name": "Coopérative Défi-Autonomie d’Antoine-Labelle",
@@ -1896,9 +1713,8 @@
       "name": "Coopérative de solidarité Aide Chez Soi des Basses-Laurentides",
       "key": "cooperative de solidarite aide chez soi des basses laurentides",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/5eb39d02c6ad288adfc5.png",
-      "source": "https://acsbl.org/wp-content/uploads/2022/08/AideChezSoi_Logo-1-removebg-e1764094289450-300x222.png"
+      "status": "cached",
+      "local": "/images/organization-logos/5eb39d02c6ad288adfc5.png"
     },
     {
       "name": "Coopérative de Solidarité Aide Chez Soi des Pays-d’en-Haut",
@@ -1911,9 +1727,8 @@
       "name": "Coopérative de solidarité Aide chez soi des Sommets",
       "key": "cooperative de solidarite aide chez soi des sommets",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/df16c445858856bee33b.png",
-      "source": "https://static.wixstatic.com/media/eafb44_c2fa2e6f6c7c4a748cb982a1ea9e6a69~mv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/eafb44_c2fa2e6f6c7c4a748cb982a1ea9e6a69~mv2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/df16c445858856bee33b.png"
     },
     {
       "name": "Coopérative de solidarité Coup de pouce Argenteuil",
@@ -1933,58 +1748,50 @@
       "name": "Maison Clothilde",
       "key": "maison clothilde",
       "page": "ressources-laurentides.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/9843c2e0c0693565065c.png",
-      "source": "http://maisonclothilde.org/wp-content/uploads/2021/04/logo_maison_clothilde_web-01.png",
-      "website": "https://maisonclothilde.org/"
+      "status": "cached",
+      "local": "/images/organization-logos/9843c2e0c0693565065c.png"
     },
     {
       "name": "Répit Bien-Être",
       "key": "repit bien etre",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d2f761f9689429f3cc5d.png",
-      "source": "https://static.wixstatic.com/media/82cabe_0e73011c0414490898f7116f8c2454fb~mv2.png/v1/fill/w_245,h_140,al_c,lg_1,q_85,enc_avif,quality_auto/Logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/d2f761f9689429f3cc5d.png"
     },
     {
       "name": "Centre d'aide personnes traumatisées crâniennes handicapées physiques Laurentides (Captchpl)",
       "key": "centre d aide personnes traumatisees craniennes handicapees physiques laurentides captchpl",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/5b8e4a86aae0b473c744.png",
-      "source": "https://www.captchpl.org/wp-content/uploads/2020/01/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/5b8e4a86aae0b473c744.png"
     },
     {
       "name": "Maison des parents d'enfants handicapés des Laurentides",
       "key": "maison des parents d enfants handicapes des laurentides",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/39ba737f83b9b213605c.png",
-      "source": "https://lmdp.org/gestion/wp-content/uploads/2020/08/logo-lmdp.png"
+      "status": "cached",
+      "local": "/images/organization-logos/39ba737f83b9b213605c.png"
     },
     {
       "name": "La Halte des proches",
       "key": "la halte des proches",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/5fbfc923834ae2afd587.png",
-      "source": "https://i0.wp.com/lahalte.ca/wp-content/uploads/2026/11/Logo_final_40e_020426-Mise_en_page_1-removebg-preview.png?resize=438%2C256&ssl=1"
+      "status": "cached",
+      "local": "/images/organization-logos/5fbfc923834ae2afd587.png"
     },
     {
       "name": "Groupe Humanova",
       "key": "groupe humanova",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4e266312e6ec333b2324.png",
-      "source": "https://groupehumanova.ca/wp-content/uploads/2025/09/groupehumanova-rvb-logo-sanssymbole-grispale-scaled.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4e266312e6ec333b2324.png"
     },
     {
       "name": "Maison Aloïs",
       "key": "maison alois",
       "page": "ressources-laurentides.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/569e1c8806af11933bf4.png",
-      "source": "https://maisonalois.org/wp-content/uploads/2026/11/Logo-Site-WP-1875-x-688-px.png"
+      "status": "cached",
+      "local": "/images/organization-logos/569e1c8806af11933bf4.png"
     },
     {
       "name": "L'Antr'Aidant",
@@ -1997,10 +1804,8 @@
       "name": "ARLPH Laurentides",
       "key": "arlph laurentides",
       "page": "ressources-laurentides.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/58fbb5c15141d80bf0af.png",
-      "source": "https://arlphl.org/wp-content/uploads/2022/08/cropped-ARLPHL_noir-2-lignes.png",
-      "website": "https://www.arlphl.org"
+      "status": "cached",
+      "local": "/images/organization-logos/58fbb5c15141d80bf0af.png"
     },
     {
       "name": "Regroupement pour la concertation des personnes handicapées des Laurentides",
@@ -2020,25 +1825,22 @@
       "name": "Centre de bénévolat et Moisson Laval",
       "key": "centre de benevolat et moisson laval",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fccead2a91889da0bcb1.png",
-      "source": "https://benevolatlaval.qc.ca/wp-content/themes/module_base/assets/images/logo-laval.png"
+      "status": "cached",
+      "local": "/images/organization-logos/fccead2a91889da0bcb1.png"
     },
     {
       "name": "Centre d’entraide du Marigot",
       "key": "centre d entraide du marigot",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/cce5c879d26cdbce416e.png",
-      "source": "https://cemarigot.com/owebo-votresite/sites/default/files/styles/max_325x325/public/images/logo-CEM_RVB_carre.jpg?itok=spIWoFNG"
+      "status": "cached",
+      "local": "/images/organization-logos/cce5c879d26cdbce416e.png"
     },
     {
       "name": "Bonjour Aujourd’hui et Après",
       "key": "bonjour aujourd hui et apres",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4cb29584991e226cf373.png",
-      "source": "https://bonjouraujourdhui.ca/wp-content/uploads/2026/08/WebsiteTopBanner-300x51.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4cb29584991e226cf373.png"
     },
     {
       "name": "Société Alzheimer — Laval",
@@ -2051,26 +1853,22 @@
       "name": "Parkinson Montréal-Laval",
       "key": "parkinson montreal laval",
       "page": "ressources-laval.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/b487b876d71edce02303.png",
-      "source": "https://parkinsonmontreallaval.ca/wp-content/uploads/2020/05/Design-sans-titre.png",
-      "website": "https://parkinsonmontreallaval.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/b487b876d71edce02303.png"
     },
     {
       "name": "Coopérative de soutien à domicile de Laval",
       "key": "cooperative de soutien a domicile de laval",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7a1340b384d822d2e0a2.png",
-      "source": "https://www.cooplaval.com/wp-content/uploads/2025/08/logo_coop-laval.png"
+      "status": "cached",
+      "local": "/images/organization-logos/7a1340b384d822d2e0a2.png"
     },
     {
       "name": "Centre communautaire Le Rendez-Vous des Ainés",
       "key": "centre communautaire le rendez vous des aines",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/206a35d0ad17a485f081.png",
-      "source": "https://ccrva.org/wp-content/uploads/2020/07/cropped-logo_CCRVA-e1594237509993-8.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/206a35d0ad17a485f081.png"
     },
     {
       "name": "Comité d'animation du troisième âge de Laval",
@@ -2083,17 +1881,15 @@
       "name": "LumiVie",
       "key": "lumivie",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2214e9aa1d2dac04fa59.png",
-      "source": "https://lumivie.com/wp-content/uploads/2022/01/logo-lumivie-1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/2214e9aa1d2dac04fa59.png"
     },
     {
       "name": "Association Lavalloise des personnes aidantes",
       "key": "association lavalloise des personnes aidantes",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1681d8186fda2c4c3a86.png",
-      "source": "https://www.aldpa.org/wp-content/uploads/2014/08/logo_alpa.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/1681d8186fda2c4c3a86.png"
     },
     {
       "name": "ARLPH Laval",
@@ -2106,42 +1902,36 @@
       "name": "Regroupement des organismes de promotion de personnes handicapées de Laval",
       "key": "regroupement des organismes de promotion de personnes handicapees de laval",
       "page": "ressources-laval.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2609769679e21635cf6c.png",
-      "source": "https://ropphl.org/__documents/img/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/2609769679e21635cf6c.png"
     },
     {
       "name": "Centre d’action bénévole du Rivage",
       "key": "centre d action benevole du rivage",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7f8cda7549125c305d31.png",
-      "source": "https://cabdurivage.org/wp-content/uploads/2023/09/CAB-logo-coul-300x175.png"
+      "status": "cached",
+      "local": "/images/organization-logos/7f8cda7549125c305d31.png"
     },
     {
       "name": "Carrefour d’action bénévole du Haut St-Maurice",
       "key": "carrefour d action benevole du haut st maurice",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4b7fe8c3d2c64a6abe6b.png",
-      "source": "https://cabhsm.org/client_file/themes/logos/logo_tag.png?rand=606486"
+      "status": "cached",
+      "local": "/images/organization-logos/4b7fe8c3d2c64a6abe6b.png"
     },
     {
       "name": "Transport collectif et adapté de la MRC des Chenaux",
       "key": "transport collectif et adapte de la mrc des chenaux",
       "page": "ressources-mauricie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/049298bc243ede53a7ad.png",
-      "source": "https://www.mrcdeschenaux.ca/app/themes/mrcdeschenaux-v2/images/logo-mrc-v3.svg",
-      "website": "https://www.mrcdeschenaux.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/049298bc243ede53a7ad.png"
     },
     {
       "name": "Corporation transport adapté et collectif du HSM",
       "key": "corporation transport adapte et collectif du hsm",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1e81d0d742190934849b.png",
-      "source": "https://ctachsm.org/wp-content/uploads/2025/06/logo-ctachsm-simple.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/1e81d0d742190934849b.png"
     },
     {
       "name": "Transport adapté du comté de Maskinongé",
@@ -2154,17 +1944,15 @@
       "name": "Corporation Transport Adapté Mékinac",
       "key": "corporation transport adapte mekinac",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d12df664ecb101290f54.png",
-      "source": "https://ctamekinac.qc.ca/wp-content/uploads/2025/07/ctam-logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/d12df664ecb101290f54.png"
     },
     {
       "name": "Régie de transport en commun de Shawinigan",
       "key": "regie de transport en commun de shawinigan",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8177cfeadb3d2e9b9184.png",
-      "source": "https://www.shawinigan.ca/wp-content/uploads/2023/06/logo_siteweb_couleur_200x107.png"
+      "status": "cached",
+      "local": "/images/organization-logos/8177cfeadb3d2e9b9184.png"
     },
     {
       "name": "Société de transport de Trois-Rivières",
@@ -2177,9 +1965,8 @@
       "name": "Aide Chez Soi COOP d’aide à domicile de la MRC Maskinongé",
       "key": "aide chez soi coop d aide a domicile de la mrc maskinonge",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/3c1d8264c6a64f479b64.png",
-      "source": "https://cadmaski.com/wp-content/uploads/2023/04/logo-cadmaski.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/3c1d8264c6a64f479b64.png"
     },
     {
       "name": "Aide chez soi des Chenaux",
@@ -2206,25 +1993,22 @@
       "name": "Les Aides Familiales de Mékinac",
       "key": "les aides familiales de mekinac",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/268f785039aae038c841.png",
-      "source": "https://aidesmekinac.ca/wp-content/uploads/2023/01/aide-chez-soi-mekinac-logo-300x193.png"
+      "status": "cached",
+      "local": "/images/organization-logos/268f785039aae038c841.png"
     },
     {
       "name": "L’interville, coop de solidarité en soins et services",
       "key": "l interville coop de solidarite en soins et services",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/8f68117dc1217457776b.png",
-      "source": "https://www.interville.ca/wp-content/uploads/2019/10/logo-interville.png"
+      "status": "cached",
+      "local": "/images/organization-logos/8f68117dc1217457776b.png"
     },
     {
       "name": "Association des proches aidants de l'Énergie",
       "key": "association des proches aidants de l energie",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/21237eff7c85de4a8a23.png",
-      "source": "https://prochesaidantsshawinigan.ca/wp-content/uploads/2021/04/maison-des-proches-aidant-logo4.png"
+      "status": "cached",
+      "local": "/images/organization-logos/21237eff7c85de4a8a23.png"
     },
     {
       "name": "Association des proches aidants de Trois-Rivières",
@@ -2237,17 +2021,15 @@
       "name": "Association des personnes aidantes de la Vallée-de-la-Batiscan",
       "key": "association des personnes aidantes de la vallee de la batiscan",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a6e1c64b41194a6fa8f6.png",
-      "source": "https://www.aidantsvalleebatiscan.org//wp-content/uploads/2024/07/logo-aidants-vallee-batiscan.png"
+      "status": "cached",
+      "local": "/images/organization-logos/a6e1c64b41194a6fa8f6.png"
     },
     {
       "name": "Proches Aidants des Chenaux",
       "key": "proches aidants des chenaux",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/5adcb0ede5c999352834.png",
-      "source": "https://prochesaidantsdeschenaux.com/wp-content/uploads/2023/04/Logo-proche-aidant-des-chenaux-1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/5adcb0ede5c999352834.png"
     },
     {
       "name": "Proches aidants de la MRC de Maskinongé",
@@ -2267,9 +2049,8 @@
       "name": "URLS Mauricie",
       "key": "urls mauricie",
       "page": "ressources-mauricie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1b945e9ae6655f9cccf9.png",
-      "source": "https://www.urlsmauricie.com/wp-content/themes/fcwptheme/assets/images/imgProg/logo_urls.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/1b945e9ae6655f9cccf9.png"
     },
     {
       "name": "Regroupement d’organismes de promotion pour personnes handicapées — Mauricie",
@@ -2282,42 +2063,36 @@
       "name": "Centre d’action bénévole de la Vallée-du-Richelieu",
       "key": "centre d action benevole de la vallee du richelieu",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/aae35fed84ffdf559eb1.png",
-      "source": "https://cabvr.org/wp-content/uploads/2019/12/LOGO-CABVR-web.png"
+      "status": "cached",
+      "local": "/images/organization-logos/aae35fed84ffdf559eb1.png"
     },
     {
       "name": "Centre d’action bénévole de Boucherville",
       "key": "centre d action benevole de boucherville",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f5294f2476d665112ec9.png",
-      "source": "https://www.cabboucherville.ca/client_file/themes/logos/logo_tag.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/f5294f2476d665112ec9.png"
     },
     {
       "name": "Centre d’action bénévole du Grand Châteauguay",
       "key": "centre d action benevole du grand chateauguay",
       "page": "ressources-monteregie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/ae38a65c483972500945.png",
-      "source": "https://www.cabchateauguay.org/client_file/themes/logos/logo_tag.png?rand=303293",
-      "website": "https://cabgc.org/"
+      "status": "cached",
+      "local": "/images/organization-logos/ae38a65c483972500945.png"
     },
     {
       "name": "Omnibus Région d’Acton",
       "key": "omnibus region d acton",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/defc6d6b034867af8bae.png",
-      "source": "https://www.omnibusra.com/wp-content/uploads/2021/08/Omnibus-Logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/defc6d6b034867af8bae.png"
     },
     {
       "name": "Services de transport de la MRC du Haut-Saint-Laurent",
       "key": "services de transport de la mrc du haut saint laurent",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/689c18d6f42961b9e8b6.png",
-      "source": "https://mrchsl.com/assets/site/mrc-du-haut-saint-laurent-logo.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/689c18d6f42961b9e8b6.png"
     },
     {
       "name": "Transport adapté de la MRC des Maskoutains",
@@ -2330,10 +2105,8 @@
       "name": "Société de transport collectif de Pierre-De Saurel",
       "key": "societe de transport collectif de pierre de saurel",
       "page": "ressources-monteregie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/12fc7afd02fc3a9a2c4c.png",
-      "source": "https://stcpierredesaurel.ca/wp-content/uploads/2026/09/cropped-STC_PDS_longue_RGB-scaled-1.png",
-      "website": "https://stcpierredesaurel.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/12fc7afd02fc3a9a2c4c.png"
     },
     {
       "name": "Réseau de transport de Longueuil",
@@ -2346,26 +2119,22 @@
       "name": "Transport adapté de Saint-Jean-sur-Richelieu",
       "key": "transport adapte de saint jean sur richelieu",
       "page": "ressources-monteregie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/55624e257f0be40712f3.png",
-      "source": "https://sjsr.ca/wp-content/uploads/2019/01/logo.jpg",
-      "website": "https://sjsr.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/55624e257f0be40712f3.png"
     },
     {
       "name": "Société de transport de Salaberry-de-Valleyfield",
       "key": "societe de transport de salaberry de valleyfield",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/af518f46975a6a66f05c.png",
-      "source": "https://stsv.ca/brand/logo-stsv.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/af518f46975a6a66f05c.png"
     },
     {
       "name": "Société Alzheimer — Haut-Richelieu",
       "key": "societe alzheimer haut richelieu",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bb2b05d1df143030c5c5.png",
-      "source": "https://alzheimer.ca/hautrichelieu/themes/custom/alz_base/logo--fr.png"
+      "status": "cached",
+      "local": "/images/organization-logos/bb2b05d1df143030c5c5.png"
     },
     {
       "name": "Société Alzheimer — Maskoutains–Vallée des Patriotes",
@@ -2378,8 +2147,8 @@
       "name": "Société Alzheimer — Rive-Sud",
       "key": "societe alzheimer rive sud",
       "page": "ressources-monteregie.html",
-      "status": "unresolved",
-      "website": "https://www.societealzheimerrivesud.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/713628fefccc64e45b0f.png"
     },
     {
       "name": "Société Alzheimer — Suroît",
@@ -2406,17 +2175,15 @@
       "name": "Les services d’aide à domicile Vaudreuil-Soulanges",
       "key": "les services d aide a domicile vaudreuil soulanges",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e90e07189a5a972da9ab.png",
-      "source": "https://aideadomicilevs.ca/wp-content/uploads/2025/08/sadvs_logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/e90e07189a5a972da9ab.png"
     },
     {
       "name": "Coup de pouce des Moissons",
       "key": "coup de pouce des moissons",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/534b86f286adea3960bf.png",
-      "source": "https://cpmaide.ca/wp-content/themes/coupdepoussemoissons/images/logo_seul.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/534b86f286adea3960bf.png"
     },
     {
       "name": "Coopérative solidarité services à domicile Aux p’tits soins",
@@ -2429,100 +2196,85 @@
       "name": "Coopérative de solidarité en service d’aide à domicile Mobil’Aide",
       "key": "cooperative de solidarite en service d aide a domicile mobil aide",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e986191fa01723c9c72e.png",
-      "source": "https://mobilaide.com/wp-content/uploads/2023/07/MOBILAIDE-logo-bleu-105x75-1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e986191fa01723c9c72e.png"
     },
     {
       "name": "Coopérative de solidarité d’aide à domicile Aide-Atout",
       "key": "cooperative de solidarite d aide a domicile aide atout",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d442fc026824bd18243c.png",
-      "source": "https://aideatout.com/wp-content/uploads/2026/01/logo-aide-atout-m_web22-2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/d442fc026824bd18243c.png"
     },
     {
       "name": "Amélys Services d’aide à domicile",
       "key": "amelys services d aide a domicile",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/73c0239905a40f11589d.png",
-      "source": "https://amelys.ca/wp-content/uploads/2023/05/logo-couleur-fr-300x87.png"
+      "status": "cached",
+      "local": "/images/organization-logos/73c0239905a40f11589d.png"
     },
     {
       "name": "Aide Chez Soi Rive-Sud",
       "key": "aide chez soi rive sud",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/dc716efc14ce1e0d603d.png",
-      "source": "https://static.wixstatic.com/media/4324c5_6e3deee1024344eb8a6deda4edb7ac83~mv2.jpg/v1/fill/w_360,h_89,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20couleur%20horizontal.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/dc716efc14ce1e0d603d.png"
     },
     {
       "name": "Société Alzheimer Rive-Sud",
       "key": "societe alzheimer rive sud",
       "page": "ressources-monteregie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/713628fefccc64e45b0f.png",
-      "source": "https://alzheimerrivesud.ca/wp-content/uploads/2025/12/logo-alzheimer-35.svg",
-      "website": "https://alzheimerrivesud.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/713628fefccc64e45b0f.png"
     },
     {
       "name": "Aphasie Rive-Sud",
       "key": "aphasie rive sud",
       "page": "ressources-monteregie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/f0982df2bd573b47f366.png",
-      "source": "https://aphasierivesud.ca/wp-content/uploads/2020/01/logo-ARS.png",
-      "website": "https://www.aphasierivesud.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/f0982df2bd573b47f366.png"
     },
     {
       "name": "Association des traumatisés cranio-cérébraux de la Montérégie",
       "key": "association des traumatises cranio cerebraux de la monteregie",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f079ec04b388766fe11e.png",
-      "source": "https://atccmonteregie.qc.ca/client_file/themes/logos/logo_tag.png?rand=281378"
+      "status": "cached",
+      "local": "/images/organization-logos/f079ec04b388766fe11e.png"
     },
     {
       "name": "Association de la Déficience Intellectuelle de la Région de Sorel-Tracy",
       "key": "association de la deficience intellectuelle de la region de sorel tracy",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ebb0ca1191dde2ef6f4d.png",
-      "source": "https://adirs.ca/wp-content/uploads/2022/05/cropped-logo-ADIRS-scaled-1-275x178.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/ebb0ca1191dde2ef6f4d.png"
     },
     {
       "name": "Le Centre éducatif et de loisirs en déficience intellectuelle",
       "key": "le centre educatif et de loisirs en deficience intellectuelle",
       "page": "ressources-monteregie.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/cea7258bf972cab35e4d.png",
-      "source": "https://lecentreelodi.org/wp-content/uploads/2025/10/centre-elodi-image.png",
-      "website": "https://lecentreelodi.org"
+      "status": "cached",
+      "local": "/images/organization-logos/cea7258bf972cab35e4d.png"
     },
     {
       "name": "Fondation Maison Gilles-Carle",
       "key": "fondation maison gilles carle",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/3ea0f0c42028fde7d98a.png",
-      "source": "https://cdn.ca.yapla.com/company/CPYSav5rwFj8uPMBA6ypzWULO/account/logo_troismaisons-1785961173.png"
+      "status": "cached",
+      "local": "/images/organization-logos/3ea0f0c42028fde7d98a.png"
     },
     {
       "name": "Maison de la Famille des Maskoutains",
       "key": "maison de la famille des maskoutains",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/815d7d532aea511c6e7f.png",
-      "source": "https://www.mfm.qc.ca/wp-content/uploads/2020/12/MFM-logo2018.png"
+      "status": "cached",
+      "local": "/images/organization-logos/815d7d532aea511c6e7f.png"
     },
     {
       "name": "Centre communautaire l'Entraide Plus inc.",
       "key": "centre communautaire l entraide plus inc",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f6ac12a88311f004e51c.png",
-      "source": "https://entraideplus.org/wp-content/uploads/2021/02/LEntraidePlus-logo-service-aines-et-proches-aidant.png.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/f6ac12a88311f004e51c.png"
     },
     {
       "name": "Centre de soutien entr'Aidants",
@@ -2535,25 +2287,22 @@
       "name": "Réseau Aidance Montérégie",
       "key": "reseau aidance monteregie",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/cf24eb90a27967e22f12.png",
-      "source": "https://reseauaidancemonteregie.org/wp-content/uploads/2025/09/RAM_Logo-2-200x70.png"
+      "status": "cached",
+      "local": "/images/organization-logos/cf24eb90a27967e22f12.png"
     },
     {
       "name": "Coop Aide Chez Soi Rive-Sud",
       "key": "coop aide chez soi rive sud",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/dc716efc14ce1e0d603d.png",
-      "source": "https://static.wixstatic.com/media/4324c5_6e3deee1024344eb8a6deda4edb7ac83~mv2.jpg/v1/fill/w_360,h_89,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20couleur%20horizontal.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/dc716efc14ce1e0d603d.png"
     },
     {
       "name": "Association des Aidants Naturels du Bas-Richelieu",
       "key": "association des aidants naturels du bas richelieu",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/179c60d804988ad76101.png",
-      "source": "https://aanbr.org/wp-content/uploads/2023/09/logo_full.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/179c60d804988ad76101.png"
     },
     {
       "name": "Maison Tournesols",
@@ -2566,49 +2315,43 @@
       "name": "Société Alzheimer du Haut-Richelieu",
       "key": "societe alzheimer du haut richelieu",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bb2b05d1df143030c5c5.png",
-      "source": "https://alzheimer.ca/hautrichelieu/themes/custom/alz_base/logo--fr.png"
+      "status": "cached",
+      "local": "/images/organization-logos/bb2b05d1df143030c5c5.png"
     },
     {
       "name": "Espace Proche Aidance",
       "key": "espace proche aidance",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1b010c804c857064c7ea.png",
-      "source": "https://espaceprocheaidance.org/wp-content/uploads/2024/04/cropped-cropped-Logo-ESPACE.png"
+      "status": "cached",
+      "local": "/images/organization-logos/1b010c804c857064c7ea.png"
     },
     {
       "name": "Les Aidants du Haut-Saint-Laurent",
       "key": "les aidants du haut saint laurent",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d3ec32eb527f9a6ffea4.png",
-      "source": "https://www.aidantshsl.org/wp-content/uploads/2025/11/entete-muralelogo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/d3ec32eb527f9a6ffea4.png"
     },
     {
       "name": "Centre d'action bénévole de Valleyfield",
       "key": "centre d action benevole de valleyfield",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a27ac1498e21b46fe283.png",
-      "source": "https://cabvalleyfield.com/app/themes/cab/images/logo_cab.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/a27ac1498e21b46fe283.png"
     },
     {
       "name": "Les Aidants des Seigneuries (CEBSA)",
       "key": "les aidants des seigneuries cebsa",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/c09ab4248229df988762.png",
-      "source": "https://aidantsdesseigneuries.org/wp-content/uploads/2023/10/Logooct23.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/c09ab4248229df988762.png"
     },
     {
       "name": "Amélys",
       "key": "amelys",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/73c0239905a40f11589d.png",
-      "source": "https://amelys.ca/wp-content/uploads/2023/05/logo-couleur-fr-300x87.png"
+      "status": "cached",
+      "local": "/images/organization-logos/73c0239905a40f11589d.png"
     },
     {
       "name": "Zone Loisir Montérégie",
@@ -2621,67 +2364,57 @@
       "name": "Groupement des associations de personnes handicapées Richelieu-Yamaska",
       "key": "groupement des associations de personnes handicapees richelieu yamaska",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b782a2de1d15b758de16.png",
-      "source": "https://gaphry.com/wp-content/uploads/2020/04/LOGO-GAPHRY-6-04-20.png"
+      "status": "cached",
+      "local": "/images/organization-logos/b782a2de1d15b758de16.png"
     },
     {
       "name": "Groupement des associations de personnes handicapées de la Rive-Sud de Montréal",
       "key": "groupement des associations de personnes handicapees de la rive sud de montreal",
       "page": "ressources-monteregie.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/9eac5f9fc1c7001c7d5c.png",
-      "source": "https://gaphrsm.ca/wp-content/uploads/2018/06/GAPHRSM_Logo.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/9eac5f9fc1c7001c7d5c.png"
     },
     {
       "name": "Transport adapté — Montréal (STM)",
       "key": "transport adapte montreal stm",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fc8815a3f6f50ec2ff5b.png",
-      "source": "https://www.stm.info/img/logo_stm_chevrons.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/fc8815a3f6f50ec2ff5b.png"
     },
     {
       "name": "Accès Bénévolat — accompagnement médical",
       "key": "acces benevolat accompagnement medical",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/e646f3ad8f0a9153a9bb.png",
-      "source": "https://www.accesbenevolat.org/client_file/themes/logos/logo_spc.png?rand=245559",
-      "website": "https://www.accesbenevolat.org/autres-services"
+      "status": "cached",
+      "local": "/images/organization-logos/e646f3ad8f0a9153a9bb.png"
     },
     {
       "name": "Les Accordailles — CoopéRégions",
       "key": "les accordailles cooperegions",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/635853bcf035da62354c.png",
-      "source": "https://accordailles.org/wp-content/uploads/2022/01/cropped-Logo-Accordailles-2.gif"
+      "status": "cached",
+      "local": "/images/organization-logos/635853bcf035da62354c.png"
     },
     {
       "name": "Centre d’action bénévole de Montréal",
       "key": "centre d action benevole de montreal",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4641238e6e6a63659ed4.png",
-      "source": "https://cdn.ca.yapla.com/company/CPYKXCAZpqYwl4WHso7PTNy5G/event/cabm-image-de-partage-1747329876.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/4641238e6e6a63659ed4.png"
     },
     {
       "name": "Centre d’action bénévole de Montréal-Nord",
       "key": "centre d action benevole de montreal nord",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/53858f1ec6150b5d85de.png",
-      "source": "https://cabmtl-nord.org/wp-content/uploads/2023/03/Logo-CAB.png"
+      "status": "cached",
+      "local": "/images/organization-logos/53858f1ec6150b5d85de.png"
     },
     {
       "name": "Centre de bénévolat SARPAD",
       "key": "centre de benevolat sarpad",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/8ddb707095be7737a3e7.png",
-      "source": "https://sarpad.com/wp-content/uploads/2022/02/Sarpad-Logo-2-500px.png",
-      "website": "https://sarpad.com/"
+      "status": "cached",
+      "local": "/images/organization-logos/8ddb707095be7737a3e7.png"
     },
     {
       "name": "Société Alzheimer — Montréal",
@@ -2694,25 +2427,22 @@
       "name": "Répit-Ressource de l’Est de Montréal",
       "key": "repit ressource de l est de montreal",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2d9e519700b2dfb2c2f0.png",
-      "source": "https://repit-ressource.com/wp-content/uploads/2021/01/logo-principal.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/2d9e519700b2dfb2c2f0.png"
     },
     {
       "name": "Tellement Mieux à la Maison",
       "key": "tellement mieux a la maison",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a57fd4f97e47c9fac139.png",
-      "source": "https://www.tellementmieuxalamaison.com/wp-content/uploads/2026/06/logo-horizontal-compact-couleur-tm-480x108.png"
+      "status": "cached",
+      "local": "/images/organization-logos/a57fd4f97e47c9fac139.png"
     },
     {
       "name": "Plumeau, Chiffon et compagnie",
       "key": "plumeau chiffon et compagnie",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/41cd7867375f3126a4d9.png",
-      "source": "https://plumeau.qc.ca/wp-content/uploads/2025/01/Logo-plumeau-vecteur.webp"
+      "status": "cached",
+      "local": "/images/organization-logos/41cd7867375f3126a4d9.png"
     },
     {
       "name": "Les Associés de l’entretien ménager (LOGIS + NET)",
@@ -2732,25 +2462,22 @@
       "name": "Coup de balai inc.",
       "key": "coup de balai inc",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/43a7289df67013bb36d3.png",
-      "source": "https://static.wixstatic.com/media/599c70_1f17e23f8b9b42d6bc8ab0431ceef0a9~mv2.png/v1/fill/w_118,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CDB%20LOGO_edited.png"
+      "status": "cached",
+      "local": "/images/organization-logos/43a7289df67013bb36d3.png"
     },
     {
       "name": "Coopérative de solidarité Novaide",
       "key": "cooperative de solidarite novaide",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/92713911f0ebdc3621db.png",
-      "source": "https://novaide.com/wp-content/uploads/2023/09/logo_novaide_final.png"
+      "status": "cached",
+      "local": "/images/organization-logos/92713911f0ebdc3621db.png"
     },
     {
       "name": "Répit-Ressource",
       "key": "repit ressource",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2d9e519700b2dfb2c2f0.png",
-      "source": "https://repit-ressource.com/wp-content/uploads/2021/01/logo-principal.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/2d9e519700b2dfb2c2f0.png"
     },
     {
       "name": "Centre Philou",
@@ -2770,26 +2497,22 @@
       "name": "Société SLA du Québec",
       "key": "societe sla du quebec",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a4786ab363c858e2e052.png",
-      "source": "https://sla-quebec.ca/wp-content/uploads/2023/05/sla-logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/a4786ab363c858e2e052.png"
     },
     {
       "name": "Regroupement des aidantes et aidants naturels de Montréal",
       "key": "regroupement des aidantes et aidants naturels de montreal",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/4d261a8d959e9a98c450.png",
-      "source": "https://www.raanm.net/wp-content/uploads/2021/01/logo_RAANM_couleur.png",
-      "website": "https://www.raanm.net"
+      "status": "cached",
+      "local": "/images/organization-logos/4d261a8d959e9a98c450.png"
     },
     {
       "name": "CENTRE ÉVASION",
       "key": "centre evasion",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/a7bb40945cae28f42a65.png",
-      "source": "https://centreevasion.com/wp-content/uploads/2022/11/cropped-logo_small.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/a7bb40945cae28f42a65.png"
     },
     {
       "name": "Ami Quebec",
@@ -2802,51 +2525,43 @@
       "name": "Association québécoise des traumatisés crâniens",
       "key": "association quebecoise des traumatises craniens",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/fe939139bbc3d5b4613d.png",
-      "source": "https://www.aqtc.ca/images/aqtc-og-v2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/fe939139bbc3d5b4613d.png"
     },
     {
       "name": "Finautonome",
       "key": "finautonome",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/e5440acb24e6983fcecf.png",
-      "source": "https://www.finautonome.org/files/Logos/Finautonome_Logo_Aubergine_google.jpg",
-      "website": "https://www.finautonome.org/"
+      "status": "cached",
+      "local": "/images/organization-logos/e5440acb24e6983fcecf.png"
     },
     {
       "name": "Maison de soins palliatifs et centre de jour St-Raphaël",
       "key": "maison de soins palliatifs et centre de jour st raphael",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/05d0ca26b7dc04905d1d.png",
-      "source": "https://maisonstraphael.org/wp-content/uploads/2023/07/MSR_LOGO_2022_COLOR_FR.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/05d0ca26b7dc04905d1d.png"
     },
     {
       "name": "Eva Marsden Center",
       "key": "eva marsden center",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/84b44096e5623ae5d959.png",
-      "source": "https://emcmtl.org/wp-content/uploads/2026/05/cropped-Secondary_Logo_Blue.png"
+      "status": "cached",
+      "local": "/images/organization-logos/84b44096e5623ae5d959.png"
     },
     {
       "name": "Baluchon Répit long terme",
       "key": "baluchon repit long terme",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/0fb8b315283a73df9f97.png",
-      "source": "https://www.baluchonrepit.com/images/logo/logo-baluchon.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/0fb8b315283a73df9f97.png"
     },
     {
       "name": "Services de soutien à la famille Hay Doun",
       "key": "services de soutien a la famille hay doun",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/734fc5eba639b3519c00.png",
-      "source": "https://haydoun.ca/wp-content/uploads/2024/05/logohd-redwhite.png",
-      "website": "https://www.haydoun.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/734fc5eba639b3519c00.png"
     },
     {
       "name": "SOS Aînés Maltraitance",
@@ -2859,43 +2574,36 @@
       "name": "Solidarité de parents de personnes Handicapées",
       "key": "solidarite de parents de personnes handicapees",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/d5906b271158764bae44.png",
-      "source": "https://www.spph.net/wp-content/uploads/2023/04/SPPH-logo-ICONE.png",
-      "website": "https://www.spph.net"
+      "status": "cached",
+      "local": "/images/organization-logos/d5906b271158764bae44.png"
     },
     {
       "name": "Association canadienne pour la santé mentale Filiale de Montréal",
       "key": "association canadienne pour la sante mentale filiale de montreal",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/43f182e5a13e1d11c748.png",
-      "source": "https://acsmmontreal.qc.ca/wp-content/uploads/2023/02/CMHA-logo-french-2-1.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/43f182e5a13e1d11c748.png"
     },
     {
       "name": "Société de soins palliatifs à domicile du Grand Montréal",
       "key": "societe de soins palliatifs a domicile du grand montreal",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/4fe361d1758881de45a6.png",
-      "source": "https://www.societedesoinspalliatifs.com/wp-content/uploads/2025/07/sspadheader.svg",
-      "website": "https://www.societedesoinspalliatifs.com/"
+      "status": "cached",
+      "local": "/images/organization-logos/4fe361d1758881de45a6.png"
     },
     {
       "name": "L'Étoile de Pacho - Réseau d'entraide pour parents d'enfants handicapés",
       "key": "l etoile de pacho reseau d entraide pour parents d enfants handicapes",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/72b8163975b22486dd7c.png",
-      "source": "https://etoiledepacho.ca/wp-content/uploads/2025/09/etoile-de-pacho-logo-e1762442493402.png"
+      "status": "cached",
+      "local": "/images/organization-logos/72b8163975b22486dd7c.png"
     },
     {
       "name": "Les Amis de la santé mentale",
       "key": "les amis de la sante mentale",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d7cb5928645d7dad02d9.png",
-      "source": "https://asmfmh.org/wp-content/uploads/2023/01/logo-bilingue-2023-asmfmh-400x75.png"
+      "status": "cached",
+      "local": "/images/organization-logos/d7cb5928645d7dad02d9.png"
     },
     {
       "name": "Le Temps d'une Pause",
@@ -2922,9 +2630,8 @@
       "name": "Nova Soins à domicile",
       "key": "nova soins a domicile",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4cff2f66617e07860970.png",
-      "source": "https://static.wixstatic.com/media/17bc47_6d0d82649d6844b3979b9a4f5645d6e4~mv2.png/v1/crop/x_0,y_60,w_600,h_197/fill/w_302,h_99,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/nova_logo_billingue_rgb_02.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4cff2f66617e07860970.png"
     },
     {
       "name": "Groupe des aidants du Sud-Ouest",
@@ -2937,34 +2644,29 @@
       "name": "Arborescence Québec",
       "key": "arborescence quebec",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/43ed26bb7e5efb10249e.png",
-      "source": "https://static.wixstatic.com/media/46e235_47a27d07c2fa4ea78ec65219f369550b~mv2.png/v1/fill/w_146,h_132,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Arborescence_RVB_Arborescence_CMJN_marine_transparent.png"
+      "status": "cached",
+      "local": "/images/organization-logos/43ed26bb7e5efb10249e.png"
     },
     {
       "name": "AlterGo",
       "key": "altergo",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ef2d4ca623779d7b979c.png",
-      "source": "https://altergo.ca/wp-content/themes/ATYPIC/public/img/altergo-logo-new1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/ef2d4ca623779d7b979c.png"
     },
     {
       "name": "DéPhy Montréal",
       "key": "dephy montreal",
       "page": "ressources-montreal.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/ea9bcefb939b71fc7c53.png",
-      "source": "https://dephy-mtl.org/top/wp-content/uploads/2022/08/logo-dephy-petit.png",
-      "website": "https://dephy-mtl.org"
+      "status": "cached",
+      "local": "/images/organization-logos/ea9bcefb939b71fc7c53.png"
     },
     {
       "name": "Comité régional pour l’autisme et la déficience intellectuelle de Montréal (CRADI)",
       "key": "comite regional pour l autisme et la deficience intellectuelle de montreal cradi",
       "page": "ressources-montreal.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/69849482b46389b6538c.png",
-      "source": "https://cradi.com/wp-content/themes/atypictheme-child/assets/images/cradi-logo-header.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/69849482b46389b6538c.png"
     },
     {
       "name": "Carrefour communautaire de Chibougamau",
@@ -2984,9 +2686,8 @@
       "name": "CAAP Jamésie",
       "key": "caap jamesie",
       "page": "ressources-nord-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2a6a4382de78792c4865.png",
-      "source": "https://caapjamesie.com/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/2a6a4382de78792c4865.png"
     },
     {
       "name": "Transport adapté Chapais–Chibougamau–Baie-James",
@@ -2999,106 +2700,92 @@
       "name": "Transport adapté de Lebel-sur-Quévillon",
       "key": "transport adapte de lebel sur quevillon",
       "page": "ressources-nord-du-quebec.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/2ca6bdce3174fdf026f0.png",
-      "source": "https://www.lsq.quebec/gx/lebel-sur-quevillon-logo.png?v=2",
-      "website": "https://www.lsq.quebec"
+      "status": "cached",
+      "local": "/images/organization-logos/2ca6bdce3174fdf026f0.png"
     },
     {
       "name": "Nunavik — soins et aide à domicile",
       "key": "nunavik soins et aide a domicile",
       "page": "ressources-nord-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1417fa327432e4ff4ccf.png",
-      "source": "https://nrbhss.ca/sites/default/files/logo_NRBHSS_30th_web.png"
+      "status": "cached",
+      "local": "/images/organization-logos/1417fa327432e4ff4ccf.png"
     },
     {
       "name": "Eeyou Istchee — soins à domicile et en milieu communautaire",
       "key": "eeyou istchee soins a domicile et en milieu communautaire",
       "page": "ressources-nord-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/739bafa556f48611ab08.png",
-      "source": "https://creehealth.org/themes/custom/healthy/logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/739bafa556f48611ab08.png"
     },
     {
       "name": "Nunavik — soutien aux proches aidants",
       "key": "nunavik soutien aux proches aidants",
       "page": "ressources-nord-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1417fa327432e4ff4ccf.png",
-      "source": "https://nrbhss.ca/sites/default/files/logo_NRBHSS_30th_web.png"
+      "status": "cached",
+      "local": "/images/organization-logos/1417fa327432e4ff4ccf.png"
     },
     {
       "name": "Commission loisir et sport de la Baie-James",
       "key": "commission loisir et sport de la baie james",
       "page": "ressources-nord-du-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/891521a27a26be0c3eec.png",
-      "source": "https://lsbj.ca/wp-content/uploads/Logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/891521a27a26be0c3eec.png"
     },
     {
       "name": "Centre d’action bénévole de Gatineau",
       "key": "centre d action benevole de gatineau",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/11efe2a3433ebc10b10e.png",
-      "source": "https://cabgatineau.com/client_file/themes/logos/logo_tag.png"
+      "status": "cached",
+      "local": "/images/organization-logos/11efe2a3433ebc10b10e.png"
     },
     {
       "name": "Centre d’action bénévole de Hull",
       "key": "centre d action benevole de hull",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7b8fc33205fa53064ca9.png",
-      "source": "https://cabhull.org/wp-content/uploads/2019/09/CABH_logo_couleur_tranps-w300-h74.png"
+      "status": "cached",
+      "local": "/images/organization-logos/7b8fc33205fa53064ca9.png"
     },
     {
       "name": "Centre d’action bénévole Accès",
       "key": "centre d action benevole acces",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/3745a60c9fbbebbb9b81.png",
-      "source": "https://www.cabacces.ca/client_file/themes/logos/logo_tag.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/3745a60c9fbbebbb9b81.png"
     },
     {
       "name": "Les Petits Frères — Gatineau",
       "key": "les petits freres gatineau",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bc0b0be6b30529e3d5e2.png",
-      "source": "https://petitsfreres.ca/wp-content/uploads/2022/09/pf-mobile-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/bc0b0be6b30529e3d5e2.png"
     },
     {
       "name": "Parkinson Outaouais",
       "key": "parkinson outaouais",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/543ae3ff2f95d90ac14f.png",
-      "source": "https://parkinsonoutaouais.com/wp-content/uploads/2026/06/LOGO_Parkinson.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/543ae3ff2f95d90ac14f.png"
     },
     {
       "name": "Société Alzheimer — Outaouais",
       "key": "societe alzheimer outaouais",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b65783e148ee434fe94f.png",
-      "source": "https://alzheimeroutaouais.com/wp-content/uploads/2022/09/sao_fb.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/b65783e148ee434fe94f.png"
     },
     {
       "name": "L’Amicale des personnes handicapées physiques de l’Outaouais",
       "key": "l amicale des personnes handicapees physiques de l outaouais",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e5519b5830af8475717a.png",
-      "source": "https://amicale.ca/wp-content/uploads/2025/11/crbst_LogoOfficiel_Amicale-trspt-1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e5519b5830af8475717a.png"
     },
     {
       "name": "CAAP — Outaouais",
       "key": "caap outaouais",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png",
-      "source": "https://caap.quebec/wp-content/uploads/2024/03/caap-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e9fe1eb6082bb0478758.png"
     },
     {
       "name": "GUTAC Vallée-de-la-Gatineau",
@@ -3111,34 +2798,29 @@
       "name": "Transcollines",
       "key": "transcollines",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/2623bc006d728d36ad0d.png",
-      "source": "https://transcollines.ca/uploads/Desktop_479ba6cd8f.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/2623bc006d728d36ad0d.png"
     },
     {
       "name": "Corporation des transports adapté et collectif de Papineau",
       "key": "corporation des transports adapte et collectif de papineau",
       "page": "ressources-outaouais.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/71f5b6d99a5a50adb3ad.png",
-      "source": "https://wintomato.org/assets/wintomato-logo.webp",
-      "website": "https://ctacpapineau.com"
+      "status": "cached",
+      "local": "/images/organization-logos/71f5b6d99a5a50adb3ad.png"
     },
     {
       "name": "TransporAction Pontiac",
       "key": "transporaction pontiac",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/125787c40383a90bbdcc.png",
-      "source": "https://transporaction.com/wp-content/uploads/2018/09/TransporAction20Pontiac-2.png"
+      "status": "cached",
+      "local": "/images/organization-logos/125787c40383a90bbdcc.png"
     },
     {
       "name": "Société de transport de l’Outaouais",
       "key": "societe de transport de l outaouais",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/0861ae9554544d663d32.png",
-      "source": "https://www.sto.ca/site/assets/files/1042/sto_logo.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/0861ae9554544d663d32.png"
     },
     {
       "name": "Coop des 1001 corvées",
@@ -3151,9 +2833,8 @@
       "name": "Coopérative de solidarité d’aide domestique de la Vallée-de-la-Gatineau",
       "key": "cooperative de solidarite d aide domestique de la vallee de la gatineau",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e3ad1d0c6c10aaba68b0.png",
-      "source": "https://www.csadvg.ca/wp-content/uploads/2014/12/Logo-csadvg1.gif"
+      "status": "cached",
+      "local": "/images/organization-logos/e3ad1d0c6c10aaba68b0.png"
     },
     {
       "name": "Le Mont d’Or",
@@ -3180,25 +2861,22 @@
       "name": "Services aux Aînés des Collines",
       "key": "services aux aines des collines",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/7a6a048679ad9fa5dc1a.png",
-      "source": "https://servicesauxaines.org/wp-content/themes/SAC/assets/images/im_logo-fr.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/7a6a048679ad9fa5dc1a.png"
     },
     {
       "name": "Albatros Gatineau - La Lièvre",
       "key": "albatros gatineau la lievre",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bcf92adbff4696dc23f9.png",
-      "source": "https://www.albatrosgatineaulalievre.org/wp-content/uploads/2025/03/Titre3-logo-infolettre.png"
+      "status": "cached",
+      "local": "/images/organization-logos/bcf92adbff4696dc23f9.png"
     },
     {
       "name": "Centre d'entraide aux aînés",
       "key": "centre d entraide aux aines",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/eef6883c01b116000bfc.png",
-      "source": "https://entraideauxaines.ca/wp-content/uploads/2017/03/cea-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/eef6883c01b116000bfc.png"
     },
     {
       "name": "Voix et solidarité des aidants naturels de la Vallée-de-la-Gatineau",
@@ -3211,67 +2889,57 @@
       "name": "Loisir Sport Outaouais",
       "key": "loisir sport outaouais",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6199f2bc8c6f7e99a70b.png",
-      "source": "https://www.urlso.qc.ca/wp-content/uploads/2023/06/LSO_logo_Centrer-1.png"
+      "status": "cached",
+      "local": "/images/organization-logos/6199f2bc8c6f7e99a70b.png"
     },
     {
       "name": "Regroupement des associations de personnes handicapées de l’Outaouais (RAPHO)",
       "key": "regroupement des associations de personnes handicapees de l outaouais rapho",
       "page": "ressources-outaouais.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/797d2565d6fa43c8cdb5.png",
-      "source": "https://rapho.org/wp-content/uploads/2022/09/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/797d2565d6fa43c8cdb5.png"
     },
     {
       "name": "Centre d’action bénévole du Lac",
       "key": "centre d action benevole du lac",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e17a7e600a86b5caf4a5.png",
-      "source": "https://cdn.prod.website-files.com/65429dace3092b5421a8a801/6a0da60062e84fb7a023a2aa_CABL_logos_cabl-logo-principal-creme-de-menthe-p-500.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e17a7e600a86b5caf4a5.png"
     },
     {
       "name": "Centre d’action bénévole Domaine-du-Roy",
       "key": "centre d action benevole domaine du roy",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f6e33eaca1ad6b08863d.png",
-      "source": "https://www.actionbenevole.ca/client_file/themes/logos/logo_tag.png"
+      "status": "cached",
+      "local": "/images/organization-logos/f6e33eaca1ad6b08863d.png"
     },
     {
       "name": "Transport adapté Lac-Saint-Jean-Est",
       "key": "transport adapte lac saint jean est",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/78adbb19d047fa59f02c.png",
-      "source": "https://www.ville.alma.qc.ca/wp-content/uploads/2023/06/logo-test-site.png",
-      "website": "https://www.ville.alma.qc.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/78adbb19d047fa59f02c.png"
     },
     {
       "name": "Transport adapté du Fjord",
       "key": "transport adapte du fjord",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/87d74c146df81187bb80.png",
-      "source": "http://transportadaptedufjord.ca/wp-content/uploads/2014/11/logo-transport_adapte_du_fjord.png",
-      "website": "https://transportadaptedufjord.ca"
+      "status": "cached",
+      "local": "/images/organization-logos/87d74c146df81187bb80.png"
     },
     {
       "name": "Accès Transport",
       "key": "acces transport",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/57beb531348c6de05535.png",
-      "source": "https://accestransport.com/static/images/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/57beb531348c6de05535.png"
     },
     {
       "name": "Maria Express",
       "key": "maria express",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6c305f52c9304f30bcc8.png",
-      "source": "https://mariaexpress.ca/static/img/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/6c305f52c9304f30bcc8.png"
     },
     {
       "name": "Transports adaptés Saguenay Nord",
@@ -3284,49 +2952,43 @@
       "name": "Société de transport du Saguenay",
       "key": "societe de transport du saguenay",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6deeab12fe0f582345e1.png",
-      "source": "https://sts.saguenay.ca/assets/img/skin/transport_sts_logo_small.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/6deeab12fe0f582345e1.png"
     },
     {
       "name": "Société Alzheimer — Saguenay–Lac-Saint-Jean",
       "key": "societe alzheimer saguenay lac saint jean",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4d53541834aed3749f78.png",
-      "source": "https://www.alzheimerslsj.com/wp-content/uploads/2020/02/LOGO-SAS-1.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/4d53541834aed3749f78.png"
     },
     {
       "name": "Parkinson Saguenay–Lac-Saint-Jean",
       "key": "parkinson saguenay lac saint jean",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/bfa83be27665c237641e.png",
-      "source": "https://cdn.prod.website-files.com/5e8203c406ef5944c32ab3b3/5ea063d0504cdfeac86f4fa1_opengraph.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/bfa83be27665c237641e.png"
     },
     {
       "name": "Aide Chez Soi Lac-Saint-Jean Est",
       "key": "aide chez soi lac saint jean est",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/3489682707c0a001327f.png",
-      "source": "https://cdn.prod.website-files.com/6a3d680e5f8d367f474ee62f/6a3e7c98988d8fb565eaa563_97a8eaeb636b5b45d9d41e729276520c_Logo_aidechezsoi_hor_coul.png"
+      "status": "cached",
+      "local": "/images/organization-logos/3489682707c0a001327f.png"
     },
     {
       "name": "Aide Chez Soi Nord du Lac",
       "key": "aide chez soi nord du lac",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d7820aa2f88b1f09c1c0.png",
-      "source": "https://www.aidechezsoindl.ca/wp-content/uploads/2025/01/logo-vertical_aidechezsoi-ndl.png"
+      "status": "cached",
+      "local": "/images/organization-logos/d7820aa2f88b1f09c1c0.png"
     },
     {
       "name": "Aide Chez Soi Royaume du Saguenay",
       "key": "aide chez soi royaume du saguenay",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/f0fa6cf8044a079be124.png",
-      "source": "https://acsrs.coop/wp-content/uploads/2025/07/Logo-ACS_royaume-saguenay_c.png"
+      "status": "cached",
+      "local": "/images/organization-logos/f0fa6cf8044a079be124.png"
     },
     {
       "name": "Services des aides familiales de la Baie",
@@ -3346,41 +3008,36 @@
       "name": "Palli-Aide",
       "key": "palli aide",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/4fc2b7bd74da2631f4b7.png",
-      "source": "https://palliaide.com/wp-content/uploads/2021/06/logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/4fc2b7bd74da2631f4b7.png"
     },
     {
       "name": "Groupe Espoir Dolbeau-Mistassini Inc.",
       "key": "groupe espoir dolbeau mistassini inc",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/b7d86444ca582f7f1611.png",
-      "source": "https://groupeespoir.org/wp-content/uploads/2025/07/Groupe-162.png"
+      "status": "cached",
+      "local": "/images/organization-logos/b7d86444ca582f7f1611.png"
     },
     {
       "name": "Les ainés de Jonquière",
       "key": "les aines de jonquiere",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/babfd2c9187ee87224f9.png",
-      "source": "https://centrecommunautairejonquiere.ca/templates/images/Logo-Centre.png"
+      "status": "cached",
+      "local": "/images/organization-logos/babfd2c9187ee87224f9.png"
     },
     {
       "name": "ARLPH Saguenay–Lac-Saint-Jean",
       "key": "arlph saguenay lac saint jean",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/512dc9d8b820b7ff3b40.png",
-      "source": "https://arlph02.com/wp-content/uploads/2023/01/ARLPH-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/512dc9d8b820b7ff3b40.png"
     },
     {
       "name": "Groupement des organismes des personnes handicapées du Saguenay–Lac-Saint-Jean",
       "key": "groupement des organismes des personnes handicapees du saguenay lac saint jean",
       "page": "ressources-saguenay-lac-saint-jean.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/84cded0b05d54d4b0175.png",
-      "source": "https://gophs.net/images/default-logo.png"
+      "status": "cached",
+      "local": "/images/organization-logos/84cded0b05d54d4b0175.png"
     },
     {
       "name": "Prestation canadienne pour les personnes handicapées (PCPH)",
@@ -3554,9 +3211,8 @@
       "name": "Soutien et répit (L'Appui)",
       "key": "soutien et repit l appui",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/1ae7678fa6f97a4d46f4.png",
-      "source": "https://www.lappui.org/static/img/Logo_SiteWeb-01.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/1ae7678fa6f97a4d46f4.png"
     },
     {
       "name": "Programme de soutien aux familles",
@@ -3576,9 +3232,8 @@
       "name": "Proche aidance Québec — réseau d’organismes",
       "key": "proche aidance quebec reseau d organismes",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/34a3a5fe2b1064b9f661.png",
-      "source": "https://procheaidance.quebec/wp-content/uploads/2026/04/logopaqc-header.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/34a3a5fe2b1064b9f661.png"
     },
     {
       "name": "Transport adapté — votre région",
@@ -3591,17 +3246,15 @@
       "name": "Adaptation de véhicule (PAV)",
       "key": "adaptation de vehicule pav",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6e044d304a609e8b4581.png",
-      "source": "https://saaq.gouv.qc.ca/_assets/3137b1a864c689786cac76b3def62dd1/Assets/img/logo-quebec.svg?1789570253"
+      "status": "cached",
+      "local": "/images/organization-logos/6e044d304a609e8b4581.png"
     },
     {
       "name": "Vignette de stationnement (SAAQ)",
       "key": "vignette de stationnement saaq",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/6e044d304a609e8b4581.png",
-      "source": "https://saaq.gouv.qc.ca/_assets/3137b1a864c689786cac76b3def62dd1/Assets/img/logo-quebec.svg?1789570253"
+      "status": "cached",
+      "local": "/images/organization-logos/6e044d304a609e8b4581.png"
     },
     {
       "name": "Programme Transport-Hébergement",
@@ -3649,17 +3302,15 @@
       "name": "Accompagnement en loisir (PACL)",
       "key": "accompagnement en loisir pacl",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d7410f8775fa93a5ada5.png",
-      "source": "https://aqlph.qc.ca/app/themes/baserock/assets/img/logo-mobile.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/d7410f8775fa93a5ada5.png"
     },
     {
       "name": "Vignette d'accompagnement touristique et de loisir (VATL)",
       "key": "vignette d accompagnement touristique et de loisir vatl",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/d7410f8775fa93a5ada5.png",
-      "source": "https://aqlph.qc.ca/app/themes/baserock/assets/img/logo-mobile.svg"
+      "status": "cached",
+      "local": "/images/organization-logos/d7410f8775fa93a5ada5.png"
     },
     {
       "name": "Services du réseau de la santé pour les personnes handicapées",
@@ -3686,17 +3337,15 @@
       "name": "Fondation québécoise du cancer — répertoire de ressources",
       "key": "fondation quebecoise du cancer repertoire de ressources",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/e39dff399826a4296055.png",
-      "source": "https://cancerquebec.ca/wp-content/uploads/2022/09/logo_fqc_pos_cmyk.png"
+      "status": "cached",
+      "local": "/images/organization-logos/e39dff399826a4296055.png"
     },
     {
       "name": "Popotes roulantes du Québec",
       "key": "popotes roulantes du quebec",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/33325afa9d0f00dfa7c6.png",
-      "source": "https://www.popotes.org/wp-content/uploads/2025/09/POP_Principal-couleur-1-300x178.jpg"
+      "status": "cached",
+      "local": "/images/organization-logos/33325afa9d0f00dfa7c6.png"
     },
     {
       "name": "Aide en cas de maltraitance",
@@ -3716,35 +3365,29 @@
       "name": "Fédération des centres d’action bénévole du Québec",
       "key": "federation des centres d action benevole du quebec",
       "page": "aides-et-services-quebec.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/bf06f262766730bcab1e.png",
-      "source": "https://www.fcabq.org/client_file/themes/logos/logo_tag.png?rand=344074",
-      "website": "https://www.fcabq.org/centres-d-action-benevole/liste-des-centres"
+      "status": "cached",
+      "local": "/images/organization-logos/bf06f262766730bcab1e.png"
     },
     {
       "name": "Amika — soins et aide à domicile",
       "key": "amika soins et aide a domicile",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/feb0f5c7f77176801c78.png",
-      "source": "https://www.soinsamika.com/cdn/shop/files/logo-amika-resize-fr.png?v=1746009757&width=400"
+      "status": "cached",
+      "local": "/images/organization-logos/feb0f5c7f77176801c78.png"
     },
     {
       "name": "Solution Domicile",
       "key": "solution domicile",
       "page": "aides-et-services-quebec.html",
-      "status": "explicit-logo-candidate",
-      "local": "/images/organization-logos/85558629b407e2c6fc3e.png",
-      "source": "https://static.wixstatic.com/media/d76b3d_bacb132015204358b5522d725200ddfd~mv2.png/v1/fill/w_529,h_114,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Solution-domicile.png",
-      "website": "https://www.solution-domicile.com/"
+      "status": "cached",
+      "local": "/images/organization-logos/85558629b407e2c6fc3e.png"
     },
     {
       "name": "Aide Domicile Québec",
       "key": "aide domicile quebec",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/ad004af0f57a0e4331f0.png",
-      "source": "https://www.aidedomicilequebec.com/wp-content/uploads/2021/05/logo-Services-aide-a-domicile-QC.png"
+      "status": "cached",
+      "local": "/images/organization-logos/ad004af0f57a0e4331f0.png"
     },
     {
       "name": "Aide chez soi",
@@ -3757,9 +3400,8 @@
       "name": "Bien chez soi",
       "key": "bien chez soi",
       "page": "aides-et-services-quebec.html",
-      "status": "existing-image-validated",
-      "local": "/images/organization-logos/068ada1ad0f519bdc9ce.png",
-      "source": "https://www.bienchezsoi.ca/medias/logo.png?w=1920"
+      "status": "cached",
+      "local": "/images/organization-logos/068ada1ad0f519bdc9ce.png"
     }
   ],
   "note": "Downloaded assets are image-validated; discovered candidates use explicit website logo metadata or header markup. Visual identity review is still recommended."
