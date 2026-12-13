@@ -98,11 +98,19 @@ const logos=Object.freeze({
   "cpmaide.ca": "https://cpmaide.ca/wp-content/themes/coupdepoussemoissons/images/logo_seul.jpg",
   "coopbria.ca": "https://coopbria.ca/wp-content/themes/eesad/img/logo_bria.png",
   "baluchonrepit.com": "https://baluchonrepit.com/images/logo/logo-baluchon.svg",
-  "societealzheimercotenord.com": "https://societealzheimercotenord.com/wp-content/uploads/2026/09/DIWALUCKY-LOGO-73x54.jpeg",
   "sadl.org": "https://sadl.org/includes/images/logo.png?v=34",
   "pcnca.ca": "https://www.pcnca.ca/wp-content/themes/prqca/dist/svg/logo-pcnca.svg",
   "rphv0312.org": "https://rphv0312.org/wp-content/themes/ekloweb/dist/img/logo.svg?v=1",
-  "atccmonteregie.qc.ca": "https://atccmonteregie.qc.ca/client_file/themes/logos/logo_tag.png?rand=281378"
+  "atccmonteregie.qc.ca": "https://atccmonteregie.qc.ca/client_file/themes/logos/logo_tag.png?rand=281378",
+  "albatroslevis.com": "https://albatroslevis.com/wp-content/uploads/2025/04/logo-albatros-35ans-long.png",
+  "groupejonathan.ca": "https://groupejonathan.ca/wp-content/uploads/2024/06/GroupeAccompagnementJonathan-logo-v2.png.webp",
+  "adirs.ca": "https://adirs.ca/wp-content/uploads/2022/05/cropped-logo-ADIRS-scaled-1-275x178.jpg",
+  "auxcouleursdelavie.org": "https://auxcouleursdelavie.org/wp-content/uploads/2024/11/acdlv-logo.jpg#268",
+  "rparn.com": "https://static.wixstatic.com/media/631f86_3a29f00e76ac4bbfa9c554c56aa12d79~mv2.png/v1/fill/w_349,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20RPARN.png",
+  "centreevasion.com": "https://centreevasion.com/wp-content/uploads/2022/11/cropped-logo_small.jpg",
+  "ccrva.org": "https://ccrva.org/wp-content/uploads/2020/07/cropped-logo_CCRVA-e1594237509993-8.jpg",
+  "eveilcoaticook.ca": "https://eveilcoaticook.ca/wp-content/uploads/2021/03/logo-EveilCoaticook.svg",
+  "maisonstraphael.org": "https://maisonstraphael.org/wp-content/uploads/2023/07/MSR_LOGO_2022_COLOR_FR.svg"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
