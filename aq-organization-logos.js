@@ -204,7 +204,14 @@ const logos=Object.freeze({
   "cradi.com": "https://cradi.com/wp-content/themes/atypictheme-child/assets/images/cradi-logo-header.svg",
   "caphcn.ca": "https://static.wixstatic.com/media/a53b7c_1d7e1c44492b47bd8ce36667bf27dda0~mv2.png/v1/fill/w_241,h_115,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/caph-logo-brun-2.png",
   "tcraphl.org": "https://tcraphl.org/wp-content/themes/tcraphl-wordpress-theme/images/logo-header.png",
-  "handicaplaurentides.ca": "https://handicaplaurentides.ca/wp-content/themes/ekloweb/dist/img/rcphl-Logo-color.svg"
+  "handicaplaurentides.ca": "https://handicaplaurentides.ca/wp-content/themes/ekloweb/dist/img/rcphl-Logo-color.svg",
+  "gaphry.com": "https://gaphry.com/wp-content/uploads/2020/04/LOGO-GAPHRY-6-04-20.png",
+  "gaphrsm.ca": "https://gaphrsm.ca/wp-content/uploads/2018/06/GAPHRSM_Logo.jpg",
+  "nrbhss.ca": "https://nrbhss.ca/sites/default/files/logo_NRBHSS_30th_web.png",
+  "creehealth.org": "https://creehealth.org/themes/custom/healthy/logo.svg",
+  "prochesaidantsbny.ca": "https://prochesaidantsbny.ca/app/themes/prochesaidantsbny/public/build/assets/logo-BoGIpV2r.svg",
+  "rabq.ca": "https://rabq.ca/wp-content/uploads/2025/05/logo_rabq.svg",
+  "saaq.gouv.qc.ca": "https://saaq.gouv.qc.ca/_assets/3137b1a864c689786cac76b3def62dd1/Assets/img/logo-quebec.svg?1789570253"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
