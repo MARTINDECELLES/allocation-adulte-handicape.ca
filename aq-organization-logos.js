@@ -48,13 +48,29 @@ const logos=Object.freeze({
   "cabtemis.org": "https://cabtemis.org/wp-content/uploads/2022/11/cab_temiscouata.png",
   "benevolealma.com": "https://cdn.prod.website-files.com/65429dace3092b5421a8a801/6a0da60062e84fb7a023a2aa_CABL_logos_cabl-logo-principal-creme-de-menthe-p-500.png",
   "actionbenevole.ca": "https://www.actionbenevole.ca/client_file/themes/logos/logo_tag.png",
-  "cablsp.com": "https://static.wixstatic.com/media/67349f_481667aecac242f195ebb2cad1692ea5~mv2.png/v1/fill/w_409,h_121,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CAB_LOGO-2025_Long%20RGB.png"
+  "cablsp.com": "https://static.wixstatic.com/media/67349f_481667aecac242f195ebb2cad1692ea5~mv2.png/v1/fill/w_409,h_121,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CAB_LOGO-2025_Long%20RGB.png",
+  "cancerquebec.ca": "https://cancerquebec.ca/wp-content/uploads/2022/09/logo_fqc_pos_cmyk.png",
+  "accordailles.org": "https://accordailles.org/wp-content/uploads/2022/01/cropped-Logo-Accordailles-2.gif",
+  "cemarigot.com": "https://cemarigot.com/owebo-votresite/sites/default/files/styles/max_325x325/public/images/logo-CEM_RVB_carre.jpg?itok=spIWoFNG",
+  "bonjouraujourdhui.ca": "https://bonjouraujourdhui.ca/wp-content/uploads/2026/08/WebsiteTopBanner-300x51.png",
+  "caberable.org": "https://caberable.org/client_file/themes/logos/logo_tag.png?rand=993485",
+  "caapjamesie.com": "https://caapjamesie.com/images/logo.png",
+  "cooprivesud.com": "https://static.wixstatic.com/media/4324c5_6e3deee1024344eb8a6deda4edb7ac83~mv2.jpg/v1/fill/w_360,h_89,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20couleur%20horizontal.jpg",
+  "actionbenevolebsl.org": "https://www.actionbenevolebsl.org/themes/custom/om/img/cab-bsl.svg",
+  "associationrenaissance.net": "https://associationrenaissance.net/ressources/images/logo-arptc-oiseau.svg",
+  "aqlph.qc.ca": "https://aqlph.qc.ca/app/themes/baserock/assets/img/logo-mobile.svg",
+  "sts.qc.ca": "https://www.sts.qc.ca/wp-content/uploads/2025/11/logoSTS_Couleur.svg",
+  "rimouskibus.com": "https://www.rimouskibus.com/images/logo_STR.svg",
+  "transportvasy.qc.ca": "https://transportvasy.qc.ca/documents/images/logos/l_transportvasy.png",
+  "rapho.org": "https://rapho.org/wp-content/uploads/2022/09/logo.png",
+  "alzheimerestrie.com": "https://alzheimer.ca/estrie/themes/custom/alz_base/logo--fr.png",
+  "sahr.ca": "https://alzheimer.ca/hautrichelieu/themes/custom/alz_base/logo--fr.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
  let u;try{u=new URL(href,location.href);}catch(e){return "";}
  const host=u.hostname.toLowerCase().replace(/^www\./,""),name=normalize(title);
- if(host==="alzheimer.ca" && /federation/.test(name)&&/federationquebecoise/.test(u.pathname))return "https://alzheimer.ca/federationquebecoise/themes/custom/alz_base/logo--fr.png";
+ if(host==="alzheimer.ca" && /alzheimer/.test(name)){if(/federation/.test(name)&&/federationquebecoise/.test(u.pathname))return "https://alzheimer.ca/federationquebecoise/themes/custom/alz_base/logo--fr.png";if(/estrie/.test(name)&&/^\/estrie\//.test(u.pathname))return "https://alzheimer.ca/estrie/themes/custom/alz_base/logo--fr.png";if(/haut.richelieu/.test(name)&&/^\/hautrichelieu\//.test(u.pathname))return "https://alzheimer.ca/hautrichelieu/themes/custom/alz_base/logo--fr.png";}
  if(host==="caap.quebec"&&!/\bcaap\b/.test(name))return "";
  if(host==="procheaidance.quebec"&&!/^(proche aidance quebec|repertoire.*proche aidance quebec)/.test(name))return "";
  if(host==="parkinsonquebec.ca"&&!/parkinson quebec/.test(name))return "";
