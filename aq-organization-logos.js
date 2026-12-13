@@ -146,7 +146,20 @@ const logos=Object.freeze({
   "cible-emploi.qc.ca": "https://groupehumanova.ca/wp-content/uploads/2025/09/groupehumanova-rvb-logo-sanssymbole-grispale-scaled.png",
   "rsabm.ca": "https://rsabm.ca/wp-content/uploads/2021/01/logo269X98px-300x109.png",
   "rpab.ca": "https://images.squarespace-cdn.com/content/v1/67e44ca09f0b8d3945924ebe/e9cbaa1e-fab6-435f-8e21-2fcd1344d680/regroupement-des-proches-aidants-de-bellechasse-logo.png?format=1500w",
-  "maisonalois.org": "https://maisonalois.org/wp-content/uploads/2026/11/Logo-Site-WP-1875-x-688-px.png"
+  "maisonalois.org": "https://maisonalois.org/wp-content/uploads/2026/11/Logo-Site-WP-1875-x-688-px.png",
+  "espaceprocheaidance.org": "https://espaceprocheaidance.org/wp-content/uploads/2024/04/cropped-cropped-Logo-ESPACE.png",
+  "entraideauxaines.ca": "https://entraideauxaines.ca/wp-content/uploads/2017/03/cea-logo.png",
+  "novasoinsadomicile.ca": "https://static.wixstatic.com/media/17bc47_6d0d82649d6844b3979b9a4f5645d6e4~mv2.png/v1/crop/x_0,y_60,w_600,h_197/fill/w_302,h_99,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/nova_logo_billingue_rgb_02.png",
+  "lumivie.com": "https://lumivie.com/wp-content/uploads/2022/01/logo-lumivie-1.png",
+  "aidantshsl.org": "https://www.aidantshsl.org/wp-content/uploads/2025/11/entete-muralelogo.png",
+  "appad.ca": "https://appad.ca/wp-content/uploads/logo_header_APPAD.png",
+  "repitsdegaby.com": "https://repitsdegaby.com/images/repits-de-gaby-logo-md.jpg",
+  "servicesauxaidants.ca": "https://servicesauxaidants.ca/wp-content/uploads/2025/03/Maison-soutien-aux-aidants-logo-top-siteweb-noir.png",
+  "aidantsdesseigneuries.org": "https://aidantsdesseigneuries.org/wp-content/uploads/2023/10/Logooct23.jpg",
+  "soupapesdelabonnehumeur.com": "https://soupapesdelabonnehumeur.com/fichiersUploadOpt/0-240-0-0-640-335-69f2a00c69f3f730b8d6969769c79579bbef119e12569ac65/20231019130541-logolessoupapes.png",
+  "centrecommunautairejonquiere.ca": "https://centrecommunautairejonquiere.ca/templates/images/Logo-Centre.png",
+  "cpaq.org": "https://cpaq.org/wp-content/uploads/2024/09/Logo1.png",
+  "rdpalesmoulins.ca": "https://rdpalesmoulins.ca/wp-content/uploads/2024/06/proches-aidants-logo.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
