@@ -170,7 +170,20 @@ const logos=Object.freeze({
   "transportadaptelotbiniere.com": "https://express-lotbiniere.com/wp-content/uploads/2026/07/D-express_header_logo.webp",
   "transportautonomie.com": "https://transportautonomie.com/includes/images/logo.png",
   "amibus.org": "https://amibus.org/wp-content/uploads/logo-amibus.png",
-  "transporthsf.com": "https://transporthsf.com/wp-content/uploads/2016/11/logo.png"
+  "transporthsf.com": "https://transporthsf.com/wp-content/uploads/2016/11/logo.png",
+  "stcdessources.com": "https://stcdessources.com/wp-content/themes/stc-des-sources/assets/images/logo-menu.svg",
+  "tapournous.ca": "https://www.tapournous.ca/wp-content/uploads/2025/09/LOGO_TAPOURNOUS_Mobile-e1759425052600.png",
+  "trans-appel.com": "https://trans-appel.com/wp-content/uploads/Trans-Appel-logo01.png",
+  "tacim.org": "https://tacim.org/wp-content/uploads/2025/07/thumbnail_TACIM_Logo-original-2010-e1751480179259.jpg",
+  "transportlaurentides.ca": "https://www.transportlaurentides.ca/wp-content/uploads/2023/12/logo-tacl-300.png",
+  "tacal.ca": "https://cdn.shortpixel.ai/spai/q_lossy+w_223+to_webp+ret_img/tacal.ca/wp-content/uploads/2016/12/logos-Tacal.png",
+  "ctachsm.org": "https://ctachsm.org/wp-content/uploads/2025/06/logo-ctachsm-simple.svg",
+  "ctamekinac.qc.ca": "https://ctamekinac.qc.ca/wp-content/uploads/2025/07/ctam-logo.svg",
+  "omnibusra.com": "https://omnibusra.com/wp-content/uploads/2021/08/Omnibus-Logo.png",
+  "stcpierredesaurel.ca": "https://stcpierredesaurel.ca/wp-content/themes/understrap-child/images/logo-mobile.svg",
+  "stsv.ca": "https://stsv.ca/brand/logo-stsv.svg",
+  "ctacpapineau.com": "https://ctacpapineau.com/assets/wintomato-logo.webp",
+  "transporaction.com": "https://transporaction.com/wp-content/uploads/2018/09/TransporAction20Pontiac-2.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
