@@ -182,8 +182,20 @@ const logos=Object.freeze({
   "omnibusra.com": "https://omnibusra.com/wp-content/uploads/2021/08/Omnibus-Logo.png",
   "stcpierredesaurel.ca": "https://stcpierredesaurel.ca/wp-content/themes/understrap-child/images/logo-mobile.svg",
   "stsv.ca": "https://stsv.ca/brand/logo-stsv.svg",
-  "ctacpapineau.com": "https://ctacpapineau.com/assets/wintomato-logo.webp",
-  "transporaction.com": "https://transporaction.com/wp-content/uploads/2018/09/TransporAction20Pontiac-2.png"
+  "transporaction.com": "https://transporaction.com/wp-content/uploads/2018/09/TransporAction20Pontiac-2.png",
+  "accestransport.com": "https://accestransport.com/static/images/logo.png",
+  "mariaexpress.ca": "https://mariaexpress.ca/static/img/logo.png",
+  "sts.saguenay.ca": "https://sts.saguenay.ca/assets/img/skin/transport_sts_logo_small.svg",
+  "urls-bsl.qc.ca": "https://urls-bsl.qc.ca/images/Upload/Gabarits/Logos/logo-header.svg",
+  "arlph02.com": "https://arlph02.com/wp-content/uploads/2023/01/ARLPH-logo.png",
+  "arlph03.com": "https://www.arlph03.com/wp-content/uploads/2017/10/logo_arl_header2.png",
+  "urlsmauricie.com": "https://www.urlsmauricie.com/wp-content/themes/fcwptheme/assets/images/imgProg/logo_urls.svg",
+  "altergo.ca": "https://altergo.ca/wp-content/themes/ATYPIC/public/img/altergo-logo-new1.png",
+  "urlso.qc.ca": "https://www.urlso.qc.ca/wp-content/uploads/2023/06/LSO_logo_Centrer-1.png",
+  "arlphat.ca": "https://arlphat.ca/wp-content/themes/arlphat/assets/images/logo-arlphat.svg",
+  "lsbj.ca": "https://lsbj.ca/wp-content/uploads/Logo.png",
+  "urlsgim.com": "https://urlsgim.com/wp-content/themes/henri/_assets/images/logo-couleurs.svg",
+  "arlphca.com": "https://www.arlphca.com/wp-content/uploads/2021/05/logo-arlphca.png"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
