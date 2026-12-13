@@ -97,7 +97,12 @@ const logos=Object.freeze({
   "aideadomicilevs.ca": "https://aideadomicilevs.ca/wp-content/uploads/2025/08/sadvs_logo.svg",
   "cpmaide.ca": "https://cpmaide.ca/wp-content/themes/coupdepoussemoissons/images/logo_seul.jpg",
   "coopbria.ca": "https://coopbria.ca/wp-content/themes/eesad/img/logo_bria.png",
-  "baluchonrepit.com": "https://baluchonrepit.com/images/logo/logo-baluchon.svg"
+  "baluchonrepit.com": "https://baluchonrepit.com/images/logo/logo-baluchon.svg",
+  "societealzheimercotenord.com": "https://societealzheimercotenord.com/wp-content/uploads/2026/09/DIWALUCKY-LOGO-73x54.jpeg",
+  "sadl.org": "https://sadl.org/includes/images/logo.png?v=34",
+  "pcnca.ca": "https://www.pcnca.ca/wp-content/themes/prqca/dist/svg/logo-pcnca.svg",
+  "rphv0312.org": "https://rphv0312.org/wp-content/themes/ekloweb/dist/img/logo.svg?v=1",
+  "atccmonteregie.qc.ca": "https://atccmonteregie.qc.ca/client_file/themes/logos/logo_tag.png?rand=281378"
 });
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function logoFor(href,title){
