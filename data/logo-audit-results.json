@@ -4,7 +4,8 @@
   "results_by_status": {
     "cached": 318,
     "unresolved": 80,
-    "explicit-logo-candidate": 3,
+    "verified-logo": 2,
+    "explicit-logo-candidate": 1,
     "needs-exact-provider-source": 83
   },
   "cached_name_aliases": 319,
@@ -76,10 +77,14 @@
       "name": "Société Alzheimer — Abitibi-Témiscamingue",
       "key": "societe alzheimer abitibi temiscamingue",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "explicit-logo-candidate",
+      "status": "verified-logo",
       "local": "/images/organization-logos/aeac3e229c0dbbb6b8e5.png",
       "source": "https://alzheimer.ca/abitibi/sites/abitibi/files/styles/hero/public/2022-07/Sans%20titre%20%287%29.png?itok=3O9DlnpG",
-      "website": "https://alzheimer.ca/abitibi/fr/notre-organisme"
+      "website": "https://alzheimer.ca/abitibi/fr/notre-organisme",
+      "verification": {
+        "date": "2026-12-13",
+        "method": "Visually inspected repository PNG and checked official organization website; live rendering not yet verified."
+      }
     },
     {
       "name": "Société Alzheimer — Vallée de l’Or",
@@ -101,10 +106,14 @@
       "name": "Maison Saint-André Abitibi-Ouest",
       "key": "maison saint andre abitibi ouest",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "explicit-logo-candidate",
+      "status": "verified-logo",
       "local": "/images/organization-logos/a5f7c521c99d50dcb417.png",
       "source": "https://maisonstandreao.ca/wp-content/uploads/2021/05/MSAAO-Logo.png",
-      "website": "https://maisonstandreao.ca/"
+      "website": "https://maisonstandreao.ca/",
+      "verification": {
+        "date": "2026-12-13",
+        "method": "Visually inspected repository PNG and checked official organization website; live rendering not yet verified."
+      }
     },
     {
       "name": "Les Intrépides de Rouyn-Noranda",
