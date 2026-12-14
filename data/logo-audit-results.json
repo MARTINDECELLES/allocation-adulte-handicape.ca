@@ -180,7 +180,15 @@
       "key": "corporative de developpement communautaire universeau",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "needs-exact-provider-source",
-      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale",
+      "research": {
+        "date": "2026-12-14",
+        "evidence": [
+          "https://eesad.org/membres/",
+          "https://vieillir.ca/aide-et-soins-a-domicile/corporation-de-developpement-communautaire-universeau-2639/"
+        ],
+        "finding": "Sector network confirms Corporation de Développement communautaire Universeau as an EÉSAD; directory confirms Senneterre address and phone. No genuine logo visually validated."
+      }
     },
     {
       "name": "Défi-Autonomie de la MRC d’Abitibi",
@@ -202,7 +210,16 @@
       "key": "aide chez soi moisson val d or",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "unresolved",
-      "website": "https://www.aidechezsoivd.com"
+      "website": "https://www.aidechezsoivd.com",
+      "research": {
+        "date": "2026-12-14",
+        "provider_page": "https://www.aidechezsoivd.com",
+        "evidence": [
+          "https://aidechezsoi.com/eesad/aide-chez-soi-moisson-val-dor/",
+          "https://banquesalimentaires.org/qui-sommes-nous/nos-membres/"
+        ],
+        "finding": "Both sector networks confirm official website and address. Member-specific images are candidates; verify current visual identity before caching, not network branding."
+      }
     },
     {
       "name": "La Bouée d'Espoir",
