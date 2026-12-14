@@ -135,7 +135,13 @@
       "key": "les aides a domicile du temiscamingue",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "needs-exact-provider-source",
-      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale",
+      "research": {
+        "date": "2026-12-14",
+        "provider_page": "https://www.tcpat.org/services.html",
+        "corroboration": "https://aidechezsoi.com/eesad/les-aides-a-domicile-du-temiscamingue/",
+        "finding": "Provider service page and matching email domain confirmed; logo identity not yet visually validated."
+      }
     },
     {
       "name": "Indépendance Plus",
@@ -156,7 +162,15 @@
       "key": "defi autonomie de la mrc d abitibi",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "needs-exact-provider-source",
-      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale",
+      "research": {
+        "date": "2026-12-14",
+        "evidence": [
+          "https://chantier.qc.ca/organisations/1386/",
+          "https://www.ramq.gouv.qc.ca/en/citizens/aid-programs/domestic-help/social-economy-businesses"
+        ],
+        "finding": "Provider identity corroborated by matching phone; no official logo established; directory branding must not be used."
+      }
     },
     {
       "name": "Aide chez soi – Moisson Val-d’Or",
