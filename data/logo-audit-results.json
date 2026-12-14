@@ -50,7 +50,15 @@
       "key": "transport collectif bell",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "unresolved",
-      "website": "https://www.ville.senneterre.qc.ca"
+      "website": "https://www.ville.senneterre.qc.ca",
+      "research": {
+        "date": "2026-12-14",
+        "provider_page": "https://www.ville.senneterre.qc.ca/fr/vie-municipale/documentations/transport-adapte-bell",
+        "evidence": [
+          "https://www.ville.senneterre.qc.ca/upload/seances-du-conseil/2025-07-07_pv.pdf#page=8"
+        ],
+        "finding": "Municipal service page and council minutes establish delegated operator, not a provincial government department. Provider-specific logo still needs visual inspection; municipal branding not assumed."
+      }
     },
     {
       "name": "Transport adapté du Long Sault",
@@ -71,7 +79,15 @@
       "key": "transport la promenade",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "unresolved",
-      "website": "https://ville.valdor.qc.ca"
+      "website": "https://ville.valdor.qc.ca",
+      "research": {
+        "date": "2026-12-14",
+        "provider_page": "https://transportlapromenade.ca/",
+        "evidence": [
+          "https://www.ville.valdor.qc.ca/services/services-municipaux/transport-collectif"
+        ],
+        "finding": "Official standalone nonprofit website confirmed by matching municipal phone and email domain. Obtain provider logo, not city or Taxibus logo."
+      }
     },
     {
       "name": "Société Alzheimer — Abitibi-Témiscamingue",
