@@ -240,7 +240,16 @@
       "key": "proches aidants de la vallee de l or",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "unresolved",
-      "website": "https://prochesaidantsvo.ca"
+      "website": "https://prochesaidantsvo.ca",
+      "research": {
+        "date": "2026-12-14",
+        "provider_page": "https://www.prochesaidantsvo.ca",
+        "evidence": [
+          "https://www.ville.valdor.qc.ca/repertoire-organismes",
+          "https://culturevd.ca/offre-culturelle/spectacle/proches-aidants-de-la-vallee-de-lor-presente-accordons-nous-donc-par-melanie-nadeau/"
+        ],
+        "finding": "Municipal directory confirms provider website and matching email domain; municipal cultural event confirms active organization. Standalone logo not yet visually validated."
+      }
     },
     {
       "name": "Regroupement Proches-aidants Abitibi-Ouest",
