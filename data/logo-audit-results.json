@@ -173,7 +173,14 @@
       "key": "independance plus",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "needs-exact-provider-source",
-      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale"
+      "website": "https://www.ramq.gouv.qc.ca/fr/citoyens/programmes-aide/aide-a-domicile/entreprises-economie-sociale",
+      "research": {
+        "date": "2026-12-14",
+        "evidence": [
+          "https://www.ramq.gouv.qc.ca/en/citizens/aid-programs/domestic-help/social-economy-businesses"
+        ],
+        "finding": "RAMQ confirms independent domestic-help provider at 31-A rue Windsor, Témiscamingue, 819 627-3770. Search for provider-specific official site and logo did not establish either; further research required. RAMQ logo is not a substitute."
+      }
     },
     {
       "name": "Corporative de développement communautaire Universeau",
