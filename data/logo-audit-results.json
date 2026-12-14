@@ -4,8 +4,8 @@
   "results_by_status": {
     "cached": 318,
     "unresolved": 80,
-    "verified-logo": 2,
-    "explicit-logo-candidate": 1,
+    "verified-logo": 3,
+    "explicit-logo-candidate": 0,
     "needs-exact-provider-source": 83
   },
   "cached_name_aliases": 319,
@@ -90,10 +90,18 @@
       "name": "Société Alzheimer — Vallée de l’Or",
       "key": "societe alzheimer vallee de l or",
       "page": "ressources-abitibi-temiscamingue.html",
-      "status": "explicit-logo-candidate",
+      "status": "verified-logo",
       "local": "/images/organization-logos/aeac3e229c0dbbb6b8e5.png",
       "source": "https://alzheimer.ca/abitibi/sites/abitibi/files/styles/hero/public/2022-07/Sans%20titre%20%287%29.png?itok=3O9DlnpG",
-      "website": "https://alzheimer.ca/abitibi/fr/notre-organisme"
+      "website": "https://alzheimer.ca/abitibi/fr/notre-organisme",
+      "verification": {
+        "date": "2026-12-14",
+        "method": "Same local PNG as previously visually verified regional organization. Official history confirms November 2023 merger with Vallée-de-l’Or; official sector team page confirms continuing local office. Live rendering not verified.",
+        "evidence": [
+          "https://alzheimer.ca/abitibi/fr/notre-organisme",
+          "https://alzheimer.ca/abitibi/fr/qui-sommes-nous/notre-equipe-par-secteur"
+        ]
+      }
     },
     {
       "name": "Parkinson Abitibi-Témiscamingue",
