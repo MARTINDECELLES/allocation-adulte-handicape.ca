@@ -296,7 +296,15 @@
       "key": "transport adapte la caravelle",
       "page": "ressources-bas-saint-laurent.html",
       "status": "unresolved",
-      "website": "https://transportlacaravelle.com"
+      "website": "https://transportlacaravelle.com",
+      "research": {
+        "date": "2026-12-14",
+        "provider_page": "https://transportlacaravelle.com/",
+        "evidence": [
+          "https://transportlacaravelle.com/images/slide_car.jpg"
+        ],
+        "finding": "Official site confirms independent adapted and collective transport operator. Visually inspected official vehicle photo showing distinct blue script La Caravelle branding with green emblem; photograph is not a clean logo asset. Partner government and MRC logos are not substitutes. Standalone asset still to be located."
+      }
     },
     {
       "name": "Transport adapté et collectif de La Mitis",
