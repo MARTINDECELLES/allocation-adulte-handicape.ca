@@ -108,7 +108,16 @@
       "key": "parkinson abitibi temiscamingue",
       "page": "ressources-abitibi-temiscamingue.html",
       "status": "needs-exact-provider-source",
-      "website": "https://parkinsonquebec.ca/services/dans-votre-region/abitibi-temiscamingue/"
+      "website": "https://parkinsonquebec.ca/services/dans-votre-region/abitibi-temiscamingue/",
+      "research": {
+        "date": "2026-12-14",
+        "provider_page": "https://parkinsonquebec.ca/services/dans-votre-region/abitibi-temiscamingue/",
+        "evidence": [
+          "https://parkinsonquebec.ca/wp-content/uploads/2025/03/Parkinson-Quebec_Rapport-annuel-dactivites_2024.pdf#page=5",
+          "https://www.cisss-at.gouv.qc.ca/partage/INTERCOM/2016/2016-04_INTERCOM_VOL2_NO4.pdf#page=22"
+        ],
+        "finding": "Official annual report identifies a distinct regional logo, not interchangeable with provincial logo. Historical government publication corroborates identity. Extract and visually validate current regional asset before deployment."
+      }
     },
     {
       "name": "Maison Saint-André Abitibi-Ouest",
