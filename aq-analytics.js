@@ -5,10 +5,10 @@
   const KEY = 'aq-analytics-consent-v1';
   const en = document.documentElement.lang.toLowerCase().startsWith('en');
   const t = en ? {
-    heading:'Optional audience measurement', body:'With your permission, Google Analytics measures general visits using cookies. We do not send your searches, region selections, form contents or specific resource pages. Advertising measurement is disabled. You can refuse or change your choice at any time; all resources remain available.',
+    heading:'Optional audience measurement', body:'With your permission, Google Analytics measures visits to the French and English homepages using cookies. Guides and regional resource pages are excluded from Analytics. Site searches and advertising measurement are disabled. You can refuse or change your choice at any time. All resources remain available.',
     accept:'Accept analytics', decline:'Refuse analytics', settings:'Privacy and analytics settings', google:'Google privacy information', saved:'Your choice is saved.'
   } : {
-    heading:'Mesure d’audience facultative', body:'Avec votre accord, Google Analytics mesure les visites générales à l’aide de témoins. Nous ne transmettons ni vos recherches, ni vos choix de région, ni le contenu des formulaires, ni les pages de ressources précises. La mesure publicitaire est désactivée. Vous pouvez refuser ou modifier votre choix à tout moment; toutes les ressources restent accessibles.',
+    heading:'Mesure d’audience facultative', body:'Avec votre accord, Google Analytics mesure les visites sur les pages d’accueil française et anglaise à l’aide de témoins. Les guides et les pages de ressources régionales sont exclus de la mesure. La mesure des recherches sur le site et la mesure publicitaire sont désactivées. Vous pouvez refuser ou modifier votre choix en tout temps. Toutes les ressources demeurent accessibles.',
     accept:'Accepter la mesure', decline:'Refuser la mesure', settings:'Confidentialité et paramètres de mesure', google:'Confidentialité chez Google', saved:'Votre choix est enregistré.'
   };
   function read() {
@@ -18,8 +18,23 @@
     try { localStorage.setItem(KEY, JSON.stringify({choice,until:Date.now()+15552000000})); } catch (_) {}
   }
   let choice = read(), loaded = false;
+  function isHomepage(url) {
+    return (url.pathname === '/' || url.pathname === '/en/') && !url.search && !url.hash;
+  }
+  function canMeasurePage() {
+    const current = new URL(window.location.href);
+    if (!isHomepage(current)) return false;
+    if (!document.referrer) return true;
+    try {
+      const previous = new URL(document.referrer);
+      // Keep Google’s script off pages where the browser can expose a resource URL as referrer.
+      return previous.origin !== current.origin || isHomepage(previous);
+    } catch (_) {
+      return false;
+    }
+  }
   function start() {
-    if (loaded || choice !== 'yes' || navigator.globalPrivacyControl === true) return;
+    if (loaded || choice !== 'yes' || navigator.globalPrivacyControl === true || !canMeasurePage()) return;
     loaded = true;
     window['ga-disable-'+ID] = false;
     window.dataLayer = window.dataLayer || [];
